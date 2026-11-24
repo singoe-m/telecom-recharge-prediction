@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-11-24T18:34:43.271217+00:00",
+  "model_fitting_performed": false,
+  "optimization_performed": false,
+  "models_unchanged_sha256": {
+    "holdout_model.joblib": "49912baad3e01a0d60bf5003b89bb8843a4950e2fa71dba6c6947c49b1e969df",
+    "final_model.joblib": "3657d3ecf18052fb8c2640058b6c94009b59333d4b41d1dcbe45c3486068704a"
+  },
+  "probability_source": "existing OOF kernel captured read-only",
+  "fixed_threshold": 0.5,
+  "strong_imbalance_minority_prevalence_max": 0.2,
+  "pr_summary": "average_precision_score, minority as positive, not trapezoidal area",
+  "brier_definition": "binary mean((p-y)^2), range 0..1",
+  "constant_references": "segment observed prevalence; descriptive, not out-of-sample predictions",
+  "files_sha256": {
+    "descomposicion_auc.csv": "5690217cdac317b76a8b6e38d95df38cdfd64efefc1174872de15f51e675b610",
+    "metricas_por_fold.csv": "f1a329135c31697f8879fcf1ee5637bd72c8f9bdf116aa488ecd481509fcc2ad",
+    "metricas_segmentos.csv": "a5769a719e85b952ab1e4be928fe88e5d8901343023b488a65d9de544a6c4462",
+    "oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+    "oof_procedencia.json": "3f6a3d74f99e5ccd28ffc42ae8d28aae8c1529cb1c6444829e1a09e08c4b2242",
+    "pares_auc.csv": "76e2729f8e8130d0bc5120a00ad7e2f705185df5d986a35b5fcf2a8e66267a9d"
+  },
+  "module_sha256": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22",
+  "notebook_sha256": "cb35e6f9e4fa8fe2ad3734e630a86a973e013765ba69a81e7e56c62b0119e23f",
+  "notebook_path": "05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb",
+  "module_path": "05_Evaluacion_errores_SUB_001/metricas_oof.py",
+  "results_directory": "05_Evaluacion_errores_SUB_001/00_resultados",
+  "path_migration": {
+    "date_lima": "2026-11-24",
+    "record": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/migracion.json",
+    "previous_manifest": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_resultados/diagnostico_manifest.json"
+  }
+}

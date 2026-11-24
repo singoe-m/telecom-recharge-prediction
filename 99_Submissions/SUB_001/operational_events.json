@@ -1,0 +1,10 @@
+{
+  "events": [
+    {
+      "stage": "post_upload_console_output",
+      "type": "UnicodeEncodeError",
+      "description": "Console cp1252 could not display a replacement character after response was saved. The upload had already succeeded.",
+      "recovery": "Read-only official CLI lookup verified ref 58791609, COMPLETE, public score 0.884. No resubmission."
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "completed_at_utc": "2026-11-24T19:10:01.512201+00:00",
+  "path_mapping": {
+    "05_Submissions/": "99_Submissions/",
+    "01_conclusiones.md": "02_conclusiones.md",
+    "02_train_test_split.ipynb": "01_train_test_split.ipynb",
+    "03_eda_segunda_iteracion.ipynb": "01_eda_segunda_iteracion.ipynb",
+    "03_conclusiones.md": "02_conclusiones.md",
+    "04_modelamiento_basico.ipynb": "01_modelamiento_basico.ipynb",
+    "04_conclusiones.md": "02_conclusiones.md",
+    "05_diagnostico_roc_SUB_001.ipynb": "01_diagnostico_roc_SUB_001.ipynb",
+    "05_diagnostico_holdout_SUB_001.ipynb": "01_diagnostico_holdout_SUB_001.ipynb",
+    "05_diagnostico_oof_antes_ampliacion.ipynb": "02_diagnostico_oof_antes_ampliacion.ipynb",
+    "archivo/": "00_archivo/",
+    "resultados/": "00_resultados/"
+  },
+  "changes": [
+    {
+      "path": "01_EDA_primera_iteracion/01_exploracion_datos.ipynb",
+      "type": "notebook_source_paths_only",
+      "outputs_preserved": true
+    },
+    {
+      "path": "03_EDA_segunda_iteracion/01_eda_segunda_iteracion.ipynb",
+      "type": "notebook_source_paths_only",
+      "outputs_preserved": true
+    },
+    {
+      "path": "04_Modelamiento_basico/01_modelamiento_basico.ipynb",
+      "type": "notebook_source_paths_only",
+      "outputs_preserved": true
+    },
+    {
+      "path": "05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb",
+      "type": "notebook_source_paths_only",
+      "outputs_preserved": true
+    },
+    {
+      "path": "05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_holdout_SUB_001.ipynb",
+      "type": "notebook_source_paths_only",
+      "outputs_preserved": true
+    },
+    {
+      "path": "05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_oof_antes_ampliacion.ipynb",
+      "type": "notebook_source_paths_only",
+      "outputs_preserved": true
+    },
+    {
+      "from": "05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_holdout_SUB_001.ipynb",
+      "to": "05_Evaluacion_errores_SUB_001/00_archivo/01_diagnostico_holdout_SUB_001.ipynb",
+      "type": "archive_notebook_rename"
+    },
+    {
+      "from": "05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_oof_antes_ampliacion.ipynb",
+      "to": "05_Evaluacion_errores_SUB_001/00_archivo/02_diagnostico_oof_antes_ampliacion.ipynb",
+      "type": "archive_notebook_rename"
+    },
+    {
+      "path": "README.md",
+      "type": "documentation_paths"
+    },
+    {
+      "path": "03_EDA_segunda_iteracion/02_conclusiones.md",
+      "type": "documentation_paths"
+    },
+    {
+      "path": "04_Modelamiento_basico/02_conclusiones.md",
+      "type": "documentation_paths"
+    },
+    {
+      "path": "99_Submissions/SUB_001/finalize_sub001.py",
+      "type": "operational_paths_and_replay_guard"
+    },
+    {
+      "path": "99_Submissions/SUB_001/run_sub001.py",
+      "type": "operational_paths_and_replay_guard"
+    },
+    {
+      "path": "99_Submissions/SUB_001/training_config.json",
+      "type": "metadata_paths"
+    },
+    {
+      "path": "99_Submissions/SUB_001/notebook_configuration_reference.json",
+      "type": "metadata_paths"
+    },
+    {
+      "path": "99_Submissions/SUB_001/reproducibility.json",
+      "type": "metadata_paths"
+    },
+    {
+      "path": "05_Evaluacion_errores_SUB_001/00_resultados/diagnostico_manifest.json",
+      "type": "current_paths_and_hashes_with_original_preserved"
+    }
+  ],
+  "originals": {
+    "99_Submissions/SUB_001/submission_manifest.json": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/submission_manifest.json",
+      "sha256": "237da88dc52d07fe3cb3359866a6a39d4d530a7b699d57673fcd111e1b3996d4"
+    },
+    "01_EDA_primera_iteracion/01_exploracion_datos.ipynb": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/01_EDA_primera_iteracion/01_exploracion_datos.ipynb",
+      "sha256": "b1125d2c7de5199647db78cc749f933253e2d82b16d1b51a2304c20f6729c672"
+    },
+    "03_EDA_segunda_iteracion/01_eda_segunda_iteracion.ipynb": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/03_EDA_segunda_iteracion/01_eda_segunda_iteracion.ipynb",
+      "sha256": "cc9744a7784267bc73919c35a8bb54d5dd93c57201c06a0f4880650e6c24b4f9"
+    },
+    "04_Modelamiento_basico/01_modelamiento_basico.ipynb": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/04_Modelamiento_basico/01_modelamiento_basico.ipynb",
+      "sha256": "f43ad9072ef61c9ad6e699abd62134f9f85bd5c82bad05a0da179476af7c4d63"
+    },
+    "05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb",
+      "sha256": "17f46939c2fb2c3c8c6740cd25582dcb69a19682afece8809814d52510e3e849"
+    },
+    "05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_holdout_SUB_001.ipynb": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_holdout_SUB_001.ipynb",
+      "sha256": "fae197532cde07437a4d03d731baccfbab5de10c61222a598a986fb086522681"
+    },
+    "05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_oof_antes_ampliacion.ipynb": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_oof_antes_ampliacion.ipynb",
+      "sha256": "4cf1f0cebe7ff4b39ca730a0a74844a2acf8d8fa7b6f16a5ec44573a51deab85"
+    },
+    "README.md": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/README.md",
+      "sha256": "44e9e966f18ec8a4c2d7affb056959dcaae2e3da6d2a8e13499d5c01bb5c71d4"
+    },
+    "03_EDA_segunda_iteracion/02_conclusiones.md": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/03_EDA_segunda_iteracion/02_conclusiones.md",
+      "sha256": "64d266e38eb077fc45a870d7f490665cb0f0a1ca2b2a6cf7388f818154e0a99b"
+    },
+    "04_Modelamiento_basico/02_conclusiones.md": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/04_Modelamiento_basico/02_conclusiones.md",
+      "sha256": "6979ef5995acd4df9d33e470234bdc45fadf4cc500e8ed25fa6bea750f6ac805"
+    },
+    "99_Submissions/SUB_001/finalize_sub001.py": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/finalize_sub001.py",
+      "sha256": "9726e2b16e0fa4b7aff81b2a784d6eb701febd853e96d9930213dd0eca71a787"
+    },
+    "99_Submissions/SUB_001/run_sub001.py": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/run_sub001.py",
+      "sha256": "89f22cac322b4ba71f48b2a99727b844ad1b57edc74429cbe2fb083b14d396aa"
+    },
+    "99_Submissions/SUB_001/training_config.json": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/training_config.json",
+      "sha256": "44d7b6b505e1f05431bf6450cfbc2495414091c06bb204b6906f2cb2315cfc17"
+    },
+    "99_Submissions/SUB_001/notebook_configuration_reference.json": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/notebook_configuration_reference.json",
+      "sha256": "3c94f7dfa82e77dbd336e1847016e2b9a792aa672d52b8674c7204b5b961d3b2"
+    },
+    "99_Submissions/SUB_001/reproducibility.json": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/reproducibility.json",
+      "sha256": "25f8d8c98c6b8612af89a1b414f18801fddfbf62f255cc14d93992fe23bf6ba5"
+    },
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json",
+      "sha256": "93e7eaa8f9858bf99e47fff55fd08378e3eab7031a6faea3cac61c51902f2503"
+    },
+    "05_Evaluacion_errores_SUB_001/00_resultados/diagnostico_manifest.json": {
+      "snapshot": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_resultados/diagnostico_manifest.json",
+      "sha256": "8826a7fc6cd017533910af26fec6eab2587c571210049b86fa5fbd5ef395a8df"
+    }
+  },
+  "protected_files_sha256": {
+    "99_Submissions/SUB_001/final_model.joblib": "3657d3ecf18052fb8c2640058b6c94009b59333d4b41d1dcbe45c3486068704a",
+    "99_Submissions/SUB_001/holdout_model.joblib": "49912baad3e01a0d60bf5003b89bb8843a4950e2fa71dba6c6947c49b1e969df",
+    "99_Submissions/SUB_001/SUB_001.csv": "f6b29ef938aad71f798bebad203fe343b330767490673ee8c49c9a6a3fb69188",
+    "99_Submissions/SUB_001/holdout_predictions.csv": "b56dc57285f67d6c7dc57118783dfccc9b635bfb94480da9881db84df8f98971",
+    "05_Evaluacion_errores_SUB_001/00_resultados/descomposicion_auc.csv": "5690217cdac317b76a8b6e38d95df38cdfd64efefc1174872de15f51e675b610",
+    "05_Evaluacion_errores_SUB_001/00_resultados/metricas_por_fold.csv": "f1a329135c31697f8879fcf1ee5637bd72c8f9bdf116aa488ecd481509fcc2ad",
+    "05_Evaluacion_errores_SUB_001/00_resultados/metricas_segmentos.csv": "a5769a719e85b952ab1e4be928fe88e5d8901343023b488a65d9de544a6c4462",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+    "05_Evaluacion_errores_SUB_001/00_resultados/pares_auc.csv": "76e2729f8e8130d0bc5120a00ad7e2f705185df5d986a35b5fcf2a8e66267a9d"
+  },
+  "model_training_performed": false,
+  "metric_evaluation_repeated": false,
+  "kaggle_requests_performed": false,
+  "verification": {
+    "path": "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/verificacion.json",
+    "status": "passed",
+    "sha256": "eb1cd19a43d6d2bf39a32ca9053e68b4e8938e43f6376d086d5d4335a0da5da0"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "created_at_utc": "2026-11-24T22:01:31.520239+00:00",
+  "baseline_commit": "4cd7b645e70578182dd35723701adf322fa885c3",
+  "moves": [
+    {
+      "old": "06_Modelos_avanzados/01_arboles_y_random_forest.ipynb",
+      "new": "06_Modelos_avanzados/notebooks/01_arboles_y_random_forest.ipynb",
+      "sha256_after": "3ffccf0ae9c4a887af6b78be69414f19a8fd6a9602688505b78a3e270029a22f"
+    },
+    {
+      "old": "06_Modelos_avanzados/02_boosting_lightgbm_catboost_xgboost.ipynb",
+      "new": "06_Modelos_avanzados/notebooks/02_boosting_lightgbm_catboost_xgboost.ipynb",
+      "sha256_after": "ed3a3aff3e4607361bb4e8709ef9af0f19d308553e8f8d59f5ff13ec763948e3"
+    },
+    {
+      "old": "06_Modelos_avanzados/03_bosques_paralelos_extra_trees_y_dart.ipynb",
+      "new": "06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb",
+      "sha256_after": "b07b470c9c73579951dac0ccd0477218ae256915508c4fa1afe3da8e938208d5"
+    }
+  ],
+  "manifests_updated": [
+    "06_Modelos_avanzados/00_resultados/RUN_20261124_191946_164533/experiment_manifest.json",
+    "06_Modelos_avanzados/00_resultados/BOOST_20261124_205929_062145/experiment_manifest.json",
+    "99_Submissions/SUB_001/submission_manifest.json"
+  ],
+  "local_full_backup": {
+    "path": ".local_backups/20261124_pre_refactor.zip",
+    "sha256": "b171bb0a64b6dcbe539c886991445246708fa0e9be4545cf993655c4ce789e72"
+  },
+  "shared_components_extracted": [],
+  "reason_no_extraction": "Conservar registros independientes y evitar dependencias nuevas sin beneficio verificable sobre resultados históricos.",
+  "models_fitted": false,
+  "holdout_evaluated": false,
+  "submissions_performed": false
+}

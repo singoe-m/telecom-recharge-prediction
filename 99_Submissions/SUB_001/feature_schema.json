@@ -1,0 +1,42 @@
+{
+  "id_column": "ID",
+  "target": "RECARGA",
+  "positive_class": 1,
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW"
+  ],
+  "dtypes": {
+    "EDAD": "int64",
+    "LINEAS_POST": "int64",
+    "LINEAS_PRE": "int64",
+    "RECARGA_ANTERIOR": "float64",
+    "ANTIG": "int64",
+    "SEGUNDOS_TRAFICO_ACTUAL": "int64",
+    "SEGUNDOS_TRAFICO_ANTERIOR": "float64",
+    "MB_TRAFICO_ACTUAL": "float64",
+    "MB_TRAFICO_ANTERIOR": "float64",
+    "SEXO_M": "int64",
+    "SEXO_ND": "int64",
+    "TECNOLOGIA_TRAFICO_3G": "int64",
+    "TECNOLOGIA_TRAFICO_4G": "int64",
+    "CANAL_VENTA_AG_LOW": "int64"
+  },
+  "submission_columns": [
+    "ID",
+    "RECARGA"
+  ],
+  "expected_submission_rows": 62702
+}

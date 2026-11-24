@@ -1,0 +1,62 @@
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+**/kaggle.json
+**/*credentials*.json
+**/*token*.json
+**/*.pem
+**/*.key
+.kaggle/
+.aws/
+.codex/
+.agents/
+.vscode/
+
+# Entornos y cachés
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+**/.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+**/kernel-*.json
+.gpu_setup/
+.local_backups/
+catboost_info/
+
+# Datos y predicciones por observación: permanecen locales
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+
+# Solo resultados tabulares agregados de experimentos
+!**/00_resultados/metricas_*.csv
+!**/00_resultados/descomposicion_auc.csv
+!**/00_resultados/pares_auc.csv
+!**/00_resultados/*/metricas_*.csv
+!**/00_resultados/*/comparacion_general.csv
+!**/00_resultados/*/diferencias_pareadas*.csv
+!**/00_resultados/*/segmentos_por_fold.csv
+!**/00_resultados/*/advertencias.csv
+
+# Modelos y archivos binarios pesados
+*.joblib
+*.pkl
+*.pickle
+*.bin
+*.dll
+*.exe
+*.zip
+*.whl
+*.tar.gz
+*.7z
+
+# Copias completas de notebooks conservadas como evidencia local
+00_trazabilidad/**/originales/**/*.ipynb

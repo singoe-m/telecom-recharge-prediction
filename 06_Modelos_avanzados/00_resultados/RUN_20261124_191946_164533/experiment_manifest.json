@@ -1,0 +1,171 @@
+{
+  "run_id": "RUN_20261124_191946_164533",
+  "created_at_utc": "2026-11-24T19:20:24.031747+00:00",
+  "source_train": "00_data/split_80_20/train.csv",
+  "source_train_sha256": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW"
+  ],
+  "target": "RECARGA",
+  "rows": 117043,
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "candidates": {
+    "DT_depth_5": {
+      "estimator": "DecisionTreeClassifier",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 5,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT_depth_3": {
+      "estimator": "DecisionTreeClassifier",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 3,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT_depth_8": {
+      "estimator": "DecisionTreeClassifier",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 8,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT_depth_12": {
+      "estimator": "DecisionTreeClassifier",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 12,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "DT_depth_None": {
+      "estimator": "DecisionTreeClassifier",
+      "parameters": {
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": null,
+        "max_leaf_nodes": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "random_state": 42,
+        "splitter": "best"
+      }
+    },
+    "RandomForest_300": {
+      "estimator": "RandomForestClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    }
+  },
+  "baseline": "DT_depth_5",
+  "reference_oof_sha256": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+  "versions": {
+    "python": "3.13.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1"
+  },
+  "notebook": "06_Modelos_avanzados/notebooks/01_arboles_y_random_forest.ipynb",
+  "holdout_used": false,
+  "kaggle_submission_performed": false,
+  "artifact_hashes": {
+    "advertencias.csv": "73161ba23c54a52ab85e72e1c44fe7bff72fda4ecba0ce66a023e798e8367af5",
+    "comparacion_general.csv": "40d58c6f732ab828177c957d9591b9df572f0750a5cc5dd1a26a348be6cce7f7",
+    "diferencias_pareadas.csv": "358a7c8743b2a4ad5ba006a277c3bc866eb9ad548f2f024f46593da731bcef43",
+    "metricas_por_fold.csv": "01290542c3a9a8193e60a6ec449af5533ca493f102b3793c13a0abce33491758",
+    "metricas_por_segmento.csv": "4bae62def531e891c2253488c8ecb26ff447646d9d312cf2933e44887dabd87b",
+    "predicciones_oof.csv": "48a737f5e2c75e557121ece1fe0598a11343a39c347abde65ddf224e467657e8",
+    "segmentos_por_fold.csv": "7cac42eabd8545014866de895ef1753e7292a5984353c7ce66179a8b7b51232a"
+  },
+  "structural_refactor": {
+    "record": "00_trazabilidad/20261124_refactor_estructural/migracion.json",
+    "previous_manifest": "00_trazabilidad/20261124_refactor_estructural/originales/06_Modelos_avanzados/00_resultados/RUN_20261124_191946_164533/experiment_manifest.json",
+    "scientific_artifacts_changed": false
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-11-24T22:25:43.314762+00:00",
+  "purpose": "Establish the formal first commit for an already-started project after SUB_001.",
+  "previous_local_commits": [
+    "66a3aa23b1c0157478fac53eaee6167e8afdd17e refactor: organizar notebooks e indices y verificar integridad experimental",
+    "4cd7b645e70578182dd35723701adf322fa885c3 chore: establecer referencia previa a la refactorizacion estructural"
+  ],
+  "previous_history_backup": {
+    "path": ".local_backups/20261124_historial_antes_base.bundle",
+    "sha256": "161d47ae2a0bc3f93df694216d06a0e41883116b4684e67ea1ae2ace59da940f"
+  },
+  "historical_inventory_reports_preserved": true,
+  "scientific_results_changed": false,
+  "remote_publication_performed": false,
+  "remote_inspection": "Not verified: SSH host key verification failed; no remote state modified.",
+  "approved_non_scientific_changes": {
+    "requirements.txt": {
+      "sha256": "a861dd1fc33034498f77b96bc0ca62b1ef324b7b82dcccb733de7b5cac9202a0",
+      "reason": "User refreshed pip freeze and requested grouping and UTF-8 formatting; all 110 frozen package versions preserved."
+    }
+  }
+}

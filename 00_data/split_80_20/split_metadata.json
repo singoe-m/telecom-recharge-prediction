@@ -1,0 +1,54 @@
+{
+  "created_at_utc": "2026-11-23T16:52:04.164524+00:00",
+  "test_size": 0.2,
+  "random_state": 42,
+  "shuffle": true,
+  "stratify": "RECARGA",
+  "versions": {
+    "python": "3.13.3",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1"
+  },
+  "sources_sha256": {
+    "train.csv": "aca6b7462a8226e93349fbec5e1bee0055de3ff6f808c586d6f16ddb4fafe702",
+    "test.csv": "e2136ac08b16088ebb52ee65e3de4bfc4c65cca34605eb7ae5dc8c04324c4df7",
+    "submission.csv": "26a340656e27fdd33ebabf6b12ee903f761ad358bee6aeaf1bb19b454811cf8d",
+    "diccionario_columnas.md": "6afcf5abbd0048526f79d986cc369ba1c540364f6c4c47809de61ef08eb0e7eb"
+  },
+  "summary": [
+    {
+      "conjunto": "train_original",
+      "filas": 146304,
+      "clase_0": 31912,
+      "clase_1": 114392,
+      "tasa_recarga": 0.7818788276465442
+    },
+    {
+      "conjunto": "train_nuevo",
+      "filas": 117043,
+      "clase_0": 25530,
+      "clase_1": 91513,
+      "tasa_recarga": 0.7818750373794247
+    },
+    {
+      "conjunto": "test_local",
+      "filas": 29261,
+      "clase_0": 6382,
+      "clase_1": 22879,
+      "tasa_recarga": 0.7818939885854892
+    }
+  ],
+  "roles": {
+    "train.csv": "training",
+    "test.csv": "local_evaluation",
+    "val.csv": "unlabeled_kaggle_test"
+  },
+  "outputs_sha256": {
+    "diccionario_columnas.md": "6afcf5abbd0048526f79d986cc369ba1c540364f6c4c47809de61ef08eb0e7eb",
+    "README.md": "2bf0c7c01402815c54749aa4d3f1522133fd34693fe97a6998e6e7f029318463",
+    "submission.csv": "26a340656e27fdd33ebabf6b12ee903f761ad358bee6aeaf1bb19b454811cf8d",
+    "test.csv": "3cbbac63235c5bbb170c1c7ad9587a384163fc739fa5b67662ef931ad15049e3",
+    "train.csv": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+    "val.csv": "e2136ac08b16088ebb52ee65e3de4bfc4c65cca34605eb7ae5dc8c04324c4df7"
+  }
+}

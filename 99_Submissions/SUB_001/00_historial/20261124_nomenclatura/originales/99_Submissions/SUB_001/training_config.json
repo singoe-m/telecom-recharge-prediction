@@ -1,0 +1,40 @@
+{
+  "estimator": "sklearn.tree.DecisionTreeClassifier",
+  "explicit_parameters": {
+    "max_depth": 5,
+    "min_samples_leaf": 100,
+    "random_state": 42
+  },
+  "effective_parameters": {
+    "ccp_alpha": 0.0,
+    "class_weight": null,
+    "criterion": "gini",
+    "max_depth": 5,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 100,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 42,
+    "splitter": "best"
+  },
+  "holdout_gate": {
+    "metric": "roc_auc",
+    "operator": ">",
+    "threshold": 0.8
+  },
+  "notebook": "04_Modelamiento_basico/04_modelamiento_basico.ipynb",
+  "code": "05_Submissions/SUB_001/run_sub001.py",
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "prediction_reproducibility_tolerance": {
+    "atol": 1e-12,
+    "rtol": 0.0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "checked_at_utc": "2026-11-24T21:34:33.338952+00:00",
+  "probe": "synthetic compatibility only; no competition data",
+  "hardware": "NVIDIA GeForce RTX 3070, 610.88, 8192 MiB",
+  "xgboost_version": "3.4.1",
+  "lightgbm_version": "4.7.0",
+  "xgboost": {
+    "gpu_available": true,
+    "initial_verification_issue": "'generic_parameter'",
+    "resolved_devices": [
+      "cuda:0"
+    ],
+    "warnings": []
+  },
+  "lightgbm": {
+    "gpu_available": false,
+    "error": "GPU Tree Learner was not enabled in this build.\nPlease recompile with CMake option -DUSE_GPU=1"
+  }
+}

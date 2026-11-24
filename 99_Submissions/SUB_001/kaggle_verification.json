@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-11-23T18:59:07.660166+00:00",
+  "verification_method": "official Kaggle CLI; successful read-only exec_command queries",
+  "queries": [
+    "kaggle competitions submission 58791609",
+    "kaggle competitions submissions desafio-de-programacion-2026-2 --format json"
+  ],
+  "returncode": 0,
+  "single_submission_response": "Submission Ref:  58791609\nStatus:          COMPLETE\nPublic Score:    0.884\nPrivate Score:   \nDescription:     SUB_001 - Decision Tree Baseline - max_depth=5\nSubmission Date: 2026-11-23 18:56:53.980000\n",
+  "submissions_response": [
+    {
+      "ref": 58791609,
+      "fileName": "SUB_001.csv",
+      "date": "2026-11-23T18:56:53.980000",
+      "description": "SUB_001 - Decision Tree Baseline - max_depth=5",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.884",
+      "privateScore": ""
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-11-24T22:08:59.219004+00:00",
+  "training_performed": false,
+  "holdout_evaluated": false,
+  "new_submission": false,
+  "full_training_reproducibility_claimed": false,
+  "initial_files": 91,
+  "byte_identical_original_files": 84,
+  "controlled_changed_files": [
+    "06_Modelos_avanzados/00_resultados/BOOST_20261124_205929_062145/experiment_manifest.json",
+    "06_Modelos_avanzados/00_resultados/RUN_20261124_191946_164533/experiment_manifest.json",
+    "06_Modelos_avanzados/01_arboles_y_random_forest.ipynb",
+    "06_Modelos_avanzados/02_boosting_lightgbm_catboost_xgboost.ipynb",
+    "06_Modelos_avanzados/03_bosques_paralelos_extra_trees_y_dart.ipynb",
+    "99_Submissions/SUB_001/submission_manifest.json",
+    "README.md"
+  ],
+  "moved_notebooks": 3,
+  "full_backup_verified": true,
+  "notebook_outputs_and_scientific_code_preserved": true,
+  "manifest_changes_limited_to_paths_and_hashes": true,
+  "data_holdout_models_submission_and_metric_tables_unchanged": true,
+  "current_manifest_hashes_valid": true,
+  "original_five_fold_assignment_and_id_alignment_verified": true,
+  "advanced_oof_checks": [
+    {
+      "run_id": "BOOST_20261124_205929_062145",
+      "rows": 117043,
+      "models": 5,
+      "fold_records_verified": 25,
+      "original_dtype_checks": [
+        {
+          "model": "XGBoost_300",
+          "fold": 1,
+          "original_loss_dtype": "float32",
+          "float64_csv_recalculation_delta": 9.613360496540935e-09
+        },
+        {
+          "model": "XGBoost_300",
+          "fold": 2,
+          "original_loss_dtype": "float32",
+          "float64_csv_recalculation_delta": -4.896025029843543e-09
+        },
+        {
+          "model": "XGBoost_300",
+          "fold": 3,
+          "original_loss_dtype": "float32",
+          "float64_csv_recalculation_delta": -3.6304270145670614e-09
+        },
+        {
+          "model": "XGBoost_300",
+          "fold": 4,
+          "original_loss_dtype": "float32",
+          "float64_csv_recalculation_delta": 1.103166358262797e-08
+        },
+        {
+          "model": "XGBoost_300",
+          "fold": 5,
+          "original_loss_dtype": "float32",
+          "float64_csv_recalculation_delta": -1.312346825654842e-08
+        }
+      ]
+    },
+    {
+      "run_id": "RUN_20261124_191946_164533",
+      "rows": 117043,
+      "models": 6,
+      "fold_records_verified": 30,
+      "original_dtype_checks": []
+    }
+  ],
+  "diagnostic_module_import_and_four_tables_reproduced": true,
+  "persisted_models_loaded": 2,
+  "existing_submission_reproduced_rows": 62702,
+  "submission_max_absolute_delta": 0.0,
+  "active_notebooks_syntax_and_schema_checked": 10,
+  "python_files_syntax_checked": 8,
+  "local_markdown_links_checked": 85,
+  "moved_notebook_root_discovery_checked_from_root_and_subfolder": true,
+  "boosters_imported": {
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10"
+  },
+  "git_index_checked_files": 101,
+  "git_notebook_outputs_and_row_level_artifacts_excluded": true,
+  "credential_pattern_scan": "No matches in reviewed patterns; not an exhaustive secret detector.",
+  "git_remote_count": 0,
+  "status": "passed"
+}

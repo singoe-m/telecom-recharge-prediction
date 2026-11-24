@@ -1,0 +1,4 @@
+# Git guarda el código y el texto; las salidas completas permanecen locales.
+*.ipynb filter=notebook-source
+# No normalizar finales de línea de evidencia histórica ni CSV con hashes.
+* -text

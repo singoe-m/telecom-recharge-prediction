@@ -1,0 +1,16 @@
+{
+  "cv_auc_mean_previously_recorded": 0.880587,
+  "cv_auc_std": 0.003189,
+  "cv_auc_min": 0.876243,
+  "cv_auc_max": 0.885124,
+  "cv_source_precision": "six decimals from saved notebook; CV not rerun",
+  "holdout_auc": 0.8857348927715574,
+  "holdout_minus_cv_auc": 0.005147892771557361,
+  "train_rows": 117043,
+  "holdout_rows": 29261,
+  "final_training_rows": 146304,
+  "holdout_evaluation_count": 1,
+  "holdout_gate_passed": true,
+  "holdout_fit_seconds": 0.28024430002551526,
+  "final_fit_seconds": 0.2966235000640154
+}

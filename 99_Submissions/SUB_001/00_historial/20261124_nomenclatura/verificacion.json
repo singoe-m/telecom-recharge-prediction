@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-11-24T19:12:15.849813+00:00",
+  "status": "passed",
+  "notebooks_validated": 7,
+  "local_links_checked": 24,
+  "submission_artifacts_hash_verified": 18,
+  "oof_rows_loaded": 117043,
+  "models_reloaded_without_predictions": 2,
+  "operational_replay_guards_verified": 3,
+  "fit_or_score_performed": false,
+  "network_requests_performed": false,
+  "verification_script": "verificar_nomenclatura.py",
+  "verification_script_sha256": "9c04078298a1e2c3a228fb2909e99cf8b761570d4a3a1e02bcd87664d28f4522",
+  "historical_paths_policy": "Original filenames, CLI responses and recorded evidence are preserved in historical snapshots. Current operational paths and hashes are updated explicitly.",
+  "module_naming_policy": "metricas_oof.py remains a descriptive, importable Python module; no numeric prefix is added."
+}

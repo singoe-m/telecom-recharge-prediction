@@ -1,0 +1,7 @@
+{
+  "competition": "desafio-de-programacion-2026-2",
+  "command": "kaggle competitions submissions desafio-de-programacion-2026-2 --format json",
+  "observed_result": "No submissions found",
+  "returncode": 0,
+  "recorded_at_utc": "2026-11-23T18:56:50.485224+00:00"
+}
