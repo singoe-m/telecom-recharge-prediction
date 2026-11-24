@@ -1,0 +1,1730 @@
+{
+  "run_id": "ALT_20261124_224117_873478",
+  "experiment_type": "parallel_forests_extra_trees_dart",
+  "created_at_utc": "2026-11-24T22:42:38.148508+00:00",
+  "source_train": "00_data/split_80_20/train.csv",
+  "source_train_sha256": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW"
+  ],
+  "target": "RECARGA",
+  "rows": 117043,
+  "cv": {
+    "type": "StratifiedKFold",
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "new_candidates": {
+    "XGBoost_bosque_300": {
+      "estimator": "XGBClassifier",
+      "parameters": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": 0.8,
+        "colsample_bytree": 1.0,
+        "device": "cuda",
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": 0.0,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 1.0,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 6,
+        "max_leaves": null,
+        "min_child_weight": 1.0,
+        "missing": "nan",
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 1,
+        "n_jobs": 4,
+        "num_parallel_tree": 300,
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.8,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": 1
+      }
+    },
+    "XGBoost_paralelo_300x5": {
+      "estimator": "XGBClassifier",
+      "parameters": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": 0.8,
+        "colsample_bytree": 1.0,
+        "device": "cuda",
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": 0.0,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 6,
+        "max_leaves": null,
+        "min_child_weight": 1.0,
+        "missing": "nan",
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_parallel_tree": 5,
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.8,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": 1
+      }
+    },
+    "ExtraTrees_300": {
+      "estimator": "ExtraTreesClassifier",
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "LightGBM_DART_300": {
+      "estimator": "LGBMClassifier",
+      "parameters": {
+        "boosting_type": "dart",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "max_drop": 50,
+        "uniform_drop": false,
+        "xgboost_dart_mode": false,
+        "drop_seed": 42,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    }
+  },
+  "fitted_parameters_by_fold": [
+    {
+      "modelo": "XGBoost_bosque_300",
+      "fold": 1,
+      "iteraciones_reales": 1,
+      "arboles_reales": 300,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "c1019f1e b148e75f 9f834798 17d06956 4bfc9185 8cb36c9b 7f3077b4 3a27ab70 8a6a1803 22202254 81c16be4 7dac3c75 6b4a6d39 a60c9cd4 1f4c483a f04909e7 2fe9cd e43ce566 7f068794 d1f6e20 4cedd19c a6de09a3 2acf1252 9a1de047 76682b27 9df07720 502b4cb2 8d6500fa 3d17980a 36b6eda8 10bbbb17 d4ca7f5b bde585e 32b49478 bb5e179e 1dc27555 83948626 7a2ec3fb 1c07cebe dc71acb6 b0a90bf3 49c63551 3c73d2d7 6ace5b53 5e2bf356 255d54a1 7940ef55 92582055 6eeadc47 414de968 14aa4c96 c5a3dff2 4cd73930 ed5d081c bac01ac0 2e7af176 54974d7f de641d42 767c6e6 a45b424 6fa3ba62 b590034d 9214aecb 6fc0ec66 c3bcec1a 3ad769c6 d8807b43 24b63178 480dd82e c270807c 6e407055 90644a8f fea0c00b 3c4fffa9 8b15ac40 ae2fbb39 88220b89 a1000dc8 35a08323 a1a0aa5 ee58f625 ee8cff52 363ceade f28aba60 1a8c1cf4 7ae162f5 ca7bfa78 79cf706a bfc270bd 6acd4455 f7885483 379d8b0d 782c0707 f80610f e59946b4 fba0731f 2f7cf715 30f348ee 5854a71d 272a87e1 710d11d6 a811827c b819ea8f c484c7f3 f7f001a7 e9b495d6 f060d987 ff5339f7 41050971 e135150c 105dfee3 e3f4db9e dcc2f5c7 770a1195 8f4f3dc ed182048 8954837f 1f230cd7 2b5cb9aa 1f3d8312 acc94733 6441394a 1c5219ce bef9a84 e4d0e57 f7501b4f 2e59703c 147a55f0 ccdb6abd 7c480c8f a4bd655 c8397a6e 30603ff8 dac89ab8 1696ed2b 71ebf124 532b7774 57253a39 8abe9fbb a712901b 90315575 ae193580 9d180e05 965ebec4 bdc2db9a ce077867 4b2287fa bff29837 8c1dcbc2 41c251b8 3d7dd11b 6ad5d8ab 8ef50cbd 44d68559 6d0e0a25 9f430c11 74925dd9 6f263cac 2a0ad032 53257861 dc75b310 fb596dcf 9a433c75 f0a7f9e3 44cdac9c 3de0f1ba 272dcb25 b7a53e85 2c06bf50 8d93d68 2bee3059 ff7cfdac 1ca79120 eaacaeb1 5b394b06 373c0e9b 471171ed 220fc3aa 37d32ebc 5f8f89be be9f40a5 a46e57b3 6a1deec3 ad0b0087 8b6a8734 c2b52154 b15fac94 e50ae7c7 65506017 4e892f6f 60ce079 4bd4883d c1300d52 3d1752f7 37e568ec 30ff5faf 2d4c6789 26bda19f bd2d01a 7a262458 f21a26b4 1661a450 56ee38cb c9e0d056 109f5fbf aecf28bd 6cd33dfd 1fc2ec3f 301d0872 908bc2cf 64d3d9f0 4dfdebdd cb832ef4 f777b037 f7204a02 7144a2f 117c788b fd8ded58 2467bcdb 27b47b15 5144d0bb 5fe24576 26be5761 ac94b3fc eb8973a5 8840db19 7e1aa4c1 27737115 d1654eef dc20b629 3a53e62b c33038d9 c63ace35 e051e39a c4f3fa3f 1f1a1d45 851a785b 727b79d7 e6d30bbd 494dbb40 ccb7621 223415a2 19e2fb9 fd878cac 7aa3846f c2e494b3 477fc25c 8d96f46d 3b21a036 4c61946 890a31dd 60b9bcee 7832cb98 ba019bd5 b62e2014 fe1260d0 4359d469 e9432530 c6845a9d c0051e0c 8d5a2c0e 9712f6c ec87007d 5e3d6638 344e4edd 1cb1a5a1 1b2c7e0b 6dc69d1d ddee965c 14195c33 17855c58 fc957274 ecd59ecb 61ccfc26 3d91e455 ded389ab dd6c4ce8 c95ffcb0 d2f8716a 569f8d59 84ccdbde 710aa1a2 9f734d96 cde7f42b 323b4993 263b0419 7b313370 23949fc0 5a92b61 7b41579c 1d5896c cd6f6a55 1197435c 65668eb4 7d2ba973 e8b53690 660b8a8 4567df71 adc4d81a b9cf1165 fe729bb6 2e0ff4c1 34346774 e07608e2 a988439e c9f68597 110969e8 966fe64 313966 92b5b204 2c0641ba d33a10e6 bb9cc045 5e62182a ce5c26d9 7b342e61 d1ab0db0 7e069a52 b36771a4 88c3339a 72ed1b24 f1317b2c d60b9716 c48fdd6d c2d8d92d c473568f e8d3231c de803bb 47cebe8b 7ac17488 a52c00e4 e0afa1e4 313b8397 c4f0a8b6 4884b6f e0b13c65 2cc717c6 fce23435 54b8984c cbe3b03e 1d624ff8 8d99929 daf18ba 607942ad afb5dc57 e3404feb 5277da0c 72c8007f 4313802e 70ebc9a0 1bdaa09c c0d10178 ae58d0b9 509aee09 bfa91c7d 99a95f5d cf04b968 3349c5b8 4d57991f b4459616 36d49440 2884367 f455c122 a2828a3e 734b0dc6 a89e1ca6 84b416fc fef1c0b0 bc316e14 9bb4ebff 1cbaf0cc c90f8fc a88f6d2e 7f28a747 f696b2bf cb51be64 9965154 872b8833 885edb90 3d53e756 ff3c8d1f c115816e b9d2361d 8bc10b83 40dddd7c 8d4e51dc ea0fe83c a9a3029e f81c274d bd994d40 ee5f6d48 78f5592d 3ae41471 669053f2 90e9d665 fad469e9 77d87f25 ca0b34d1 7d8bb9 9399ed10 9ce4eef2 ec93c5f7 2a3f887c 6d34cb77 fdefb6d4 69da0fd 6ed41073 2d70da77 9c0adc4e 623c4e82 9f7cfc1e 36e8c539 7cec93a9 266874ce 346a6da1 f6d5d77f 4598ce63 7721ce16 b994bd 7b9bd2ee 70c2d729 889fc2a2 823355bd 18b3ae87 63260c55 44a5951d 1995bf69 8fd667c6 232f3fbd b8ab09c1 723ca2ef c80387ea ccc05f30 330b2913 21f4a6aa 171a17f5 18f577c1 3ed4d905 6f433d76 7627cd6 3890d524 4dc17a05 9926fb0 f012259d 60f1b4b8 e9004378 5be25c2d 4c73be33 3ac6d051 a8c2dd5f a9c983f2 2148edb a39b710f 711f1ef1 e101a77c 3a973f53 c427135b d678ad08 c5187c95 2fc3b66a 2ec35024 565db1c4 91b8fcf0 7639b543 5ef091be 4d81294a 90368baa 789852c4 b48f5b5d a5c5e3a9 b855087e 52bd00ec 61fc9951 65e39ac1 9cdf09eb 36627762 ac7e003 3c2b45f5 9c7e700a dffc61f4 699823fe c5c7404c ef9261a4 3399506 d48beb22 50b4416a 9e12194d df66a4ac 7edb58f8 4a60e936 8c258176 3d2e37a7 11134f4f fb20d122 67e77dff ed06af58 36245d93 d406f99a 6b2e912a db1d08f2 44f30770 bd4fd4b7 c1ae482e e568e0b1 9cd6648a 84a3484d 7e6e049f 5ea2cec2 483ffd8f a04bbf6a 157de4c4 fd1e95d8 c3551496 27f37d22 34ea52aa 20a5c738 12bcfe45 2bda70da 717ddbc6 173e0df3 477df912 adeda3e 9df1993 422f09ad 8acf4ea4 f7e80414 443b10f8 fdaf3986 116316b7 a5818531 d980132 b23b3616 536c104c 40a4fd5f 16153aa2 66be2f7a c09a08e b333548f ba4d941 29070526 9d89afc1 a2d15ed8 e1d2cb07 aec4e2cd 52d665d6 2a27ff9a ff77051b b4169a42 3d53f98b 6bda83ff 15e4b4a5 5ab33572 878eed0d 927ebee0 5b308c95 93cd8bd0 f7bff70a e420af11 39767002 54779d31 81a11160 c5548242 c6348cc 95bdc9f8 a67ad2b9 1323e387 99598200 48c6ad41 c07fe339 205efbe4 33f39c7 19574a03 ebbdf496 8f4ad33f 3abba7bb bdf7fdc7 1824658a 68f361c 2a0dce50 dc3c7b4c 9eaa80ef 702e5792 936d0e5e e03ef49 1697fbeb a75e4b83 27b463d1 a2fd5466 426be62e 10b1e60d 1a5bc48c 98cdeca a8f748b9 bad6906a 78a7bf6 27e3266f 8c276061 bab556d6 81388a45 39eff5a8 ebefc3ef 498deda6 bc28259f 7d4503a9 4e4a03ac 9ff877b9 b68aba93 efe8bc6c 757c62f6 a1190256 1711f834 f98bfda9 f8c3f796 90324d0 49db1416 c0168fd9 1a7d830c eba4b611 29093b5f d38117c3 e8887eb6 578c34ec cb464546 5758b0aa",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "300",
+              "num_trees": "300"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "1",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "1",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.818741E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_bosque_300",
+      "fold": 2,
+      "iteraciones_reales": 1,
+      "arboles_reales": 300,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "c8f3f852 152240fd 9c1ca138 fe4f6e4d e5be7413 a50d54f5 56131434 bdc97eaa d2058ab9 f3be088c 1a87c538 c0616775 6ed6afd0 345647e9 c7cd9720 2ba1985e 91d68170 f5a6af64 bc794a2f b4d109c bdde77f9 d50a28e 1e7e829f 9ee1985b 3ad10dea 61841ae4 1baec69a 110e08b8 f0813880 55f66129 748448d8 919996f1 39a2a8cf 2a527f6a 318f634b 21d3d955 c56ace3e df2185d0 5ee0be4c 5fcd6d7f 9bc1fff 76836964 160b9777 2bd692ef 409ffdea 6c25a424 37c7f002 8ba6fc22 afdc3414 c6ad0c50 20e758f2 1ef90753 c06957da 54f414ce 192595f6 c8ed1ebc e188 794cc2f1 5c8032b3 6281d206 dfb1773e 5bf0c905 f5ddffff 31e86ad0 5d5af273 62773de3 98e52a16 f2a53543 3bc0388d 9e71fb3e 793fef5d d633a938 85c945b2 3e255556 c9f91aab 11e2b23b 24e9a2a2 a6d3387a 8023c944 cee93409 7e6ace75 88305b50 54dcdc8f 10986367 ae3525c6 642c8307 74e383aa 75da3bba 8102a68d 617b6191 40269f59 5e8a718c cd57cff 1c03d170 b45207c4 2f5497ef b91b1b4e 7720ab5a a95e3d10 9f00485a e604e84f 9d23b232 f6cfa094 bc5fd388 d93092da 74b6e41a 77c302b1 84025efc cae4f6bc 99ccb9b9 2fdd5e42 6ef69ab1 87aaa6ec 3ffb43d7 f4e98abe 4ca45a7 6d27a320 30f5d2aa 5492e0f9 906a72f0 af261c0e 37a590d4 9bd4ca3a bb2cca7 74b06f4 d74d8585 c40f5905 9e313a6c 3c5ce10d 63a1dbc2 df828a2 2eb8f820 72cae992 fefd8ec7 29232c03 98eabe57 515f162 c4e983de 5ac448ff 6e7bbbc 76b2776b 7d88fef3 6dd8375b 3a4b1809 4a538f57 f404591e 715a062a 76e9d25c f94ecb0e 38684ff5 7083f82 a5c900fe d8706f7f 1b1097cf 9b4beb3e b172277a a8f6750c 5d61470f be987614 3080c237 de3b05ea a13f815d c707239c 5a0f8f6b 8788674b d22373d0 8eaf13a9 156f42a5 966ddf1c 4d2392ef 741fe155 5139adce 4d8c299e 2bc07aef 67a7f78e 25ff83ca ff820e1 2f9d14a 11d9f110 b582b260 9103001c adb1800c 95fc618d 23416837 ccc8f233 492f8f18 c161d747 3d9cc7b4 ed40111b 52c65ac7 e1e54dab 37793d1b 17d3ae5f faa793cc 9275c08 771001c4 3ace7972 43ca8cc2 c4fdb990 b3afa048 c1f826c3 bb80f442 d506b295 bddf153a c0d7b974 c00c29fb fece2b63 b0947f36 e1fed8b8 48da27aa e1c9a34c cb7958a3 e0e97b4 c84a6d5 1d173c51 689972c4 b2985f66 6d3f8858 64d83e9a de1c5e77 85033eb3 6fb43b25 e8a5748d d6978b65 4b304a99 fe063708 81271fe0 1530f5a5 456a80ad ced82206 91ff4033 8a6ef4f4 6ec8dd37 bd66473f 817a7dac f4fdd143 50c4d0dc 3706f586 de8ed913 77476210 c0a8b93b 9d1bdb10 f08468da 5fade5ce b00ac29e 878d46b7 908aafa f82a56a4 bab67d00 db864136 1039e5b9 8f447252 4d3525cc 5e50e683 e2a1aef3 1da87b55 ecb49ac1 f097beb7 b85f2fa6 7def26a6 8fc4293f 8f14d278 8b3dd44e 40d6b728 16ee46cf a48a00a0 fb906976 c00d9ebd b02a5cef e7e8b19e c51caa20 fa882969 f73a9633 fe177dcf e1378e9d d80c05cc 7f9a05c4 8d3c26fc 357b9a01 e0f4f5b8 1ea0d46a 864032a6 ded244 c13776a9 df606dc6 8d4880b3 dbe88d7 3c884ca6 ae579b71 6b00b40d db353f1e efa9b32c 61c195ee 223411f8 cd8b485a ef5f81c3 c3956735 f19f192b 3fc36dd3 b3702a77 ce3405c1 ca17825b 7a60185b 2e66f05e a13b481a 56a768e1 edbeed7a 7b442552 1e0d1e0e 2d4d7b85 ba67448a d2f7f120 f21fe568 bab6b88d db6945b7 174cb402 15d8552d aef1d05e d2acc5f3 d562b291 60d06269 da63242d 85f6ee06 982ecdb2 df5ebd2 58ff4493 81e3131 78effaa7 643ab6bd c90e8fa9 86224ae5 2f27d4a5 9eb4c28a e63d13b5 a917af3b b16cbb61 7862418d 6f41fa85 20e68965 a5b206c5 8285f2c2 633387bc 4d4f20e6 8b4246fc 9859d6ff 4c7548bd e0bd944c 2ccc36ae 8d7a0fb4 26e6a389 b175fbaa f29feb5 8bdb0e4b c3365150 a2320899 876569a0 ad151da3 9d73f628 97647f1a feb73e68 8d1a3468 9a0f1b45 68fc26ae e8b22c6e 660819f9 ca14203 44c4fcaa e789857 2f0ab7a 1009abe6 9c2a7175 abed38ad b04bec25 9969082b b0b53949 963a198d 1876160f 7a53b127 a8dafbd7 7b937014 bb0b6a20 54c33405 6eb6f17 bd66fd63 9264e6d0 e933ab56 7280644a 37c3fc0c f47f895e 2eccdfdf aa816501 99308790 6e83c68c 7f852f 3dcef443 af25c9f5 286a71bc 7ff4097e 629ed01a bb6b7ba4 d1d08718 1fc56f91 66d80159 7c79a3d7 92bd4619 6c11505d 3d8af566 a97b43e7 1384aeda ca36768e 6d44cfd5 c9ae1d24 183b35cb 6fc958dd 5117d7d0 a7fcd490 913db223 81ee8f80 8d9cfa2c da9c49d1 ae1f36e db3d9f6e 86e038d9 96698e52 ff27aa22 886b02af d0df13b6 ff5f780c 706075 9601eea0 45d1ee60 b65175a9 5ed9f235 219efde6 cd9c5485 82e0078a 58ab1276 90927149 bfd2d0fd cb30f819 bd43b5cb 46df0981 930a2a7e ad0de0e8 2f42547a d9385b38 1a3a8637 b89c46b5 aa8ecbf1 b509124 5b259ed7 ba7dfb3e fef4bda9 c05b5360 747e362 5b071efa a3883307 1513455c 8cd249e3 4fb9c321 18f16b33 fc65d5a1 556545d9 4ef0e2f 440facf2 679eb455 faf0bb30 d1bf2d03 4941ab7d f2fa3ad c9d547f1 94c158f8 30e72a5d 9ee3295 5c121628 262fa334 ada32f92 f99418cf 6644cf71 f69641dc b41a900b ebde7382 41e05df1 a49c4b8c 25a7ed1b 4dcc1153 d64f105b d09b8bef 8942a183 1cc11a4c 816cd63e bcaac4c5 8ce4c63 1a4027a5 d0d51dc8 7a960e16 f76c63fb 2100f56b 311826e6 6d82e9bf 5263ca67 8a522abf 9fa01f3 2eb75d30 b49168d2 d323a784 2584177b 5002187f 80f01317 6aafc81d c2b985fe e2e90ea8 186e4b44 d26331e7 e0ba9311 5c2aca14 1da70c9e 56805534 c9dc8a51 333b3016 f360bcc3 3a311017 564f5e48 fb41252a 8edfa2dc 366ba981 7825d0bd 8626d925 50a806d6 91109cac 4abd6cd7 b626c69a fc6d713d 6f6aedd7 fb03d00b 8f08960b a17d799b 30ea24df 1a22a51b dd37ccd9 3bfddc07 44ddf275 210cfc1d bbe494ed d3cf0885 7adaf456 29507b30 db57c812 e5f7354f 56464239 8a5e829b ade22845 f9ca24da edaf1851 b7a05db1 43518e2e aebf4086 30f4d3d e920e262 45a7848f f1790b97 a9f5642b 6b6ef413 5c89e61b ae428bf2 54d0bcda 805ad5ea f37f105b 604ae21b d33cc0bf a2288d3d 9a94b23c e13ef27 cea572c8 5973a0dc a06a7430 af297fe1 b21197ec 7d873c6a e5b7f2a5 2ae46bc0 54880a71 720427da 38cca75d ba5a3263 6a297c4f 283d5c98 b96d01b3 51429b2b 48dc6ffe 4441063a c74d0dce 5d812b8a 2450b728 d59cbf4 27d9fdaf d0b52773 4d102a92 e814417a 92c85510 8e98eb4c 10a801d8 c6bdd3ef 770767c9 555cb669 45c57133 6a267729 cd227418 4cb7cd0b 5ff7c3a0 7c986263 c0444105 6bad631c 68a9504 4fb4e26a 3df12956 7871eb62 8e09cb96 37b31ae ce99d1c0 9fb4cccd fe02849a f1db68af 4c138d95",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "300",
+              "num_trees": "300"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "1",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "1",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.818741E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_bosque_300",
+      "fold": 3,
+      "iteraciones_reales": 1,
+      "arboles_reales": 300,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "ac6d99df 6c908086 5d447c5d 3a070dce d44b7534 dd18b43 629d1c82 62b7339a 15ce541b 70c917fa 10434082 64eff932 4915e5a5 4ea20445 9c7ed10b 10d07573 151a0f6f 9623c218 e25a5cde 16da3900 c746dec7 1bab0bbc 4ce43523 5789759b ebff921c 8b375b94 9eee8a0e c7673662 7b9882e4 ea9d37da 6e9b03ab c5a984cd 8328d115 c41eef1a 3fb029dc 7c6c952a 4e0e3f0e a2ec0ba3 340e01ea c57dad56 abd3c5fb 2ddfab99 47d301b1 9d0c4b3e 70cddb93 88e9d27f a8de9ef9 78ac4e70 ba6edd10 4a492a4e 2ee875c3 8aba601c 612a9b43 57b7542c 9e0b7460 bef4cd6d 65f582c7 b00f4ae4 6a47f7f9 8c508898 e1e39101 2f3406c3 174df649 af54a2d5 5456fb8f 5917d0d2 e4b52451 80e7006b 68a649ca 1f67fc41 faa6f99f ba509a4 503d0906 74217a7b 4538b13a 2293fb0c 1a87aea8 1c03f28a d85389ef 4b9ef877 fd8c3567 952211e9 67d2c0b0 a30002e8 c082de 7b919c24 9e715651 bc2e0e82 a4791144 6f54ef28 ffdeb329 1620af23 12c0f2f4 9b45d5dc 72083fed 1443c1c4 61d07208 c47a0340 35162a3b 1d66a703 6f912c72 4a7ff6ac 33ad007b 3efb830a f00958b2 ab133074 2cb6724e d1e3138c 6cd4b87 726ab85a fe71e5f8 83254061 ac5ad929 f8cd40a1 39849ca4 2efd9ad4 ca19d8b2 53fb53b2 541ff36c 4a340299 d529d5e c436ef4c efeae69a f0c53fb9 889f620a ad404215 b459b81c 49f96285 7bb4460 7ed9c4ec 917aa535 69cd721f 3766eb10 87244a09 235b296e bee7898c 4d1e2c38 f6944ab 8c7b4bd5 32cf2f1 9726eb79 b5c60e69 591af002 87dcab73 7edfdefa 59a1ff08 80907dc3 ef686d02 bfe66373 2ad464f1 c9b3486d 10c7b22f 82c6b901 87fb7704 f55b3bf8 adb11e5c 1a170b09 a8ec66bb 82195fea 81a2c273 ca983d4c 8aa373ac b1a8f3e5 6bb588ed c0e4ddc3 b531cd18 8f36f796 a574647c ab49c572 235d959f dbe3c6bc 468cf6d4 5fd44d17 91fb76fa 886b73d9 90e74f88 cfd99a6d 519f5854 baab2d00 e7a8ffef e4c957ea ae71bc73 2d1ff661 9588a206 301fcdfd cbbc7ca6 6602c487 15f28a31 9a42e1f3 81c74a92 7bd92fe1 c3a3fcdb 758fa618 d2a83e fcc50d2c 40e61733 5b5f149 2f27173c 7e0e2d8b 294184cd 10d050b3 1b9fa8ef cc27df8d eef337f6 e9a6a5fa 20d27681 2f4d5852 25a3da35 21a862e6 5ac2a68f 31966896 bb086d1 c0bd2015 eb1b4c94 f408f867 72e14caf 70155128 7dd8fd27 8bf7b6b2 a3f8c4e4 60db66db ae213b37 3cdaa4ad 6324595e c1019f1e b148e75f 9f834798 17d06956 4bfc9185 8cb36c9b 7f3077b4 3a27ab70 8a6a1803 22202254 81c16be4 7dac3c75 6b4a6d39 a60c9cd4 1f4c483a f04909e7 2fe9cd e43ce566 7f068794 d1f6e20 4cedd19c a6de09a3 2acf1252 9a1de047 76682b27 9df07720 502b4cb2 8d6500fa 3d17980a 36b6eda8 10bbbb17 d4ca7f5b bde585e 32b49478 bb5e179e 1dc27555 83948626 7a2ec3fb 1c07cebe dc71acb6 b0a90bf3 49c63551 3c73d2d7 6ace5b53 5e2bf356 255d54a1 7940ef55 92582055 6eeadc47 414de968 14aa4c96 c5a3dff2 4cd73930 ed5d081c bac01ac0 2e7af176 54974d7f de641d42 767c6e6 a45b424 6fa3ba62 b590034d 9214aecb 6fc0ec66 c3bcec1a 3ad769c6 d8807b43 24b63178 480dd82e c270807c 6e407055 90644a8f fea0c00b 3c4fffa9 8b15ac40 ae2fbb39 88220b89 a1000dc8 35a08323 a1a0aa5 ee58f625 ee8cff52 363ceade f28aba60 1a8c1cf4 7ae162f5 ca7bfa78 79cf706a bfc270bd 6acd4455 f7885483 379d8b0d 782c0707 f80610f e59946b4 fba0731f 2f7cf715 30f348ee 5854a71d 272a87e1 710d11d6 a811827c b819ea8f c484c7f3 f7f001a7 e9b495d6 f060d987 ff5339f7 41050971 e135150c 105dfee3 e3f4db9e dcc2f5c7 770a1195 8f4f3dc ed182048 8954837f 1f230cd7 2b5cb9aa 1f3d8312 acc94733 6441394a 1c5219ce bef9a84 e4d0e57 f7501b4f 2e59703c 147a55f0 ccdb6abd 7c480c8f a4bd655 c8397a6e 30603ff8 dac89ab8 1696ed2b 71ebf124 532b7774 57253a39 8abe9fbb a712901b 90315575 ae193580 9d180e05 965ebec4 bdc2db9a ce077867 4b2287fa bff29837 8c1dcbc2 41c251b8 3d7dd11b 6ad5d8ab 8ef50cbd 44d68559 6d0e0a25 9f430c11 74925dd9 6f263cac 2a0ad032 53257861 dc75b310 fb596dcf 9a433c75 f0a7f9e3 44cdac9c 3de0f1ba 272dcb25 b7a53e85 2c06bf50 8d93d68 2bee3059 ff7cfdac 1ca79120 eaacaeb1 5b394b06 373c0e9b 471171ed 220fc3aa 37d32ebc 5f8f89be be9f40a5 a46e57b3 6a1deec3 ad0b0087 8b6a8734 c2b52154 b15fac94 e50ae7c7 65506017 4e892f6f 60ce079 4bd4883d c1300d52 3d1752f7 37e568ec 30ff5faf 2d4c6789 26bda19f bd2d01a 7a262458 f21a26b4 1661a450 56ee38cb c9e0d056 109f5fbf aecf28bd 6cd33dfd 1fc2ec3f 301d0872 908bc2cf 64d3d9f0 4dfdebdd cb832ef4 f777b037 f7204a02 7144a2f 117c788b fd8ded58 2467bcdb 27b47b15 5144d0bb 5fe24576 26be5761 ac94b3fc eb8973a5 8840db19 7e1aa4c1 27737115 d1654eef dc20b629 3a53e62b c33038d9 c63ace35 e051e39a c4f3fa3f 1f1a1d45 851a785b 727b79d7 e6d30bbd 494dbb40 ccb7621 223415a2 19e2fb9 fd878cac 7aa3846f c2e494b3 477fc25c 8d96f46d 3b21a036 4c61946 890a31dd 60b9bcee 7832cb98 ba019bd5 b62e2014 fe1260d0 4359d469 e9432530 c6845a9d c0051e0c 8d5a2c0e 9712f6c ec87007d 5e3d6638 344e4edd 1cb1a5a1 1b2c7e0b 6dc69d1d ddee965c 14195c33 17855c58 fc957274 ecd59ecb 61ccfc26 3d91e455 ded389ab dd6c4ce8 c95ffcb0 d2f8716a 569f8d59 84ccdbde 710aa1a2 9f734d96 cde7f42b 323b4993 263b0419 7b313370 23949fc0 5a92b61 7b41579c 1d5896c cd6f6a55 1197435c 65668eb4 7d2ba973 e8b53690 660b8a8 4567df71 adc4d81a b9cf1165 fe729bb6 2e0ff4c1 34346774 e07608e2 a988439e c9f68597 110969e8 966fe64 313966 92b5b204 2c0641ba d33a10e6 bb9cc045 5e62182a ce5c26d9 7b342e61 d1ab0db0 7e069a52 b36771a4 88c3339a 72ed1b24 f1317b2c d60b9716 c48fdd6d c2d8d92d c473568f e8d3231c de803bb 47cebe8b 7ac17488 a52c00e4 e0afa1e4 313b8397 c4f0a8b6 4884b6f e0b13c65 2cc717c6 fce23435 54b8984c cbe3b03e 1d624ff8 8d99929 daf18ba 607942ad afb5dc57 e3404feb 5277da0c 72c8007f 4313802e 70ebc9a0 1bdaa09c c0d10178 ae58d0b9 509aee09 bfa91c7d 99a95f5d cf04b968 3349c5b8 4d57991f b4459616 36d49440 2884367 f455c122 a2828a3e 734b0dc6 a89e1ca6 84b416fc fef1c0b0 bc316e14 9bb4ebff 1cbaf0cc c90f8fc a88f6d2e 7f28a747 f696b2bf cb51be64 9965154 872b8833 885edb90 3d53e756 ff3c8d1f c115816e b9d2361d 8bc10b83 40dddd7c 8d4e51dc ea0fe83c a9a3029e f81c274d bd994d40 ee5f6d48 78f5592d 3ae41471 669053f2 90e9d665 fad469e9 77d87f25 ca0b34d1 7d8bb9 9399ed10",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "300",
+              "num_trees": "300"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "1",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "1",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.818741E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_bosque_300",
+      "fold": 4,
+      "iteraciones_reales": 1,
+      "arboles_reales": 300,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "805ad5ea f37f105b 604ae21b d33cc0bf a2288d3d 9a94b23c e13ef27 cea572c8 5973a0dc a06a7430 af297fe1 b21197ec 7d873c6a e5b7f2a5 2ae46bc0 54880a71 720427da 38cca75d ba5a3263 6a297c4f 283d5c98 b96d01b3 51429b2b 48dc6ffe 4441063a c74d0dce 5d812b8a 2450b728 d59cbf4 27d9fdaf d0b52773 4d102a92 e814417a 92c85510 8e98eb4c 10a801d8 c6bdd3ef 770767c9 555cb669 45c57133 6a267729 cd227418 4cb7cd0b 5ff7c3a0 7c986263 c0444105 6bad631c 68a9504 4fb4e26a 3df12956 7871eb62 8e09cb96 37b31ae ce99d1c0 9fb4cccd fe02849a f1db68af 4c138d95 ac6d99df 6c908086 5d447c5d 3a070dce d44b7534 dd18b43 629d1c82 62b7339a 15ce541b 70c917fa 10434082 64eff932 4915e5a5 4ea20445 9c7ed10b 10d07573 151a0f6f 9623c218 e25a5cde 16da3900 c746dec7 1bab0bbc 4ce43523 5789759b ebff921c 8b375b94 9eee8a0e c7673662 7b9882e4 ea9d37da 6e9b03ab c5a984cd 8328d115 c41eef1a 3fb029dc 7c6c952a 4e0e3f0e a2ec0ba3 340e01ea c57dad56 abd3c5fb 2ddfab99 47d301b1 9d0c4b3e 70cddb93 88e9d27f a8de9ef9 78ac4e70 ba6edd10 4a492a4e 2ee875c3 8aba601c 612a9b43 57b7542c 9e0b7460 bef4cd6d 65f582c7 b00f4ae4 6a47f7f9 8c508898 e1e39101 2f3406c3 174df649 af54a2d5 5456fb8f 5917d0d2 e4b52451 80e7006b 68a649ca 1f67fc41 faa6f99f ba509a4 503d0906 74217a7b 4538b13a 2293fb0c 1a87aea8 1c03f28a d85389ef 4b9ef877 fd8c3567 952211e9 67d2c0b0 a30002e8 c082de 7b919c24 9e715651 bc2e0e82 a4791144 6f54ef28 ffdeb329 1620af23 12c0f2f4 9b45d5dc 72083fed 1443c1c4 61d07208 c47a0340 35162a3b 1d66a703 6f912c72 4a7ff6ac 33ad007b 3efb830a f00958b2 ab133074 2cb6724e d1e3138c 6cd4b87 726ab85a fe71e5f8 83254061 ac5ad929 f8cd40a1 39849ca4 2efd9ad4 ca19d8b2 53fb53b2 541ff36c 4a340299 d529d5e c436ef4c efeae69a f0c53fb9 889f620a ad404215 b459b81c 49f96285 7bb4460 7ed9c4ec 917aa535 69cd721f 3766eb10 87244a09 235b296e bee7898c 4d1e2c38 f6944ab 8c7b4bd5 32cf2f1 9726eb79 b5c60e69 591af002 87dcab73 7edfdefa 59a1ff08 80907dc3 ef686d02 bfe66373 2ad464f1 c9b3486d 10c7b22f 82c6b901 87fb7704 f55b3bf8 adb11e5c 1a170b09 a8ec66bb 82195fea 81a2c273 ca983d4c 8aa373ac b1a8f3e5 6bb588ed c0e4ddc3 b531cd18 8f36f796 a574647c ab49c572 235d959f dbe3c6bc 468cf6d4 5fd44d17 91fb76fa 886b73d9 90e74f88 cfd99a6d 519f5854 baab2d00 e7a8ffef e4c957ea ae71bc73 2d1ff661 9588a206 301fcdfd cbbc7ca6 6602c487 15f28a31 9a42e1f3 81c74a92 7bd92fe1 c3a3fcdb 758fa618 d2a83e fcc50d2c 40e61733 5b5f149 2f27173c 7e0e2d8b 294184cd 10d050b3 1b9fa8ef cc27df8d eef337f6 e9a6a5fa 20d27681 2f4d5852 25a3da35 21a862e6 5ac2a68f 31966896 bb086d1 c0bd2015 eb1b4c94 f408f867 72e14caf 70155128 7dd8fd27 8bf7b6b2 a3f8c4e4 60db66db ae213b37 3cdaa4ad 6324595e c1019f1e b148e75f 9f834798 17d06956 4bfc9185 8cb36c9b 7f3077b4 3a27ab70 8a6a1803 22202254 81c16be4 7dac3c75 6b4a6d39 a60c9cd4 1f4c483a f04909e7 2fe9cd e43ce566 7f068794 d1f6e20 4cedd19c a6de09a3 2acf1252 9a1de047 76682b27 9df07720 502b4cb2 8d6500fa 3d17980a 36b6eda8 10bbbb17 d4ca7f5b bde585e 32b49478 bb5e179e 1dc27555 83948626 7a2ec3fb 1c07cebe dc71acb6 b0a90bf3 49c63551 3c73d2d7 6ace5b53 5e2bf356 255d54a1 7940ef55 92582055 6eeadc47 414de968 14aa4c96 c5a3dff2 4cd73930 ed5d081c bac01ac0 2e7af176 54974d7f de641d42 767c6e6 a45b424 6fa3ba62 b590034d 9214aecb 6fc0ec66 c3bcec1a 3ad769c6 d8807b43 24b63178 480dd82e c270807c 6e407055 90644a8f fea0c00b 3c4fffa9 8b15ac40 ae2fbb39 88220b89 a1000dc8 35a08323 a1a0aa5 ee58f625 ee8cff52 363ceade f28aba60 1a8c1cf4 7ae162f5 ca7bfa78 79cf706a bfc270bd 6acd4455 f7885483 379d8b0d 782c0707 f80610f e59946b4 fba0731f 2f7cf715 30f348ee 5854a71d 272a87e1 710d11d6 a811827c b819ea8f c484c7f3 f7f001a7 e9b495d6 f060d987 ff5339f7 41050971 e135150c 105dfee3 e3f4db9e dcc2f5c7 770a1195 8f4f3dc ed182048 8954837f 1f230cd7 2b5cb9aa 1f3d8312 acc94733 6441394a 1c5219ce bef9a84 e4d0e57 f7501b4f 2e59703c 147a55f0 ccdb6abd 7c480c8f a4bd655 c8397a6e 30603ff8 dac89ab8 1696ed2b 71ebf124 532b7774 57253a39 8abe9fbb a712901b 90315575 ae193580 9d180e05 965ebec4 bdc2db9a ce077867 4b2287fa bff29837 8c1dcbc2 41c251b8 3d7dd11b 6ad5d8ab 8ef50cbd 44d68559 6d0e0a25 9f430c11 74925dd9 6f263cac 2a0ad032 53257861 dc75b310 fb596dcf 9a433c75 f0a7f9e3 44cdac9c 3de0f1ba 272dcb25 b7a53e85 2c06bf50 8d93d68 2bee3059 ff7cfdac 1ca79120 eaacaeb1 5b394b06 373c0e9b 471171ed 220fc3aa 37d32ebc 5f8f89be be9f40a5 a46e57b3 6a1deec3 ad0b0087 8b6a8734 c2b52154 b15fac94 e50ae7c7 65506017 4e892f6f 60ce079 4bd4883d c1300d52 3d1752f7 37e568ec 30ff5faf 2d4c6789 26bda19f bd2d01a 7a262458 f21a26b4 1661a450 56ee38cb c9e0d056 109f5fbf aecf28bd 6cd33dfd 1fc2ec3f 301d0872 908bc2cf 64d3d9f0 4dfdebdd cb832ef4 f777b037 f7204a02 7144a2f 117c788b fd8ded58 2467bcdb 27b47b15 5144d0bb 5fe24576 26be5761 ac94b3fc eb8973a5 8840db19 7e1aa4c1 27737115 d1654eef dc20b629 3a53e62b c33038d9 c63ace35 e051e39a c4f3fa3f 1f1a1d45 851a785b 727b79d7 e6d30bbd 494dbb40 ccb7621 223415a2 19e2fb9 fd878cac 7aa3846f c2e494b3 477fc25c 8d96f46d 3b21a036 4c61946 890a31dd 60b9bcee 7832cb98 ba019bd5 b62e2014 fe1260d0 4359d469 e9432530 c6845a9d c0051e0c 8d5a2c0e 9712f6c ec87007d 5e3d6638 344e4edd 1cb1a5a1 1b2c7e0b 6dc69d1d ddee965c 14195c33 17855c58 fc957274 ecd59ecb 61ccfc26 3d91e455 ded389ab dd6c4ce8 c95ffcb0 d2f8716a 569f8d59 84ccdbde 710aa1a2 9f734d96 cde7f42b 323b4993 263b0419 7b313370 23949fc0 5a92b61 7b41579c 1d5896c cd6f6a55 1197435c 65668eb4 7d2ba973 e8b53690 660b8a8 4567df71 adc4d81a b9cf1165 fe729bb6 2e0ff4c1 34346774 e07608e2 a988439e c9f68597 110969e8 966fe64 313966 92b5b204 2c0641ba d33a10e6 bb9cc045 5e62182a ce5c26d9 7b342e61 d1ab0db0 7e069a52 b36771a4 88c3339a 72ed1b24 f1317b2c d60b9716 c48fdd6d c2d8d92d c473568f e8d3231c de803bb 47cebe8b 7ac17488 a52c00e4 e0afa1e4 313b8397 c4f0a8b6 4884b6f e0b13c65 2cc717c6 fce23435 54b8984c cbe3b03e 1d624ff8 8d99929",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "300",
+              "num_trees": "300"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "1",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "1",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.8187644E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_bosque_300",
+      "fold": 5,
+      "iteraciones_reales": 1,
+      "arboles_reales": 300,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "604ae21b d33cc0bf a2288d3d 9a94b23c e13ef27 cea572c8 5973a0dc a06a7430 af297fe1 b21197ec 7d873c6a e5b7f2a5 2ae46bc0 54880a71 720427da 38cca75d ba5a3263 6a297c4f 283d5c98 b96d01b3 51429b2b 48dc6ffe 4441063a c74d0dce 5d812b8a 2450b728 d59cbf4 27d9fdaf d0b52773 4d102a92 e814417a 92c85510 8e98eb4c 10a801d8 c6bdd3ef 770767c9 555cb669 45c57133 6a267729 cd227418 4cb7cd0b 5ff7c3a0 7c986263 c0444105 6bad631c 68a9504 4fb4e26a 3df12956 7871eb62 8e09cb96 37b31ae ce99d1c0 9fb4cccd fe02849a f1db68af 4c138d95 ac6d99df 6c908086 5d447c5d 3a070dce d44b7534 dd18b43 629d1c82 62b7339a 15ce541b 70c917fa 10434082 64eff932 4915e5a5 4ea20445 9c7ed10b 10d07573 151a0f6f 9623c218 e25a5cde 16da3900 c746dec7 1bab0bbc 4ce43523 5789759b ebff921c 8b375b94 9eee8a0e c7673662 7b9882e4 ea9d37da 6e9b03ab c5a984cd 8328d115 c41eef1a 3fb029dc 7c6c952a 4e0e3f0e a2ec0ba3 340e01ea c57dad56 abd3c5fb 2ddfab99 47d301b1 9d0c4b3e 70cddb93 88e9d27f a8de9ef9 78ac4e70 ba6edd10 4a492a4e 2ee875c3 8aba601c 612a9b43 57b7542c 9e0b7460 bef4cd6d 65f582c7 b00f4ae4 6a47f7f9 8c508898 e1e39101 2f3406c3 174df649 af54a2d5 5456fb8f 5917d0d2 e4b52451 80e7006b 68a649ca 1f67fc41 faa6f99f ba509a4 503d0906 74217a7b 4538b13a 2293fb0c 1a87aea8 1c03f28a d85389ef 4b9ef877 fd8c3567 952211e9 67d2c0b0 a30002e8 c082de 7b919c24 9e715651 bc2e0e82 a4791144 6f54ef28 ffdeb329 1620af23 12c0f2f4 9b45d5dc 72083fed 1443c1c4 61d07208 c47a0340 35162a3b 1d66a703 6f912c72 4a7ff6ac 33ad007b 3efb830a f00958b2 ab133074 2cb6724e d1e3138c 6cd4b87 726ab85a fe71e5f8 83254061 ac5ad929 f8cd40a1 39849ca4 2efd9ad4 ca19d8b2 53fb53b2 541ff36c 4a340299 d529d5e c436ef4c efeae69a f0c53fb9 889f620a ad404215 b459b81c 49f96285 7bb4460 7ed9c4ec 917aa535 69cd721f 3766eb10 87244a09 235b296e bee7898c 4d1e2c38 f6944ab 8c7b4bd5 32cf2f1 9726eb79 b5c60e69 591af002 87dcab73 7edfdefa 59a1ff08 80907dc3 ef686d02 bfe66373 2ad464f1 c9b3486d 10c7b22f 82c6b901 87fb7704 f55b3bf8 adb11e5c 1a170b09 a8ec66bb 82195fea 81a2c273 ca983d4c 8aa373ac b1a8f3e5 6bb588ed c0e4ddc3 b531cd18 8f36f796 a574647c ab49c572 235d959f dbe3c6bc 468cf6d4 5fd44d17 91fb76fa 886b73d9 90e74f88 cfd99a6d 519f5854 baab2d00 e7a8ffef e4c957ea ae71bc73 2d1ff661 9588a206 301fcdfd cbbc7ca6 6602c487 15f28a31 9a42e1f3 81c74a92 7bd92fe1 c3a3fcdb 758fa618 d2a83e fcc50d2c 40e61733 5b5f149 2f27173c 7e0e2d8b 294184cd 10d050b3 1b9fa8ef cc27df8d eef337f6 e9a6a5fa 20d27681 2f4d5852 25a3da35 21a862e6 5ac2a68f 31966896 bb086d1 c0bd2015 eb1b4c94 f408f867 72e14caf 70155128 7dd8fd27 8bf7b6b2 a3f8c4e4 60db66db ae213b37 3cdaa4ad 6324595e c1019f1e b148e75f 9f834798 17d06956 4bfc9185 8cb36c9b 7f3077b4 3a27ab70 8a6a1803 22202254 81c16be4 7dac3c75 6b4a6d39 a60c9cd4 1f4c483a f04909e7 2fe9cd e43ce566 7f068794 d1f6e20 4cedd19c a6de09a3 2acf1252 9a1de047 76682b27 9df07720 502b4cb2 8d6500fa 3d17980a 36b6eda8 10bbbb17 d4ca7f5b bde585e 32b49478 bb5e179e 1dc27555 83948626 7a2ec3fb 1c07cebe dc71acb6 b0a90bf3 49c63551 3c73d2d7 6ace5b53 5e2bf356 255d54a1 7940ef55 92582055 6eeadc47 414de968 14aa4c96 c5a3dff2 4cd73930 ed5d081c bac01ac0 2e7af176 54974d7f de641d42 767c6e6 a45b424 6fa3ba62 b590034d 9214aecb 6fc0ec66 c3bcec1a 3ad769c6 d8807b43 24b63178 480dd82e c270807c 6e407055 90644a8f fea0c00b 3c4fffa9 8b15ac40 ae2fbb39 88220b89 a1000dc8 35a08323 a1a0aa5 ee58f625 ee8cff52 363ceade f28aba60 1a8c1cf4 7ae162f5 ca7bfa78 79cf706a bfc270bd 6acd4455 f7885483 379d8b0d 782c0707 f80610f e59946b4 fba0731f 2f7cf715 30f348ee 5854a71d 272a87e1 710d11d6 a811827c b819ea8f c484c7f3 f7f001a7 e9b495d6 f060d987 ff5339f7 41050971 e135150c 105dfee3 e3f4db9e dcc2f5c7 770a1195 8f4f3dc ed182048 8954837f 1f230cd7 2b5cb9aa 1f3d8312 acc94733 6441394a 1c5219ce bef9a84 e4d0e57 f7501b4f 2e59703c 147a55f0 ccdb6abd 7c480c8f a4bd655 c8397a6e 30603ff8 dac89ab8 1696ed2b 71ebf124 532b7774 57253a39 8abe9fbb a712901b 90315575 ae193580 9d180e05 965ebec4 bdc2db9a ce077867 4b2287fa bff29837 8c1dcbc2 41c251b8 3d7dd11b 6ad5d8ab 8ef50cbd 44d68559 6d0e0a25 9f430c11 74925dd9 6f263cac 2a0ad032 53257861 dc75b310 fb596dcf 9a433c75 f0a7f9e3 44cdac9c 3de0f1ba 272dcb25 b7a53e85 2c06bf50 8d93d68 2bee3059 ff7cfdac 1ca79120 eaacaeb1 5b394b06 373c0e9b 471171ed 220fc3aa 37d32ebc 5f8f89be be9f40a5 a46e57b3 6a1deec3 ad0b0087 8b6a8734 c2b52154 b15fac94 e50ae7c7 65506017 4e892f6f 60ce079 4bd4883d c1300d52 3d1752f7 37e568ec 30ff5faf 2d4c6789 26bda19f bd2d01a 7a262458 f21a26b4 1661a450 56ee38cb c9e0d056 109f5fbf aecf28bd 6cd33dfd 1fc2ec3f 301d0872 908bc2cf 64d3d9f0 4dfdebdd cb832ef4 f777b037 f7204a02 7144a2f 117c788b fd8ded58 2467bcdb 27b47b15 5144d0bb 5fe24576 26be5761 ac94b3fc eb8973a5 8840db19 7e1aa4c1 27737115 d1654eef dc20b629 3a53e62b c33038d9 c63ace35 e051e39a c4f3fa3f 1f1a1d45 851a785b 727b79d7 e6d30bbd 494dbb40 ccb7621 223415a2 19e2fb9 fd878cac 7aa3846f c2e494b3 477fc25c 8d96f46d 3b21a036 4c61946 890a31dd 60b9bcee 7832cb98 ba019bd5 b62e2014 fe1260d0 4359d469 e9432530 c6845a9d c0051e0c 8d5a2c0e 9712f6c ec87007d 5e3d6638 344e4edd 1cb1a5a1 1b2c7e0b 6dc69d1d ddee965c 14195c33 17855c58 fc957274 ecd59ecb 61ccfc26 3d91e455 ded389ab dd6c4ce8 c95ffcb0 d2f8716a 569f8d59 84ccdbde 710aa1a2 9f734d96 cde7f42b 323b4993 263b0419 7b313370 23949fc0 5a92b61 7b41579c 1d5896c cd6f6a55 1197435c 65668eb4 7d2ba973 e8b53690 660b8a8 4567df71 adc4d81a b9cf1165 fe729bb6 2e0ff4c1 34346774 e07608e2 a988439e c9f68597 110969e8 966fe64 313966 92b5b204 2c0641ba d33a10e6 bb9cc045 5e62182a ce5c26d9 7b342e61 d1ab0db0 7e069a52 b36771a4 88c3339a 72ed1b24 f1317b2c d60b9716 c48fdd6d c2d8d92d c473568f e8d3231c de803bb 47cebe8b 7ac17488 a52c00e4 e0afa1e4 313b8397 c4f0a8b6 4884b6f e0b13c65 2cc717c6 fce23435 54b8984c cbe3b03e 1d624ff8 8d99929 daf18ba 607942ad",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "300",
+              "num_trees": "300"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "1",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "1",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.8187644E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_paralelo_300x5",
+      "fold": 1,
+      "iteraciones_reales": 300,
+      "arboles_reales": 1500,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "ed389c3a 613ddf42 e0908985 c6f4b563 73ec8544 47f020c0 afb35aab 3f23c2b9 fa3403c4 1e4ebf71 39108f8f f528ca25 68ca118 c0d849b6 a156edb3 a1acd443 264cf798 532be011 62ba0a92 3afd3a14 ad21314d e8f96e3a 57a8df5a 36124ac1 1f33aba0 e85f034e bd9b390d b7af8346 c6710e55 6a432e72 c8ef08b6 3c947c8 6f683b19 20d989cf 32d19bf2 ec2bc72 704a4eb2 4dcab850 5a778d92 24dfe1aa 43f3441f cd3639f9 a0df57fa 6acbcbb1 a699a7fd daf1e6ce ad2575cf e2808292 8c1dce37 7d866f81 e01be1b9 d87d1a98 dfba2030 42bf60f2 178a04d5 c91b3511 ec7d62df 4ac1c48c 9c7e777e 874f84ef d8429c46 e061fd02 830e2a35 84b20c5d 6f593bc 929d9b94 33ee43ea fb3a7427 bc127db7 bffae406 a1e04b6a 3bb8fbaf 677d7eb1 cce2c666 4e60cf64 a3d350e8 ac6c5e14 41e6308f fec59167 863c789b 7f59b8f6 5830e32b 4e5e9818 878a602b 7a7d1f96 2d9193e8 4ac947f 9be159ec 5a236b08 128c39e2 872b2a23 e80013d1 adab7d28 b7589c2e 66b51e09 b4ba7199 ecbdd71d c47714ee 5419ac4a 37c097dd 4bf9cd23 8b4a13e9 13af2cb4 1100f9af 4c070965 e460333f 59ce003e de67ceed 31d8e59c 2498301e 9c7f4483 78104219 63c5f483 f2cb76c 54a29670 d2117d89 331e04e8 fb085c51 9949c345 a5a53891 5e835a7f 7385d729 b154935a 939f3f28 fa530ad8 f3d6560d 3e124909 b78bb2f6 439e9c4a 7f975dda 9cff8f69 a4d53f7 5604472a a28baa0 69f38a2d e9a59d93 3434a400 3a42c662 e7285d26 d2742bdd 4f427d4a 33c16c1d de6ad4ba 53e4e067 965bb9a 884ca2ac 344d3aba 1bb58fd 2196565a 9286ac68 f7d3169e fdf75737 1d246a2f 204e9684 5b73de40 bd626de9 8c65e986 320869df 5b4a51e9 8d074a3 788febb1 9ec7a155 184473fb 6d9393ac 88a011b9 3d535147 d15a8966 a50c1ab1 7488defb 39014cbb c22f932f 3fb904eb bd3eb5c2 d43ca845 ac89e5ca 2170410 4d98d98e 3dc1d320 24271381 a94276c2 e97e5dc2 58107da2 f894b70b 6917cdb0 8ea584e6 b253230f 5d0ced5d faf460c5 a0489396 3699d469 b43444ee a1a71c3c 782dec53 33a6d640 58ef2ff 2f6e061 a52b4c3a d8769f71 833aa8db 99015abb 389f2307 1193d53c b1a2296 83345b2c 194a6b9d 16d535aa 4dd20930 9660f7e cb13e6b 6d774eac a71c38df 73f1e3bd be06928e add95b4d f7f96f5c b52e5587 2eea7700 7104e722 60c16a81 49623bb2 2c194434 229065c7 29ff498 cc469e3f d8af7dc2 8640eeff 4a4e4f59 a78db51a 183cbb61 4f08567f b064ead1 fb302382 6dca94c6 d382b302 a732c29e e3851505 ae306705 8b736394 ef976b5c de0744ff 812fe6a4 292b830 5e99afae b9420197 872f1dfc 1f520875 7caca506 97b09a90 4ac94cde ab6dd463 598a8a6a 8ec8ff01 f1c0de85 3afe6f9f fafb86db 9082c3a4 86e25f63 b5e40396 a6aa755a 38325a7a 98287e7a 407afc9e a716977c 40d80b99 bea89575 e49ced1 d439a877 bdc5b62a 7c9ade1b 162496c8 cfb9190a 85753bf1 e25ae7eb a7ad649d a6f92cd2 f2a812b7 65a9a8c5 575c91fd 642d53ff a6a2999a 2f97e802 83181a0c c2294c55 6a28d7c7 ee652824 48a0df02 a011ff0b 29195d4e 60c1cadf 45907899 73ca4237 ca29a9fe 7d971098 63a3029b 76b0b593 d3ba7037 ba9b248e 317e5358 feb3dfec dde1022b 6ee5dd0e 5b229978 f79b5324 952b6e7c 30b09d1f 71477a6b 178a7748 3a5ce743 b02fcab9 fac5b445 e16356fc aae8b415 8b3c7bd7 a1cbff76 521a01d4 e1bc9e1b 1b329447 9088f1d4 790835b9 b5e1af0a 1af375f7 27965395 c97bdeaf 7d6ded18 d752b8e6 8d4f2d6a a1b89643 683c519b 564091ce ff121008 97a49c76 7274e6c3 fbc09b5c 6af61fcd f5265a44 46879597 8973404d 6260fbaf 390a4251 b4ea1043 693a7f7 314a6476 bd47b275 9c34a7ba ccf6f71 912f18c5 fe92a68b 95e33230 d3bac3d6 ca4fbf34 ab7c74f 3d098f4b 7fd29619 c69ea8e9 5792c962 9819c6af ac4f69c7 99fb5d3f bf182bd4 5eb3bd1e f2b6e362 bacc08df 8db0eb8d b80134aa c1e3613c 969603bb 29ca9829 6d803a5f 287599c 5a790524 33a187c9 6e7cf9ba d5a710e2 97f7377a be466c7 9d85cf0e 9cfe506 b334db8d 5892713a e87b207e 309a0f99 25ef4418 a4c41b43 9cb79d40 853ab8cd a3ed62e2 1412a9fa 4ddcb9d eef30cff c89b8d78 3e2b8771 db27cf75 990bb0d9 fc4d19c1 c9418034 3ba5ccca ee5d388f f703d224 85705a6f ba133924 669bee10 b718590f 74c54b78 ff078ea6 c810bedf b657e510 4525d576 6758c561 ea0d3927 d82ee3de 817139f9 2a5f96b3 bad90453 4bab8f09 bfa08702 959dfabe 1ba4e819 ca85e338 76cb6dc8 6b69c028 af5c4074 93eb556d 2020348 4c8b457a 9e5364fb ca690641 a8f4574f cd90cf04 d40d9a38 5970700 4012b153 bbfc2dd7 346996e3 15bd3b5e ffb9b9c5 6fd549dd 20340dd8 c37df923 df52c285 65e74f60 2c1533b0 9271917a dab619cf 841ed6fb 1fc24e83 d6119de 369680b8 b5985042 841b7e03 1dd3cc28 eb30199 e629fe82 4636be95 5984e205 9313d07d eeddaca6 1e57f619 471a3110 f60a6ed6 f1bb859f 424c887d 3e2e8a07 6b38377c 976d0d9c 78411207 1b6be643 7fc24fd7 afe6209b 22cb42ad 8909cd8e 6555d290 6b0d3ed6 96d02b10 9ade9a49 bb7834de 298814f8 8f7db683 95f6e550 6cad4c92 779a09b1 546c159e ac8e1d08 789fec9d 21dff9a2 962c8d95 2ea6f74a 338492b7 60f1ead2 75b75325 12332aea 46588835 4dbd55bb d0977810 1a89b9b 2cdad5c3 49212d69 470b408a 887a18ed a6721aa5 cb9e328c ec35515f 1df06d8b 2872b06c 13f60bf0 9a36ac26 e17f3223 5d954907 174713a 509bd073 3de90083 28ea4cc5 beb1732d f1e68b1c efbea743 8133f96d e681f52a c745d142 e6bcf0b2 280020 bbff9f8a 2c11dcf fb631c9 b955af0d 1a7ee295 f9a23858 2b585dd ea259908 556d7c79 6faf889 ade45318 9673d577 e9383a77 8c5c4c0f 659aab36 2743e7df 88601d0c d9bd887e 4538b304 4215cb4b 91736d71 d7c736ef a54afb13 1347d715 798f1ea9 b41cc4a6 fbf1988f 386517be 7e379b56 69b45bc3 63558d8c fb829184 9d6518e4 7637839 7eda206c 9ad6eba3 5764a2fa 778b2dd6 b4d83161 23e03971 6f4096a1 b9e0a5da d2ef279f b4594b8d 8f17fa40 7b9ed934 d5029de0 cfe0b4c0 e9b438ef 1b4468ad 94a7ffe0 77cbd54e 8a0e9773 bcec6df1 d9b031f9 aa8ba5ed 5cbe6af4 ebbcab23 d98f2f8d 84f2d1c4 c0e4655e b0283a66 84fb8d6f 75621a88 b8cdd78d 332f0070 edce0923 89f86952 63cc7b10 970d25f abc41681 acd7f147 f6d96e64 a9c13ad9 674464cb 8bc74317 44af263 69edb74d c5606b4d e2eb27fa 55a00a5d 636aacb 88c8a7a7 6ae9d13d e5f344f5 15789a9f 971382a8 3cb1e572 e647e9d4 25c56f79 a09658 9a717724 d678b60c 70aa3bf1 e79a7abf 1a8efee1 66dda1c 32aa317e 4b5c471d ab7ef87f a5043d8b 4aa6ed66 10a71821 ac6e2dca d8c17692",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "5",
+              "num_trees": "1500"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.818741E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_paralelo_300x5",
+      "fold": 2,
+      "iteraciones_reales": 300,
+      "arboles_reales": 1500,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "f2247b3a f80c8bb9 fba4b5a2 d069bc9a e6a6a3cd 4c519ccd d8a9acb 28cb681b a1462727 c41b2c88 a487db6f c245441f b4013d36 eff96cb 59b1805b 9a51232b fa876c70 4cc8cd4c dccb0ec2 cdc0fe64 69e37ab7 f948ea22 e9719ea5 483ec991 a9c31b21 9582677f 301c0077 9862c48 35bef7dd 645d02d9 bba59ffc 2f29e99 f6363a0a de2e79f8 3a3f4ca2 8c218e69 7809d341 939060ba 49ee41c4 73fc5fa9 9fef7c23 efc6c3cb dc9d92c5 ab93567c 34475ccb ce165f81 fadac4e4 13292dba ea431b37 f5e1bc32 9d90c9df eb1b9ab1 8045540 868b2e5a abb90a14 9b3f52c4 f7ba718 57f704e 8bd3537e 9fa881 b5a86e05 51334a65 16cabaa8 fc37cbdb 234e38e1 c966d0a2 d3b7d32b b63ee949 62097b13 751e12b5 a36d0667 a79d52b0 84f85407 214e935a 8359c038 b505a883 6824313 eeb17240 cedb28cd d0278a38 a2afd088 6eb6935a ab34432c 16c2ba1a 2134246e a9afccee 5f1b3a15 f8e5febe adfde0f2 9475f282 71c8e68c d60a26bc 859e9d5d 2c8b895c 4996e479 8d1a5d66 737ea2b2 d87771ff 4838d8a7 b9a26309 f63f7c33 fae451 b9fa15bd 9710e86a 5e3223a4 2e202f70 a3c03504 563abb01 8af141b6 23213aea 7f9c73c1 8df44ee5 cdc629 f36b8db1 4a5f429b 40e0b44c e82c6722 8f1026d7 daa93c68 ea857b60 b13995bc 75fbb914 4b0b37c1 e40085 2e93ff1f 2ef109fa 1779b78d 210acd4e 9301422a d0cffe5c fa345eb1 92e718b5 4c56efa2 fd8c76a9 a3a6c732 baad7015 211d8fb9 1af2f2c2 7e265f5c cea99bf6 336cf011 dce39bd3 57a3d87f 71093d02 725d5ff8 7ca2b697 b0e42923 cd0f5764 7d078a1d 3b64ee1c 6108b8fa 208d7772 e555d7c3 be712503 ec146cc5 e579531d c1012374 c623b640 889944ad 886c144e 8b7f83cd 615da2f1 bb8941f1 ab42dc38 b703c77d 366ec5c2 c0c7a064 ec529d1 65b1110e 323bff2a 8a4a458d 21269b3 f9bf816d dfb7623b b76bff41 905e2157 d562f689 d516fb69 fabcb83d 440ab4c7 84792c37 d272d0ec 64e2c687 2e8d42b2 5abe8166 712e68e0 83b6bd72 d79beefa 88a2befe 727f3655 eb15100e d4fc13e1 c8a9438d 6978682f fdad75b0 ec9499c9 d14b65f8 ca363351 bcc6fd3c 83dd983 77c668d1 93640a78 20deed1b c913f6cd fce4fbe9 f8e930ef a9f86d3a f544f38d 89809a42 517c797c f8d84ec9 3d960c92 68fd14ea 82c0f506 8c06a2fa 7b69ec31 600b3a65 5458453e 4fa9a9c3 191c884c 95302596 b759e364 307df6f6 f6db993e 5f14b26d 8b2969ef 5792345d 3ffdc865 e19bbce9 bcf85625 14124573 e875b452 a7ceb6c8 60543957 8ff866de 20dda285 7b0b2b56 ac3c67cc e709fb88 35ec7876 38a5ebcd d530ebd8 18e19b32 40f7b6eb f8c7f4bd 479143f0 4d219554 ebd46958 95f3591d fe2916e 147a42b1 63747a2d 5097fb71 da8a71d8 7e9e58b0 d846f24a d905fda2 b70a7dfc 8ad6cd6a 495b1657 9b257b35 8d7dee15 1c02db16 4049ff52 50477e65 11b06280 772acc15 9027c86d c61c5a4e d660da5f 32daf1d1 f931a6f0 58b69d30 ceb4e927 9c132037 74e97728 2754900a 46fa288d c808402e adf614d e68c8e29 e6c7dab1 a2eeab81 445b3518 5aa26889 ed3ea66 bd281f6b af91d9cc 956a5240 7202c846 ed20de4b 6d20bf64 23a82c33 d475680c 7863d352 23361f1 33622d82 52ecd157 56d6b989 b57f42f2 8306aa71 3ef5e24 f599cab9 4c7b9665 8c0c8da1 9a189a65 fbd005ce ca33e24 752357ba f6712477 cb9b77cd 5f318156 11e7c8fd 333fbb96 bcdbcc9b 9aa80b3a ade79be2 eb53839d 7a161640 f8d7049b 2eb4c2c6 c3f28ed5 6556ced8 61b937a3 e1248a56 d4d53bf5 a87c8686 d3ddf205 4e7c85d5 5148ae7b 5fe6e3db 78f4c4c9 47d93818 7156024a 951022a4 88f35c80 7d6bb900 305f8e88 5c9f8137 cab1f371 f2317354 5a5111e0 1b355c0d 1664f288 3eba0b8f fb58b8ef 1bac3147 cebcf7c8 50a6e3af b3510e05 bf2dc4e7 dce1fd6b aba9153b ec0477a7 209a82e2 a904e2d7 5f501b00 ac38110 932d51db 38072939 4729988b 761f576f aa84ac38 28900798 f28e60d0 62ad5b20 2d14b7a7 917d7e19 8a0abf6a 622f329b db273905 cdd26dae 133a36b9 7f4ab1c1 f8dfb7ad 21e7d1cf 452e8b99 137d5b4a 2f47b7ee 10012d6f 3095a444 e946b20d 82469b38 7b835e6c 11b115b5 a64b5810 bc63ff 1ee16283 c78b3970 880465f1 6b6b18c7 3f59aa0d 7ce7df4c 3f4150c6 66703fe6 d6832952 6ebee016 e9c78119 ce2e1fe7 82340090 1c4ea83f 937e2136 cbd1e40c 5ead9ff8 ec44271b 5d9f07ff 90cdb700 b66f3c34 24d1b121 f26f4841 763658dc 80409171 3ca46a99 aa18e197 c308a27f f2239697 851fd475 15a10985 a09a4ac 58bb91f9 916ff468 c32dd23b 946e645b 482aec3c aa7a40eb c5522f03 e37cbd3a 456c0657 45848e2a 628c6b02 ba36c283 c08acf5c ce328440 3bd7649c 75657a3f 14be7c74 4a365317 8483f363 9cf9a26 f8db2da5 58aff51d a1a9323a 7d3934b0 334ced54 21a4e98c dc74c39b 435f07a9 b985bab2 f8a44058 e0695b54 93ae9cb9 a77029ba 270fbd98 7aa0a283 da2f214e d89b350a 9e5a2462 1ca989d7 6a588216 4783dcb7 e5b19cc 575fed15 b723798a 6da49ed0 d72fcfef 59b3ba41 96f08c9d 6ade26d7 2e5c50f9 562be8b5 c174a9aa 62dc892d 7be54515 11144eb8 ad4ec4a8 aa9cf8e 6baad250 da7a78e0 fd634fac 1cc98257 268858f6 be44dd7 1eda2e9b 81e9c652 e151733f 8c4bf714 12a75d34 e3ea1be8 d80eb9b9 392dffb7 9d1a4b2c 345cb541 777ded2b c5794692 b0de64dc dfae0cc9 c6c8ef6c 9a8686e8 48c383f8 eb5723cf 5d2da63 b189b045 cb11fc4c 5f309890 e7f82249 dd8d5342 db40e6be 7fe97614 1134953 7f075637 be987160 37fa5ef3 fd0d0680 32fdc16b 27955ab8 e93ccace dfd34e31 a2bf40cc 5cecd63d 1a749aa8 af3430d 118d1741 29f08d 236b254d f2bad532 d4758299 5be87b81 719b77ef 5d938c7e c0b3f53a 9d31a5ff 8a3ec7b1 6a5527eb a1152775 7ef51f21 d9915c9c 4682b04c c820c5c0 aae9bfcb 76da0699 bea4cfd7 dd24f402 aceb37a6 622b3fcd 7c6a2c3d 47911c06 2208659f 976d919a 43a248ef 6b9b5f76 585a1a93 8d010758 d43ae023 8fac0c3d 19330667 102fa66d eb77e6e4 a25fac84 f8603ce 460e42a8 d389aace 17306b84 c403e30d 87a42409 ecbf466a 28c51a09 b8b5a207 447ec085 ddc73270 9516f541 cd91f813 85853604 21a8b612 c09dc983 1f5eb090 624429f9 3e911e55 37ba3209 98fc04b5 a6123203 bec07f9b c2c43ea8 f20d08b4 55dfbe74 f3daed89 a3a9b7bf 4a1dd5dd 6f893646 f71142ee bbb0c3e2 34fe0078 86b17616 81002f6f c8270d77 6421b8fc 3a3e0138 709faf6a 46f07876 faa6aa4f 63eb9f03 b49e2d4c ec199332 dcb09431 d7e7f3a3 457b15dc 49286ae4 37e23bd3 a91810d7 c989dd42 1c4410ac 664dc7f9 bfcf9887 146f4004 a649cb19 8cd40de1 57c415cf 2486668 23231a03 c6f95a2e 2329bf64 9b117a45 143c1591 cf92fbb6 57acdd8b",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "5",
+              "num_trees": "1500"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.818741E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_paralelo_300x5",
+      "fold": 3,
+      "iteraciones_reales": 300,
+      "arboles_reales": 1500,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "376047cd 32cf1689 33f88750 bf409c03 44969440 2f326a62 6b32ed93 887d4d2a af78aebd 265b522 7ae496a2 c0e6041a 632532d1 1d124cb2 f39e986a f0d16af8 20e6241a 4b82009e ed57897b 29529a55 ba46d4fc e3c1167d 2c2f5554 fb3d3811 27e0ebbb a919b779 8df953e5 2362edb1 499f64fd ac0ab7ee cee8dda8 3fc12341 639311ec 46d603e6 cbc9d658 fbff16c4 14d7a1c6 efa58cff 5a16fe84 533e6532 b6c8c4cb 4495b073 a5cd5c59 c2dadee8 f3332a2c caa25b99 e474e0e9 f8719aed 3a7f5b35 2bb07fd eb17d36 a8698968 4b3239b4 549fa810 2d5bd9bd 310ccca2 4676abf9 1882498d f230001e 7fe898a3 ef55aa10 7f543b56 1bb3bee 986d767d 3d7e2b30 7d52ee63 8943655d 2df8db1c a8f00e48 3b82a0be 44e24461 d6461e0f 78bbc807 14d7c94c 7852b83d be1cb6db c5d0b5d5 6d20a116 6189ad9d d375eb22 a16caa45 49614a48 e05a0208 a4d7ef8b f2b2cebb 438c9cf1 99c48012 be2ede0b 7372c6ce d63b7ea4 1adc9ecf 41518cfa bed6a45c 2e7b7388 ca042874 d2c468d1 22b35114 f6cab053 59895f77 24b81dd9 154e3fe3 9cf40f3e 449947c7 98d20696 508a8b62 77ffcd88 2f600a45 5db324c 67b11b1d 218f27ab cb05157b 9a200136 c750d869 21909cf2 481f5195 9f0385c2 b587115c 21b03a9e b46f8386 b77af815 44daac37 82ecdcf9 1cbf5730 630b49bb 2f8a53c8 93e24b25 331ff50e ec6e94a9 b2177da1 371838e7 6eaaae8b bb549cc4 92779bac 5352a7a5 d1c2efe1 acaa9611 cda981d3 e76636b1 543a27cb d39b2fda 83a23d72 4c00d5a5 e140434a 8a28b575 a1a825fe b63749c2 6b7a8d5 3ac6263e cf448b21 e18dc08a 15e72c10 27df0071 df18092e b3e6fb7e 22dcc7c5 24a69364 c31cc521 aa310233 1a2fc24b 26f15387 ca8fdf81 5041bab9 cb07ac1f 528bd0ea 92bc3592 c15b16fd 62f5bd73 e205030c d3d50f73 6a07be6a 1dc08560 ae68892a 851c93a4 b30fa502 5f407b0b b8d53457 99ba3e7 cccd9b9a 6c56cf8b b8a14120 585c36ae b6b53537 9fe48d28 db9df24a 91a1588b 85ad10a2 3ea95afb 462c0b57 1b0a801 b329f76b 2c2232dc 65310e16 d671d2df df21564d 26a81a56 80e74c05 394702e5 af163850 f52804a9 b5049d13 cae28bb ceaeddec c627c41d 9bab8ad2 842f221c ae5696e2 7de37db6 172ca137 dff21166 a62201db 2098a0c3 176fa7c 2d35389a 72b8c42e f89722d6 2b478850 9df2be2a a3b0c220 451c6419 bd69451 f97c8443 bd729154 26fa169d 9e429a21 95454780 8a07a2aa 2422955c 49abcf81 9a16271b 91a86d46 f9514c7 19db0607 778d43ce 546b0265 7f857ce0 d80a403a 2ff4f99e 41293f30 8a73b324 a275cc81 bcb94158 f85ba3ce 74f7a986 a1f97199 afe86a63 9de62205 e52e7080 66d059c8 b324e9c6 452255be 52ebc7c3 f3711147 a15dcf93 6875f9e6 39923a34 9dee6ed9 26c92efb 735d8220 4177d5cd 483a4d9f 719553 21d2da6 16e98ed6 3ff7e921 d02c84fb 11c4b0bf b30ca68c 8b288965 a8e60f4a 9f5e717b 3891a4fc 6e823ad5 229a9691 61f9711e 7b0c2213 e03e3811 1a1e35c6 891a14d3 e673dab5 945d3ed3 c50094ad cb1a3a27 7bfd55ba 2fabca12 7da59617 2e635366 f864efd9 49b451c3 c513dffd 6a725f5f d6925f5 f2512f0c a8a7f023 d6cf70b7 42a10593 91ab7ff9 ffec140e 9b328178 8a46845a 184a7899 c694784e b5bf44f6 11d41b2b c493191b 401c2384 e151dea6 e44b97ff 8bbf2234 29ad1f5 3ca081b4 aa15080c b6553c38 c31e41e8 f58db88f 8a134e34 b23771dd c4ccdca8 91b623b1 f0a425a 654348e5 7f8dc2f9 800d7c89 49a23dc0 8cc267b4 928776ef 9f942c10 90234abc c0c35750 7bda3301 203987dd c500e0f3 feaca7fa c7e249a f4d097ad 58d2aede 14fcec15 a30bbbf3 b167b0c7 a5a3c665 3a5037d9 7abb6e7a 2a8dbb2e 35a757ad 19893d10 4da74b71 6ddfafa5 7b5d8393 c0be9ec1 7e31aba2 36f14b1 29c5b4e4 fb50971b b6a0bab9 487a43ea d9da74bd a5b95d9b e7e5228e 2fabaf2f 9d113e79 456990e af6e945a 1cb07499 ca62f193 a7af4ccf a5adb531 ed3bcfbd 576d89ee 409e46dc 46de480a 47942f77 64caa144 b1b22312 e81058c f0167948 4835818e d94e12f9 e8b50837 e1b49028 fcd8dbd3 9f19eb0 b5567791 39978799 3e6abb45 1819caff e4d8e427 847ef258 15e5acc6 309c3014 e58b7b64 5b86f4fe 25e506b9 449f7e41 e2d60e75 59f08a18 3d0711c 2bfbfb92 ec184bb6 285c9ede a5de0fe4 6034aa78 27b2e6fc f9a9ec3f 362e94c5 c1f6b26e c8497d5d 1efc26c3 8d27de4b 53342326 62d2c8cc c2589747 8f59f836 f173315 cf56620a 48fffcb2 e4e9bf50 2b86a2ce a56ef9ef c965744d 75def2c7 446f24ca 88722de8 a662e3d2 b09fb96c 9a941ba8 a60fad25 4f0cf06c ad28711 24e594b3 177220fe 49421e23 2633acb9 a7aa8259 33632a4b b7d2c03b 72e3b871 30e00916 71d287c1 34a1f8f5 88dff84 202e6e89 9b0fede0 f55368a 2bfdb0cd 2cb7e6cc 244cf2be c861f2a4 8d869d18 818fc1cd 53a5722a ff6b5af4 ed0260b4 f6e7af21 f959daf3 6436954c 54540044 427e1923 f7bc57d 8a37739e cdecc792 4b5c5fe2 8c397054 4a97b064 2bb44ed9 b5813505 57db16bc 5842e940 4fe16165 639fd780 8a96f655 fe5eeab6 a5c97f1f c336ae5c ff7a7b87 5d2c25fa f7615faf 41cfc26e 8e8f98e8 82409c96 56be2ecc bb53adc0 8c85857e 65a0b1eb a2f5a372 8b1bb3c5 42f744e6 7cb69d0f 688c1ed dac89990 3d703d90 828a4bd8 5445b85c ebe91210 92a018d0 7bf40aeb 258072ea b4165da7 6f21526b fbb5b1e5 2909c7f5 5f55fa0b 4b783fee 1cfc7873 dec94b9 ceb4b14f 8349eb23 9d963012 852c5b5 27e128a 3eca9204 b7b03793 41f4ff68 d1737359 dbac747f ba1d873b 29c6636c 9d07c2ce b1072937 77d828b1 773f7415 f130701b 7920c4f9 65d313a e04d4271 625ccdfe 17d83ae7 4525cc26 6326cfab b7c55fd 5f15c64c 8d3f0a7f 1fbed0f5 ede248fd 5ae95bdf 953e0402 786797c5 9889344f a1cc62b8 4669504d 1da42e9d 10aabc78 fe0479db d44bbc8d 81148537 f26dbcb 91e6689d 232f9c8 e7f13e3 9ed06fde 2ac8f109 9dedf26f 8ff48aba 8bd26e50 2332bf41 1c94865c b49f94a 1e8945b2 b162bb12 d337f616 92cc1cb3 d6b80a87 a2c8c094 78e2477b 1b4a3a4c 30732f9b cc6d9bbe 60641928 99ddd898 938fdb9e adf2a19 57c55ffb d424391a a88e982c 90be6085 d395956a 2d4991d1 3aacc4d dd19654b 6db4073e b14ef72b 70d4a074 9ffd7207 7466eea9 f5db9749 b40748eb d4408878 4fb7ccca 36673089 b0cadce6 5af19d13 8c58c7e3 43ff67a5 a3d40cad 8186f1e8 49233019 6b81e01 5f727bb1 6ed510f1 1a17fdc0 bdd0ac96 70f62f0c f788cdf4 95f83c62 136e0a6e e3909e6 322a290c c677900a f09b22cc 590b882e ef56d71b 52b9d5c2 f4f24d2d 3966ad0 8a41abce e13b7673 bd14df59 22f1cb9a 5510811f 7fdc69be 7da4225c 604bd962 d7badf4e 16a568ab b2686b9c 6ea0d88f",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "5",
+              "num_trees": "1500"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.818741E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_paralelo_300x5",
+      "fold": 4,
+      "iteraciones_reales": 300,
+      "arboles_reales": 1500,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "29c5b4e4 fb50971b b6a0bab9 487a43ea d9da74bd a5b95d9b e7e5228e 2fabaf2f 9d113e79 456990e af6e945a 1cb07499 ca62f193 a7af4ccf a5adb531 ed3bcfbd 576d89ee 409e46dc 46de480a 47942f77 64caa144 b1b22312 e81058c f0167948 4835818e d94e12f9 e8b50837 e1b49028 fcd8dbd3 9f19eb0 b5567791 39978799 3e6abb45 1819caff e4d8e427 847ef258 15e5acc6 309c3014 e58b7b64 5b86f4fe 25e506b9 449f7e41 e2d60e75 59f08a18 3d0711c 2bfbfb92 ec184bb6 285c9ede a5de0fe4 6034aa78 27b2e6fc f9a9ec3f 362e94c5 c1f6b26e c8497d5d 1efc26c3 8d27de4b 53342326 62d2c8cc c2589747 8f59f836 f173315 cf56620a 48fffcb2 e4e9bf50 2b86a2ce a56ef9ef c965744d 75def2c7 446f24ca 88722de8 a662e3d2 b09fb96c 9a941ba8 a60fad25 4f0cf06c ad28711 24e594b3 177220fe 49421e23 2633acb9 a7aa8259 33632a4b b7d2c03b 72e3b871 30e00916 71d287c1 34a1f8f5 88dff84 202e6e89 9b0fede0 f55368a 2bfdb0cd 2cb7e6cc 244cf2be c861f2a4 8d869d18 818fc1cd 53a5722a ff6b5af4 ed0260b4 f6e7af21 f959daf3 6436954c 54540044 427e1923 f7bc57d 8a37739e cdecc792 4b5c5fe2 8c397054 4a97b064 2bb44ed9 b5813505 57db16bc 5842e940 4fe16165 639fd780 8a96f655 fe5eeab6 a5c97f1f c336ae5c ff7a7b87 5d2c25fa f7615faf 41cfc26e 8e8f98e8 82409c96 56be2ecc bb53adc0 8c85857e 65a0b1eb a2f5a372 8b1bb3c5 42f744e6 7cb69d0f 688c1ed dac89990 3d703d90 828a4bd8 5445b85c ebe91210 92a018d0 7bf40aeb 258072ea b4165da7 6f21526b fbb5b1e5 2909c7f5 5f55fa0b 4b783fee 1cfc7873 dec94b9 ceb4b14f 8349eb23 9d963012 852c5b5 27e128a 3eca9204 b7b03793 41f4ff68 d1737359 dbac747f ba1d873b 29c6636c 9d07c2ce b1072937 77d828b1 773f7415 f130701b 7920c4f9 65d313a e04d4271 625ccdfe 17d83ae7 4525cc26 6326cfab b7c55fd 5f15c64c 8d3f0a7f 1fbed0f5 ede248fd 5ae95bdf 953e0402 786797c5 9889344f a1cc62b8 4669504d 1da42e9d 10aabc78 fe0479db d44bbc8d 81148537 f26dbcb 91e6689d 232f9c8 e7f13e3 9ed06fde 2ac8f109 9dedf26f 8ff48aba 8bd26e50 2332bf41 1c94865c b49f94a 1e8945b2 b162bb12 d337f616 92cc1cb3 d6b80a87 a2c8c094 78e2477b 1b4a3a4c 30732f9b cc6d9bbe 60641928 99ddd898 938fdb9e adf2a19 57c55ffb d424391a a88e982c 90be6085 d395956a 2d4991d1 3aacc4d dd19654b 6db4073e b14ef72b 70d4a074 9ffd7207 7466eea9 f5db9749 b40748eb d4408878 4fb7ccca 36673089 b0cadce6 5af19d13 8c58c7e3 43ff67a5 a3d40cad 8186f1e8 49233019 6b81e01 5f727bb1 6ed510f1 1a17fdc0 bdd0ac96 70f62f0c f788cdf4 95f83c62 136e0a6e e3909e6 322a290c c677900a f09b22cc 590b882e ef56d71b 52b9d5c2 f4f24d2d 3966ad0 8a41abce e13b7673 bd14df59 22f1cb9a 5510811f 7fdc69be 7da4225c 604bd962 d7badf4e 16a568ab b2686b9c 6ea0d88f a833a545 bc224c4c e69c54a6 45f9acdc ee30d90e 9abf52d3 c5c814fb 6fd9adc 5fcefc52 b055951a 7347212b 8a48e17b ccd1b11e b696b403 777f8669 9f257007 6d3efcfd 4b4acb32 e6275f3b b84d9391 218d4fac 23c9586d e0f9081d 428ae8ea 2be688b1 6f6ba041 522dddaf 1bc8af84 5909ab9b 6da6e9c5 e20db5cc 26bba808 6a291fd0 3d74795 da55093b 7908faa8 1908b69b 1fe8c733 197f3b8f f3be557b cfe39013 8363e177 414301fd e29678f6 f30cab99 c0cf7066 c9879b65 e07beffb 5034c185 8ade2383 95bb0579 363c6ef0 d5248efc 62a73cb5 ee61c970 436a3fd0 f17f0155 6d4c004b a482e5ad 38d11075 f59d6e35 cd315a65 de625403 d28665cc ed36778a b61d4ca8 e37d588b 43a31198 583b91f f498f38a d1b46858 6fc3a289 f4350e10 e893de 453045ee 49a91b2 2bbc7571 5ead39be 687537ff 47317d15 e6f039b2 66932fc8 7030eada 6cd452fc 9d6e4f4c ae17e37b 4d046c1f 3b4e2781 57ab225d d2ee3e55 fa605fed 221b6fbe d5b7f21c 7147ac66 1b8396a7 c3f9b05a d999e21d d04c6d8e 3f42e394 fc8efd45 f5cfb67a d24dd4c9 533cf940 233d7a5f 27039eb7 83542144 cc592869 2999d672 14591318 b4d8ffd7 4f6e1211 c46a4eef e77879ea fcf3e77d def2b1b8 816ffcd1 eac59a74 33f1a2af 5fb20e1b 4a62cff3 efa6f612 3960df8d 59bd6419 6ee5ed1d 96a4a477 b9c2b8f6 cd633775 d7db34e8 87a1608a cd7b2831 16d61b9f 162e0b9a 7d9ee972 ae5717da 22bfb32a a5352be9 7f85af85 8b7234ff b144a3a2 e01d7c01 b9618a40 2d040f38 ccb6561d aed06b24 8f50186c 5b47e182 1245c8d4 2f4c9dd2 72f4198d 448c85eb 14375f39 544f59e c41e8fd0 47925987 998127e2 9bb46d0e d084b79a df56a8b0 94f95cae d2de40d 221f9b95 2e477a63 bffde2f2 ab96da5d 81477cda f338542a 171ae1d 3c8facd8 1567c61d 973d9a28 84bb9f0b 485163cb e428d7a 228cb440 2decb2d8 4d7b01a9 f5f358a7 c26a46cb 1ffa6cdd b1377e1c efe62d7a febcb1bf 1d1a5951 4e256e9d 36b066f8 33878aeb e19fd9f 4d906ca7 cf2b87a0 607629e7 82525bed e8c1c4a3 7ac0dc1a 10ab6a8e 3aaf1a70 442dc045 5ea82c31 e524ac8a 9cf885e7 b18ab473 3d409336 47cbfe47 3d23ea65 b59f5cfa c2d37713 6d9fb4b5 9ca7e9a2 1dd321bf c6e2038 39dfc272 59b0f510 f9cc4b56 6be5b7d5 c8b9dc46 5635aef8 84b8f4db b0e31763 46925d8a be12316d f0a673e1 21652114 b7d199cd f66224ad 9d187c8e 53a6b9fe e0792132 d37d8f90 3c300617 f4f67aef 385e6e1a d01c9f00 d5f678e9 2982633e fa0aaa8b 2af8bac1 834809d 90c10a82 767ef8b9 427ab7e4 928d11b2 cabb65e4 d0452aa 16d17814 a3c27913 9cb16aef 94b0677b cb25bf75 381f3b4f 415872b2 50845b23 e23ad096 e240dfa7 1b515cb2 4ee4c0b5 8c372837 93658c39 540828d5 5bbeeff5 9bae3e18 f31965a6 2d9d146 d121ce50 fffbbee7 a8164439 ce022fb3 f968c9 2f22a116 9b9097b6 55c46915 1d0bd383 4cdfd543 7b49500e f033c8e9 6d093ab3 496c432c 1d3bdb66 175b9935 7f8a58fc e51a4146 2eac7475 9e229179 939f63ad 54bfdad9 56a57a81 7a7da9f8 1b8229e c503884b 4e1c3114 2100c515 41de7626 ebaef24a 206d3f44 4472442c 1b256a9d d27e1ebb 7a75b318 b901b336 94972a75 baee2e1a d77f3237 5a3731a5 94d2f8a4 bfdbade0 4bb264b3 6e05d6ed 83584cdf 2eeec0f 3eb5e197 78c36f12 653a6edc 37fecce0 fce16fb8 4dd98fe3 80dcb05 fb5d2fb0 35cd4c09 33d9f52 bde57ec0 89b27b13 7379a3bf e849a2fd 7f528847 c5988380 9d2e9b5 9f867b86 775346ca 9cef56ed 112a1f25 5b59a7f8 e8b439e6 5c6b29a2 613c8cfa 2034da4d a0307f06 baef10a7 9cd47e3e 7563976b 84b741fc 4ae5dc da25ced7 e9b53aea 5d29aab1 8dab6259 551e8f13 9c16c5a2 fb147f0d f335304c 90be23c3 a1dfe50a 4d5fbe6b",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "5",
+              "num_trees": "1500"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.8187644E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "XGBoost_paralelo_300x5",
+      "fold": 5,
+      "iteraciones_reales": 300,
+      "arboles_reales": 1500,
+      "dispositivo": "cuda:0",
+      "parameters": {
+        "learner": {
+          "generic_param": {
+            "device": "cuda:0",
+            "fail_on_invalid_gpu_id": "0",
+            "n_jobs": "4",
+            "nthread": "4",
+            "random_state": "42",
+            "rng_state": "435f07a9 b985bab2 f8a44058 e0695b54 93ae9cb9 a77029ba 270fbd98 7aa0a283 da2f214e d89b350a 9e5a2462 1ca989d7 6a588216 4783dcb7 e5b19cc 575fed15 b723798a 6da49ed0 d72fcfef 59b3ba41 96f08c9d 6ade26d7 2e5c50f9 562be8b5 c174a9aa 62dc892d 7be54515 11144eb8 ad4ec4a8 aa9cf8e 6baad250 da7a78e0 fd634fac 1cc98257 268858f6 be44dd7 1eda2e9b 81e9c652 e151733f 8c4bf714 12a75d34 e3ea1be8 d80eb9b9 392dffb7 9d1a4b2c 345cb541 777ded2b c5794692 b0de64dc dfae0cc9 c6c8ef6c 9a8686e8 48c383f8 eb5723cf 5d2da63 b189b045 cb11fc4c 5f309890 e7f82249 dd8d5342 db40e6be 7fe97614 1134953 7f075637 be987160 37fa5ef3 fd0d0680 32fdc16b 27955ab8 e93ccace dfd34e31 a2bf40cc 5cecd63d 1a749aa8 af3430d 118d1741 29f08d 236b254d f2bad532 d4758299 5be87b81 719b77ef 5d938c7e c0b3f53a 9d31a5ff 8a3ec7b1 6a5527eb a1152775 7ef51f21 d9915c9c 4682b04c c820c5c0 aae9bfcb 76da0699 bea4cfd7 dd24f402 aceb37a6 622b3fcd 7c6a2c3d 47911c06 2208659f 976d919a 43a248ef 6b9b5f76 585a1a93 8d010758 d43ae023 8fac0c3d 19330667 102fa66d eb77e6e4 a25fac84 f8603ce 460e42a8 d389aace 17306b84 c403e30d 87a42409 ecbf466a 28c51a09 b8b5a207 447ec085 ddc73270 9516f541 cd91f813 85853604 21a8b612 c09dc983 1f5eb090 624429f9 3e911e55 37ba3209 98fc04b5 a6123203 bec07f9b c2c43ea8 f20d08b4 55dfbe74 f3daed89 a3a9b7bf 4a1dd5dd 6f893646 f71142ee bbb0c3e2 34fe0078 86b17616 81002f6f c8270d77 6421b8fc 3a3e0138 709faf6a 46f07876 faa6aa4f 63eb9f03 b49e2d4c ec199332 dcb09431 d7e7f3a3 457b15dc 49286ae4 37e23bd3 a91810d7 c989dd42 1c4410ac 664dc7f9 bfcf9887 146f4004 a649cb19 8cd40de1 57c415cf 2486668 23231a03 c6f95a2e 2329bf64 9b117a45 143c1591 cf92fbb6 57acdd8b cc9741a b3fc4536 ea00dedd f6154906 6c5e5f8f 541c19b6 d3c09b2a 65ef8457 3f9291bb 5b86ea68 4e452ee4 7ed12fba 2c1833fb c3e6282e 1460b03b 41e7dca1 cc7c8731 ed6d251e 94c3e9a5 68e6d9f1 29057c94 e7b9db21 a5ac45ee 1c86c927 10e4515b 5568d4bf 4ce9fa18 29ad8bda 6e741eb0 feae72c4 9d1df9c4 7e9f932f d9b57fe e72964d2 5f92b8b7 2b3edd3f 321f54c1 11925add b448e37f dcc95dd9 6a682259 fe89e39b ad12869b 9b84eba7 1faaad25 5456c2 7ad87b89 8d8dd4c8 a6841d82 949fd399 5500c735 bca66af8 e32ccc79 c67219b3 eaef80d8 60b26e14 781f1aa4 dfc688f1 1dc5195 1d86a3bf ed389c3a 613ddf42 e0908985 c6f4b563 73ec8544 47f020c0 afb35aab 3f23c2b9 fa3403c4 1e4ebf71 39108f8f f528ca25 68ca118 c0d849b6 a156edb3 a1acd443 264cf798 532be011 62ba0a92 3afd3a14 ad21314d e8f96e3a 57a8df5a 36124ac1 1f33aba0 e85f034e bd9b390d b7af8346 c6710e55 6a432e72 c8ef08b6 3c947c8 6f683b19 20d989cf 32d19bf2 ec2bc72 704a4eb2 4dcab850 5a778d92 24dfe1aa 43f3441f cd3639f9 a0df57fa 6acbcbb1 a699a7fd daf1e6ce ad2575cf e2808292 8c1dce37 7d866f81 e01be1b9 d87d1a98 dfba2030 42bf60f2 178a04d5 c91b3511 ec7d62df 4ac1c48c 9c7e777e 874f84ef d8429c46 e061fd02 830e2a35 84b20c5d 6f593bc 929d9b94 33ee43ea fb3a7427 bc127db7 bffae406 a1e04b6a 3bb8fbaf 677d7eb1 cce2c666 4e60cf64 a3d350e8 ac6c5e14 41e6308f fec59167 863c789b 7f59b8f6 5830e32b 4e5e9818 878a602b 7a7d1f96 2d9193e8 4ac947f 9be159ec 5a236b08 128c39e2 872b2a23 e80013d1 adab7d28 b7589c2e 66b51e09 b4ba7199 ecbdd71d c47714ee 5419ac4a 37c097dd 4bf9cd23 8b4a13e9 13af2cb4 1100f9af 4c070965 e460333f 59ce003e de67ceed 31d8e59c 2498301e 9c7f4483 78104219 63c5f483 f2cb76c 54a29670 d2117d89 331e04e8 fb085c51 9949c345 a5a53891 5e835a7f 7385d729 b154935a 939f3f28 fa530ad8 f3d6560d 3e124909 b78bb2f6 439e9c4a 7f975dda 9cff8f69 a4d53f7 5604472a a28baa0 69f38a2d e9a59d93 3434a400 3a42c662 e7285d26 d2742bdd 4f427d4a 33c16c1d de6ad4ba 53e4e067 965bb9a 884ca2ac 344d3aba 1bb58fd 2196565a 9286ac68 f7d3169e fdf75737 1d246a2f 204e9684 5b73de40 bd626de9 8c65e986 320869df 5b4a51e9 8d074a3 788febb1 9ec7a155 184473fb 6d9393ac 88a011b9 3d535147 d15a8966 a50c1ab1 7488defb 39014cbb c22f932f 3fb904eb bd3eb5c2 d43ca845 ac89e5ca 2170410 4d98d98e 3dc1d320 24271381 a94276c2 e97e5dc2 58107da2 f894b70b 6917cdb0 8ea584e6 b253230f 5d0ced5d faf460c5 a0489396 3699d469 b43444ee a1a71c3c 782dec53 33a6d640 58ef2ff 2f6e061 a52b4c3a d8769f71 833aa8db 99015abb 389f2307 1193d53c b1a2296 83345b2c 194a6b9d 16d535aa 4dd20930 9660f7e cb13e6b 6d774eac a71c38df 73f1e3bd be06928e add95b4d f7f96f5c b52e5587 2eea7700 7104e722 60c16a81 49623bb2 2c194434 229065c7 29ff498 cc469e3f d8af7dc2 8640eeff 4a4e4f59 a78db51a 183cbb61 4f08567f b064ead1 fb302382 6dca94c6 d382b302 a732c29e e3851505 ae306705 8b736394 ef976b5c de0744ff 812fe6a4 292b830 5e99afae b9420197 872f1dfc 1f520875 7caca506 97b09a90 4ac94cde ab6dd463 598a8a6a 8ec8ff01 f1c0de85 3afe6f9f fafb86db 9082c3a4 86e25f63 b5e40396 a6aa755a 38325a7a 98287e7a 407afc9e a716977c 40d80b99 bea89575 e49ced1 d439a877 bdc5b62a 7c9ade1b 162496c8 cfb9190a 85753bf1 e25ae7eb a7ad649d a6f92cd2 f2a812b7 65a9a8c5 575c91fd 642d53ff a6a2999a 2f97e802 83181a0c c2294c55 6a28d7c7 ee652824 48a0df02 a011ff0b 29195d4e 60c1cadf 45907899 73ca4237 ca29a9fe 7d971098 63a3029b 76b0b593 d3ba7037 ba9b248e 317e5358 feb3dfec dde1022b 6ee5dd0e 5b229978 f79b5324 952b6e7c 30b09d1f 71477a6b 178a7748 3a5ce743 b02fcab9 fac5b445 e16356fc aae8b415 8b3c7bd7 a1cbff76 521a01d4 e1bc9e1b 1b329447 9088f1d4 790835b9 b5e1af0a 1af375f7 27965395 c97bdeaf 7d6ded18 d752b8e6 8d4f2d6a a1b89643 683c519b 564091ce ff121008 97a49c76 7274e6c3 fbc09b5c 6af61fcd f5265a44 46879597 8973404d 6260fbaf 390a4251 b4ea1043 693a7f7 314a6476 bd47b275 9c34a7ba ccf6f71 912f18c5 fe92a68b 95e33230 d3bac3d6 ca4fbf34 ab7c74f 3d098f4b 7fd29619 c69ea8e9 5792c962 9819c6af ac4f69c7 99fb5d3f bf182bd4 5eb3bd1e f2b6e362 bacc08df 8db0eb8d b80134aa c1e3613c 969603bb 29ca9829 6d803a5f 287599c 5a790524 33a187c9 6e7cf9ba d5a710e2 97f7377a be466c7 9d85cf0e 9cfe506 b334db8d 5892713a e87b207e 309a0f99 25ef4418 a4c41b43 9cb79d40 853ab8cd a3ed62e2",
+            "seed": "42",
+            "seed_per_iteration": "0",
+            "validate_parameters": "1"
+          },
+          "gradient_booster": {
+            "dart_train_param": {
+              "normalize_type": "tree",
+              "one_drop": "0",
+              "rate_drop": "0",
+              "sample_type": "uniform",
+              "skip_drop": "0"
+            },
+            "gbtree_model_param": {
+              "num_parallel_tree": "5",
+              "num_trees": "1500"
+            },
+            "gbtree_train_param": {
+              "process_type": "default",
+              "tree_method": "hist",
+              "updater": "grow_gpu_hist",
+              "updater_seq": "grow_gpu_hist"
+            },
+            "name": "gbtree",
+            "specified_updater": false,
+            "tree_train_param": {
+              "alpha": "0",
+              "colsample_bylevel": "1",
+              "colsample_bynode": "0.800000012",
+              "colsample_bytree": "1",
+              "eta": "0.0500000007",
+              "gamma": "0",
+              "grow_policy": "depthwise",
+              "interaction_constraints": "",
+              "lambda": "1",
+              "learning_rate": "0.0500000007",
+              "max_bin": "256",
+              "max_cat_threshold": "64",
+              "max_cat_to_onehot": "4",
+              "max_delta_step": "0",
+              "max_depth": "6",
+              "max_leaves": "0",
+              "min_child_weight": "1",
+              "min_split_loss": "0",
+              "monotone_constraints": "()",
+              "refresh_leaf": "1",
+              "reg_alpha": "0",
+              "reg_lambda": "1",
+              "sampling_method": "uniform",
+              "sparse_threshold": "0.20000000000000001",
+              "subsample": "0.800000012"
+            },
+            "updater": [
+              {
+                "hist_train_param": {
+                  "debug_synchronize": "0",
+                  "max_cached_hist_node": "18446744073709551615"
+                },
+                "name": "grow_gpu_hist"
+              }
+            ]
+          },
+          "learner_model_param": {
+            "base_score": "[7.8187644E-1]",
+            "boost_from_average": "1",
+            "num_class": "0",
+            "num_feature": "14",
+            "num_target": "1"
+          },
+          "learner_train_param": {
+            "booster": "gbtree",
+            "disable_default_eval_metric": "0",
+            "multi_strategy": "one_output_per_tree",
+            "objective": "binary:logistic"
+          },
+          "metrics": [
+            {
+              "name": "logloss"
+            }
+          ],
+          "objective": {
+            "name": "binary:logistic",
+            "reg_loss_param": {
+              "scale_pos_weight": "1"
+            }
+          }
+        },
+        "version": [
+          3,
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "modelo": "ExtraTrees_300",
+      "fold": 1,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "modelo": "ExtraTrees_300",
+      "fold": 2,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "modelo": "ExtraTrees_300",
+      "fold": 3,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "modelo": "ExtraTrees_300",
+      "fold": 4,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "modelo": "ExtraTrees_300",
+      "fold": 5,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "bootstrap": false,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    {
+      "modelo": "LightGBM_DART_300",
+      "fold": 1,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "boosting_type": "dart",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "max_drop": 50,
+        "uniform_drop": false,
+        "xgboost_dart_mode": false,
+        "drop_seed": 42,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    },
+    {
+      "modelo": "LightGBM_DART_300",
+      "fold": 2,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "boosting_type": "dart",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "max_drop": 50,
+        "uniform_drop": false,
+        "xgboost_dart_mode": false,
+        "drop_seed": 42,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    },
+    {
+      "modelo": "LightGBM_DART_300",
+      "fold": 3,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "boosting_type": "dart",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "max_drop": 50,
+        "uniform_drop": false,
+        "xgboost_dart_mode": false,
+        "drop_seed": 42,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    },
+    {
+      "modelo": "LightGBM_DART_300",
+      "fold": 4,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "boosting_type": "dart",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "max_drop": 50,
+        "uniform_drop": false,
+        "xgboost_dart_mode": false,
+        "drop_seed": 42,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    },
+    {
+      "modelo": "LightGBM_DART_300",
+      "fold": 5,
+      "iteraciones_reales": 300,
+      "arboles_reales": 300,
+      "dispositivo": "cpu",
+      "parameters": {
+        "boosting_type": "dart",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "drop_rate": 0.1,
+        "skip_drop": 0.5,
+        "max_drop": 50,
+        "uniform_drop": false,
+        "xgboost_dart_mode": false,
+        "drop_seed": 42,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    }
+  ],
+  "reference_candidates": {
+    "RandomForest_300": {
+      "estimator": "RandomForestClassifier",
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": null,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 100,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "LightGBM_300": {
+      "estimator": "LGBMClassifier",
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      }
+    },
+    "XGBoost_300": {
+      "estimator": "XGBClassifier",
+      "parameters": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 1.0,
+        "device": "cpu",
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": 0.0,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 6,
+        "max_leaves": null,
+        "min_child_weight": 1.0,
+        "missing": "nan",
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": 1.0,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": 0
+      }
+    }
+  },
+  "reference_experiment": "06_Modelos_avanzados/00_resultados/BOOST_20261124_205929_062145/experiment_manifest.json",
+  "reference_experiment_sha256": "13f6baece431b065ab6a1f0c9e2a7e417ab7256fcde98bf47cf4d37d3bf57da1",
+  "reference_oof_sha256": "b9940bdb060e99bad40bf3ada3bfeaac29db47f753d8dc86b35d023ec0170ee3",
+  "versions": {
+    "python": "3.13.3",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "hardware_and_preflight": {
+    "policy": "auto",
+    "xgboost_device": "cuda",
+    "lightgbm_device": "cpu",
+    "extra_trees_device": "cpu",
+    "lightgbm_reason": "La instalación comprobada no incluye GPU; DART usa CPU explícitamente.",
+    "nvidia_smi": "NVIDIA GeForce RTX 3070, 610.88, 8192 MiB",
+    "resolved_probe_devices": [
+      "cuda:0"
+    ],
+    "probe_warnings": []
+  },
+  "early_stopping": false,
+  "holdout_used": false,
+  "kaggle_submission_performed": false,
+  "notebook": "06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb",
+  "artifact_hashes": {
+    "advertencias.csv": "1b1fdd80255d1d25f4fec5f4eef183f5f239fe0e805ebccab55d74a51837f9f7",
+    "comparacion_general.csv": "15fcef64ec5ee35a52fd7e3f4d50be33e0701a76e5ae69880a22c6d0bbb78cb3",
+    "diferencias_pareadas_vs_LightGBM_300.csv": "d8645a4cd684de2da8ffb0751971b48459009713348327267ec51a749ca09899",
+    "diferencias_pareadas_vs_RandomForest_300.csv": "698c59b06a7e3d6ad7de8198c176138d02c4c7ab56cc45ec9c93b4365944d834",
+    "diferencias_pareadas_vs_XGBoost_300.csv": "06a39e79dee2d8fd558f10315a8687f4b111b811eb758ed6fea67c9b37162fe0",
+    "metricas_por_fold.csv": "4892479d972a60a3aab3d5ca72dafaa08ec7b0febe3ec3096784e96f6753abc6",
+    "metricas_por_segmento.csv": "f88ef69a545d5a11f480326aa2a744c59371d16a8a207855c236fa913b7852be",
+    "predicciones_oof.csv": "6bc68326694e14666c6530e6abfab0e789d74ff9f2bec06c943f10846608050a",
+    "segmentos_por_fold.csv": "8e6b88b7caae617e51430bd765fe2ccb94d91a9425a87c007cc5dbb2e54455ba"
+  }
+}

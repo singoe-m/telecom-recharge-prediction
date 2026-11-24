@@ -14,7 +14,7 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 
 1. **ROC AUC > 0.80:** alcanzado en validación cruzada y en el holdout local (0.885735); SUB_001 obtuvo 0.884 en Kaggle.
 2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF y comparaciones de árboles, Random Forest y boosting.
-3. **Competir por el mejor resultado:** primera submission verificada; continúa el benchmarking en la fase 06.
+3. **Competir por el mejor resultado:** primera submission verificada y evaluación inicial de modelos avanzados completada; queda definir la siguiente optimización acotada.
 
 El modelamiento básico y su cierre operativo están completados. El holdout se evaluó una sola vez y SUB_001 fue aceptada y puntuada por Kaggle. La actividad académica sigue pendiente de la entrega del notebook mediante el buzón de la PUCP.
 
@@ -28,9 +28,28 @@ Los modelos se compararon mediante cinco particiones estratificadas comunes, con
 | Regresión logística | 0.836905 | 0.002442 | 0.834138 |
 | Árbol pequeño | **0.880587** | 0.003189 | 0.876243 |
 
-Ambos modelos predictivos superaron 0.80 en todas las particiones. El árbol de profundidad máxima 5 es la mejor referencia de esta fase básica. La mejor configuración global evaluada posteriormente es LightGBM GBDT, con AUC CV medio **0.918190**; véase la [fase 06](06_Modelos_avanzados/README.md). Estos AUC de desarrollo no son puntajes de Kaggle.
+Ambos modelos predictivos superaron 0.80 en todas las particiones. El árbol de profundidad máxima 5 es la mejor referencia de esta fase básica. La mayor media de AUC CV observada posteriormente corresponde a XGBoost paralelo 300×5 (**0.918385**); LightGBM GBDT (**0.918190**) conserva interés por su menor costo. Véase la [fase 06](06_Modelos_avanzados/README.md). Estos AUC de desarrollo no son puntajes de Kaggle.
 
 Los resultados, sus interpretaciones y las hipótesis para continuar se recopilan en [02_conclusiones.md](04_Modelamiento_basico/02_conclusiones.md).
+
+## Cierre de la evaluación inicial de modelos avanzados
+
+Se completaron los tres experimentos de la fase 06: árboles y Random Forest, boosting tradicional y alternativas con bosques paralelos, Extra Trees y LightGBM DART. Se mantuvieron las mismas 117 043 filas de desarrollo, los 14 predictores y los cinco folds estratificados con semilla 42. Las referencias se reutilizaron mediante sus predicciones OOF guardadas.
+
+| Configuración en la comparación final | AUC CV medio | Ajuste acumulado de cinco folds |
+|---|---:|---:|
+| XGBoost paralelo, 300 rondas × 5 árboles | **0.918385** | 34.81 s |
+| LightGBM GBDT, referencia | 0.918190 | 3.20 s |
+| LightGBM DART | 0.916784 | 21.03 s |
+| Random Forest, referencia | 0.909422 | 22.31 s |
+| XGBoost bosque, 1 ronda × 300 árboles | 0.901208 | 6.97 s |
+| Extra Trees | 0.856448 | 5.89 s |
+
+XGBoost paralelo mejora a LightGBM en **0.000196** unidades de AUC y en **3 de 5 folds**, con menor log loss y Brier. La ganancia observada es pequeña: no establece superioridad estadística ni una elección definitiva. Su costo de ajuste fue aproximadamente 10.9 veces el registro histórico de LightGBM. Los tiempos corresponden a ejecuciones y dispositivos distintos; no miden una aceleración controlada de CPU frente a GPU.
+
+Las configuraciones probadas de DART, Extra Trees y el bosque XGBoost no mejoraron al GBDT de referencia. Esto cierra la comparación inicial, sin descartar otras configuraciones de esas familias. El [índice de la fase](06_Modelos_avanzados/README.md) reúne los resultados y la lectura por segmento. La ejecución final es [ALT_20261124_224117_873478](06_Modelos_avanzados/00_resultados/ALT_20261124_224117_873478/).
+
+La fase no evaluó nuevamente el holdout, no generó otra submission ni seleccionó un modelo final para Kaggle. SUB_001 continúa como único envío.
 
 ## Primera submission verificada — SUB_001
 
@@ -154,15 +173,17 @@ Los hashes científicos se refieren a los archivos locales completos. Una copia 
 - **Segundo EDA:** antigüedad y actividad, concentración de llamadas anteriores, edad 80, canal, ceros y extremos. Las intuiciones de negocio se registraron como hipótesis. [Conclusiones](03_EDA_segunda_iteracion/02_conclusiones.md).
 - **Modelamiento básico:** referencia constante, regresión logística y árbol pequeño, con evaluación comparable y revisión de estabilidad. [Notebook y resultados](04_Modelamiento_basico/01_modelamiento_basico.ipynb).
 - **Diagnóstico OOF:** discriminación por segmento, pérdidas probabilísticas y comparación dentro y entre grupos. [Índice](05_Evaluacion_errores_SUB_001/README.md).
-- **Modelos avanzados:** árboles de distintas profundidades, RF y tres bibliotecas de boosting. LightGBM GBDT obtuvo AUC CV 0.918190, CatBoost 0.917689 y XGBoost 0.917621. [Índice y resultados](06_Modelos_avanzados/README.md).
+- **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
 
 ## Continuidad de la próxima sesión
 
-El siguiente experimento preparado es [bosques paralelos de XGBoost, Extra Trees y LightGBM DART](06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb), todavía sin ejecutar. Mantiene los cinco folds originales y compara con las referencias guardadas, sin consultar el holdout. XGBoost puede usar CUDA; DART y Extra Trees utilizan CPU. No hace falta compilar bibliotecas para continuar.
+La evaluación de [bosques paralelos de XGBoost, Extra Trees y LightGBM DART](06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb) está completada y sus métricas se exportaron. XGBoost se ejecutó con CUDA en la RTX 3070; DART y Extra Trees utilizaron CPU. No hace falta compilar bibliotecas para continuar.
+
+La siguiente fase deberá contrastar una hipótesis concreta contra las referencias guardadas de LightGBM GBDT y XGBoost paralelo, valorando magnitud de mejora, consistencia por fold, pérdidas, segmentos y costo. No se define todavía una configuración definitiva ni una nueva submission.
 
 Se priorizan mejora esperada, costo de implementación, tiempo de entrenamiento y aprendizaje. Las hipótesis pendientes incluyen:
 
-- Modelos con mayor capacidad para relaciones no lineales.
+- Ajustes acotados de capacidad y regularización de los modelos globales más prometedores.
 - Segmentación por antigüedad frente a modelos globales e interacciones.
 - Representaciones de edad 80 y del valor concentrado de llamadas anteriores.
 - Patrones de ceros y cambios de actividad entre períodos.
