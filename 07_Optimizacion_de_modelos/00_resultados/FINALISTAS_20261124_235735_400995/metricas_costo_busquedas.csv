@@ -1,0 +1,4 @@
+familia,run_id,configuracion_seleccionada,ajustes_nuevos_busqueda,segundos_ajuste_busqueda
+xgboost_paralelo,TUNE_XGBP_20261124_233009_832989,XGBP_06,40,377.05946709914133
+catboost,TUNE_CAT_20261124_234135_611252,CAT_07,40,106.88934309943579
+lightgbm,TUNE_LGB_20261124_234417_886315,LGB_06,40,32.27336209989153

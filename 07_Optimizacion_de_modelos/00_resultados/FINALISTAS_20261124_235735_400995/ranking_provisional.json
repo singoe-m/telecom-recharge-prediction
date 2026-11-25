@@ -1,0 +1,16 @@
+{
+  "run_id": "FINALISTAS_20261124_235735_400995",
+  "baseline": "XGBoost_paralelo_sin_finetuning",
+  "development_ranking_leader": "XGBoost_paralelo_ajustado",
+  "ranking": [
+    "XGBoost_paralelo_ajustado",
+    "CatBoost_ajustado",
+    "XGBoost_paralelo_sin_finetuning",
+    "LightGBM_ajustado"
+  ],
+  "ranking_rule": "max mean fold AUC; exact ties: min log loss, then min historical fit time",
+  "evaluation_scope": "development OOF after hyperparameter selection; not independent or nested CV",
+  "final_model_selected": false,
+  "final_training_performed": false,
+  "submission_performed": false
+}

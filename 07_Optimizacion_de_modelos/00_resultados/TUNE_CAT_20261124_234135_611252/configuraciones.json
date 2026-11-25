@@ -1,0 +1,233 @@
+{
+  "CatBoost_300": {
+    "origin": "cached_baseline",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 6,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  "CAT_01": {
+    "id": "CAT_01",
+    "label": "Profundidad 4",
+    "changes": {
+      "depth": 4
+    },
+    "hypothesis": "Menor capacidad podría limitar ajuste de ruido.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 4,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  "CAT_02": {
+    "id": "CAT_02",
+    "label": "Profundidad 8",
+    "changes": {
+      "depth": 8
+    },
+    "hypothesis": "Más interacciones podrían recuperar señal pendiente.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 8,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  "CAT_03": {
+    "id": "CAT_03",
+    "label": "L2 igual a 10",
+    "changes": {
+      "l2_leaf_reg": 10.0
+    },
+    "hypothesis": "Mayor regularización de hojas podría mejorar la validación.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 6,
+      "l2_leaf_reg": 10.0,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  "CAT_04": {
+    "id": "CAT_04",
+    "label": "L2 igual a 30",
+    "changes": {
+      "l2_leaf_reg": 30.0
+    },
+    "hypothesis": "Contrastar una regularización de hojas más intensa.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 6,
+      "l2_leaf_reg": 30.0,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  "CAT_05": {
+    "id": "CAT_05",
+    "label": "Aleatorización 0.5",
+    "changes": {
+      "random_strength": 0.5
+    },
+    "hypothesis": "Menos ruido en la puntuación de splits podría afinar el ranking.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 6,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree",
+      "random_strength": 0.5
+    }
+  },
+  "CAT_06": {
+    "id": "CAT_06",
+    "label": "Aleatorización 2",
+    "changes": {
+      "random_strength": 2.0
+    },
+    "hypothesis": "Mayor aleatorización podría reducir varianza.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 300,
+      "learning_rate": 0.05,
+      "depth": 6,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree",
+      "random_strength": 2.0
+    }
+  },
+  "CAT_07": {
+    "id": "CAT_07",
+    "label": "600 rondas, tasa 0.05",
+    "changes": {
+      "iterations": 600
+    },
+    "hypothesis": "El perfil conservador del baseline podría dejar margen a más rondas.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 600,
+      "learning_rate": 0.05,
+      "depth": 6,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  },
+  "CAT_08": {
+    "id": "CAT_08",
+    "label": "600 rondas, tasa 0.025",
+    "changes": {
+      "iterations": 600,
+      "learning_rate": 0.025
+    },
+    "hypothesis": "Pasos menores y más rondas podrían ofrecer otro compromiso de ajuste.",
+    "origin": "new_candidate",
+    "estimator": "CatBoostClassifier",
+    "parameters": {
+      "iterations": 600,
+      "learning_rate": 0.025,
+      "depth": 6,
+      "l2_leaf_reg": 3,
+      "loss_function": "Logloss",
+      "thread_count": 4,
+      "random_seed": 42,
+      "use_best_model": false,
+      "verbose": false,
+      "eval_metric": "AUC",
+      "allow_writing_files": false,
+      "boosting_type": "Plain",
+      "task_type": "CPU",
+      "grow_policy": "SymmetricTree"
+    }
+  }
+}

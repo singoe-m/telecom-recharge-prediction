@@ -8,15 +8,15 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 - [Enlace de invitación](https://www.kaggle.com/t/35c6e520120d48ca944ea3d70bfe59d7).
 - Organizador: Luis Muroya.
 - Cierre observado en Kaggle: **2 de diciembre de 2026 a las 19:00, hora de Lima**.
-- Entrega: CSV con columnas `ID,RECARGA`, donde `RECARGA` es la probabilidad de la clase 1.
+- Formato de submission: CSV con columnas `ID,RECARGA`, donde `RECARGA` es la probabilidad de la clase 1.
 
 ## Prioridades y estado
 
 1. **ROC AUC > 0.80:** alcanzado en validación cruzada y en el holdout local (0.885735); SUB_001 obtuvo 0.884 en Kaggle.
-2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF y comparaciones de árboles, Random Forest y boosting.
-3. **Competir por el mejor resultado:** primera submission verificada y evaluación inicial de modelos avanzados completada; queda definir la siguiente optimización acotada.
+2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación de modelos y una primera optimización de hiperparámetros.
+3. **Competir por el mejor resultado:** primera submission verificada, evaluación avanzada y optimización inicial completadas; XGBP_06 es el candidato provisional de mayor AUC observado.
 
-El modelamiento básico y su cierre operativo están completados. El holdout se evaluó una sola vez y SUB_001 fue aceptada y puntuada por Kaggle. La actividad académica sigue pendiente de la entrega del notebook mediante el buzón de la PUCP.
+El modelamiento básico y su cierre operativo están completados. El holdout se evaluó una sola vez y SUB_001 fue aceptada y puntuada por Kaggle.
 
 ## Resultados del baseline
 
@@ -28,7 +28,7 @@ Los modelos se compararon mediante cinco particiones estratificadas comunes, con
 | Regresión logística | 0.836905 | 0.002442 | 0.834138 |
 | Árbol pequeño | **0.880587** | 0.003189 | 0.876243 |
 
-Ambos modelos predictivos superaron 0.80 en todas las particiones. El árbol de profundidad máxima 5 es la mejor referencia de esta fase básica. La mayor media de AUC CV observada posteriormente corresponde a XGBoost paralelo 300×5 (**0.918385**); LightGBM GBDT (**0.918190**) conserva interés por su menor costo. Véase la [fase 06](06_Modelos_avanzados/README.md). Estos AUC de desarrollo no son puntajes de Kaggle.
+Ambos modelos predictivos superaron 0.80 en todas las particiones. El árbol de profundidad máxima 5 es la mejor referencia de esta fase básica. En la comparación inicial de la fase 06, XGBoost paralelo 300×5 obtuvo la mayor media de AUC CV (**0.918385**); LightGBM GBDT (**0.918190**) conservó interés por su menor costo. Las versiones ajustadas se contrastan en la [fase 07](07_Optimizacion_de_modelos/README.md). Estos AUC de desarrollo no son puntajes de Kaggle.
 
 Los resultados, sus interpretaciones y las hipótesis para continuar se recopilan en [02_conclusiones.md](04_Modelamiento_basico/02_conclusiones.md).
 
@@ -105,6 +105,9 @@ desafio-kaggle/
 │   ├── README.md                      # Índice de experimentos y estado
 │   ├── notebooks/                     # 01 árboles/RF, 02 boosting, 03 alternativas
 │   └── 00_resultados/                 # Ejecuciones históricas y predicciones OOF
+├── 07_Optimizacion_de_modelos/
+│   ├── README.md                      # Protocolo común y búsquedas pendientes
+│   └── notebooks/                     # Tres búsquedas y comparación de finalistas
 ├── 99_Submissions/
 │   └── SUB_001/                       # Modelos, CSV enviado, código y manifiesto
 ├── scripts/                          # Preparación de Git y verificación sin entrenar
@@ -116,7 +119,7 @@ desafio-kaggle/
 
 ## Convención de nombres y referencias
 
-Las carpetas de fases conservan su secuencia (`01_` a `06_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. La fase 06 agrupa tres notebooks bajo `notebooks/`, con prefijos `01_`, `02_` y `03_` según su orden. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
+Las carpetas de fases conservan su secuencia (`01_` a `07_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 y 07 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
 
 Las submissions se organizan en `99_Submissions/SUB_XXX`; modelos, CSV y metadatos conservan sus nombres de función para mantener estables los identificadores de artefactos. Los registros originales de SUB_001 y las versiones anteriores a la reparación de referencias se conservan en `99_Submissions/SUB_001/00_historial/20261124_nomenclatura`. Los manifiestos actuales registran la migración y las huellas vigentes sin cambiar modelos, datos ni resultados.
 
@@ -124,7 +127,7 @@ El [diagnóstico OOF ampliado](05_Evaluacion_errores_SUB_001/01_diagnostico_roc_
 
 ## Datos y convención de nombres
 
-Los originales permanecen en `00_data/raw`: `train.csv` contiene 146 304 filas con objetivo conocido, `test.csv` contiene 62 702 filas sin etiquetas y `submission.csv` es el ejemplo de entrega. El [diccionario](00_data/raw/diccionario_columnas.md) recoge las definiciones proporcionadas.
+Los originales permanecen en `00_data/raw`: `train.csv` contiene 146 304 filas con objetivo conocido, `test.csv` contiene 62 702 filas sin etiquetas y `submission.csv` es la plantilla de submission. El [diccionario](00_data/raw/diccionario_columnas.md) recoge las definiciones proporcionadas.
 
 La separación 80/20 es estratificada por `RECARGA`, con semilla 42:
 
@@ -179,7 +182,11 @@ Los hashes científicos se refieren a los archivos locales completos. Una copia 
 
 La evaluación de [bosques paralelos de XGBoost, Extra Trees y LightGBM DART](06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb) está completada y sus métricas se exportaron. XGBoost se ejecutó con CUDA en la RTX 3070; DART y Extra Trees utilizaron CPU. No hace falta compilar bibliotecas para continuar.
 
-La siguiente fase deberá contrastar una hipótesis concreta contra las referencias guardadas de LightGBM GBDT y XGBoost paralelo, valorando magnitud de mejora, consistencia por fold, pérdidas, segmentos y costo. No se define todavía una configuración definitiva ni una nueva submission.
+La [fase 07: optimización de modelos](07_Optimizacion_de_modelos/README.md) cuenta con resultados persistidos de las búsquedas de [XGBoost paralelo](07_Optimizacion_de_modelos/notebooks/01_finetuning_xgboost_paralelo.ipynb), [CatBoost](07_Optimizacion_de_modelos/notebooks/02_finetuning_catboost.ipynb) y [LightGBM GBDT](07_Optimizacion_de_modelos/notebooks/03_finetuning_lightgbm.ipynb). Cada una evaluó ocho configuraciones frente a su propia versión sin finetuning, manteniendo los cinco folds originales.
+
+El [notebook 04: comparación de finalistas](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb) contrasta `XGBP_06`, `CAT_07` y `LGB_06` e incorpora XGBoost paralelo sin finetuning como baseline común. Reutiliza las probabilidades OOF guardadas para revisar AUC, diferencias pareadas, pérdidas, segmentos y costo histórico, sin reentrenar. La selección sobre CV reutilizada puede ser optimista y no constituye una evaluación independiente. No se define todavía una configuración definitiva ni una nueva submission.
+
+La optimización inicial queda cerrada con 120 ajustes nuevos y las interpretaciones de los cuatro notebooks. XGBP_06 alcanza AUC CV **0.918723**, CatBoost ajustado **0.918559**, el baseline común **0.918385** y LightGBM ajustado **0.918361**. XGBP_06 mejora al baseline en los cinco folds y presenta las menores pérdidas globales; la magnitud pequeña de las diferencias y el costo se consideran en la [discusión final](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb). Los resultados y su procedencia se conservan en [FINALISTAS_20261124_235735_400995](07_Optimizacion_de_modelos/00_resultados/FINALISTAS_20261124_235735_400995/).
 
 Se priorizan mejora esperada, costo de implementación, tiempo de entrenamiento y aprendizaje. Las hipótesis pendientes incluyen:
 
@@ -191,7 +198,9 @@ Se priorizan mejora esperada, costo de implementación, tiempo de entrenamiento 
 
 Los análisis exploratorios adicionales se retomarán cuando ayuden a diseñar o interpretar estos experimentos. Las mejoras se compararán mediante validación cruzada dentro del entrenamiento de desarrollo. El holdout ya fue evaluado para SUB_001 y no se utilizará para optimizar; tampoco debe presentarse una nueva consulta sobre él como una evaluación final intacta. El modelo operativo de SUB_001 ya incorpora esas filas en el reentrenamiento completo. Futuras submissions serán decisiones separadas.
 
-**Pendiente académico:** entregar el notebook mediante el buzón de la PUCP. El envío a Kaggle no sustituye esa entrega.
+## Herramientas de apoyo
+
+Se emplearon herramientas de inteligencia artificial como apoyo en la elaboración de código y documentación. La evidencia experimental se documenta mediante configuraciones, versiones, métricas y archivos de trazabilidad; las hipótesis y limitaciones se distinguen de los resultados observados.
 
 ## Supuestos y documentación
 

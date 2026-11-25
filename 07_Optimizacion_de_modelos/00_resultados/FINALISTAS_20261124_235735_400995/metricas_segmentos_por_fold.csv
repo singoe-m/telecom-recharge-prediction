@@ -1,0 +1,241 @@
+modelo,segmento,fold,n,positivos,negativos,auc
+XGBoost_paralelo_sin_finetuning,General,1,23409,18303,5106,0.9179643751559974
+XGBoost_paralelo_sin_finetuning,General,2,23409,18303,5106,0.9152947728341642
+XGBoost_paralelo_sin_finetuning,General,3,23409,18303,5106,0.9210878745024964
+XGBoost_paralelo_sin_finetuning,General,4,23408,18302,5106,0.9214704220690737
+XGBoost_paralelo_sin_finetuning,General,5,23408,18302,5106,0.9161096308901491
+XGBoost_paralelo_sin_finetuning,EDAD=80,1,7069,5374,1695,0.9225449641176298
+XGBoost_paralelo_sin_finetuning,EDAD=80,2,7133,5425,1708,0.9226179324188692
+XGBoost_paralelo_sin_finetuning,EDAD=80,3,7017,5276,1741,0.922899540972984
+XGBoost_paralelo_sin_finetuning,EDAD=80,4,7070,5367,1703,0.9333674580560769
+XGBoost_paralelo_sin_finetuning,EDAD=80,5,7007,5302,1705,0.9165025426138091
+XGBoost_paralelo_sin_finetuning,Otras edades,1,16340,12929,3411,0.9155616134929376
+XGBoost_paralelo_sin_finetuning,Otras edades,2,16276,12878,3398,0.9116161645015417
+XGBoost_paralelo_sin_finetuning,Otras edades,3,16392,13027,3365,0.919994705247565
+XGBoost_paralelo_sin_finetuning,Otras edades,4,16338,12935,3403,0.9155478220688197
+XGBoost_paralelo_sin_finetuning,Otras edades,5,16401,13000,3401,0.9157717526519349
+XGBoost_paralelo_sin_finetuning,Nuevos,1,10544,9947,597,0.818469125898249
+XGBoost_paralelo_sin_finetuning,Nuevos,2,10477,9847,630,0.8147221537137247
+XGBoost_paralelo_sin_finetuning,Nuevos,3,10555,9928,627,0.8199502928260509
+XGBoost_paralelo_sin_finetuning,Nuevos,4,10538,9948,590,0.8155173001301684
+XGBoost_paralelo_sin_finetuning,Nuevos,5,10488,9856,632,0.8042573340919366
+XGBoost_paralelo_sin_finetuning,Medios,1,5718,2962,2756,0.9121591807794718
+XGBoost_paralelo_sin_finetuning,Medios,2,5710,2967,2743,0.9075388269629185
+XGBoost_paralelo_sin_finetuning,Medios,3,5625,2879,2746,0.9132420847956687
+XGBoost_paralelo_sin_finetuning,Medios,4,5688,2908,2780,0.9165931491395604
+XGBoost_paralelo_sin_finetuning,Medios,5,5729,2974,2755,0.913382771680029
+XGBoost_paralelo_sin_finetuning,Antiguos,1,7147,5394,1753,0.8787755341180044
+XGBoost_paralelo_sin_finetuning,Antiguos,2,7222,5489,1733,0.8833952329986521
+XGBoost_paralelo_sin_finetuning,Antiguos,3,7229,5496,1733,0.8942489045172443
+XGBoost_paralelo_sin_finetuning,Antiguos,4,7182,5446,1736,0.8871384485463477
+XGBoost_paralelo_sin_finetuning,Antiguos,5,7191,5472,1719,0.887396017251292
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Nuevos,1,3216,2994,222,0.841320027442272
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Nuevos,2,3339,3125,214,0.8523065420560747
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Nuevos,3,3249,3021,228,0.8369200682938728
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Nuevos,4,3271,3066,205,0.8587792149937155
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Nuevos,5,3217,2993,224,0.8029382547372441
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Medios,1,1953,987,966,0.9170825283551596
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Medios,2,1904,929,975,0.9093224034666445
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Medios,3,1851,891,960,0.9120639263000374
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Medios,4,1919,910,1009,0.9202942746054737
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Medios,5,1978,976,1002,0.9156226481463303
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Antiguos,1,1900,1393,507,0.8851591006596804
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Antiguos,2,1890,1371,519,0.8803820959624707
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Antiguos,3,1917,1364,553,0.8938938766419372
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Antiguos,4,1880,1391,489,0.8963420998854748
+XGBoost_paralelo_sin_finetuning,EDAD=80 | Antiguos,5,1812,1333,479,0.8802840062834079
+XGBoost_paralelo_sin_finetuning,Otras edades | Nuevos,1,7328,6953,375,0.8041666426961984
+XGBoost_paralelo_sin_finetuning,Otras edades | Nuevos,2,7138,6722,416,0.7962364895406586
+XGBoost_paralelo_sin_finetuning,Otras edades | Nuevos,3,7306,6907,399,0.8102065283376386
+XGBoost_paralelo_sin_finetuning,Otras edades | Nuevos,4,7267,6882,385,0.7931962544865772
+XGBoost_paralelo_sin_finetuning,Otras edades | Nuevos,5,7271,6863,408,0.8047863579352766
+XGBoost_paralelo_sin_finetuning,Otras edades | Medios,1,3765,1975,1790,0.9094165900572801
+XGBoost_paralelo_sin_finetuning,Otras edades | Medios,2,3806,2038,1768,0.9063267376853361
+XGBoost_paralelo_sin_finetuning,Otras edades | Medios,3,3774,1988,1786,0.913764783550125
+XGBoost_paralelo_sin_finetuning,Otras edades | Medios,4,3769,1998,1771,0.9141634576417184
+XGBoost_paralelo_sin_finetuning,Otras edades | Medios,5,3751,1998,1753,0.9120509556904307
+XGBoost_paralelo_sin_finetuning,Otras edades | Antiguos,1,5247,4001,1246,0.8761780261194734
+XGBoost_paralelo_sin_finetuning,Otras edades | Antiguos,2,5332,4118,1214,0.8839332364121674
+XGBoost_paralelo_sin_finetuning,Otras edades | Antiguos,3,5312,4132,1180,0.89361463648744
+XGBoost_paralelo_sin_finetuning,Otras edades | Antiguos,4,5302,4055,1247,0.8840042241947875
+XGBoost_paralelo_sin_finetuning,Otras edades | Antiguos,5,5379,4139,1240,0.8897945584487449
+XGBoost_paralelo_ajustado,General,1,23409,18303,5106,0.9183043083846943
+XGBoost_paralelo_ajustado,General,2,23409,18303,5106,0.9155217373969824
+XGBoost_paralelo_ajustado,General,3,23409,18303,5106,0.921465981135458
+XGBoost_paralelo_ajustado,General,4,23408,18302,5106,0.9217225033636166
+XGBoost_paralelo_ajustado,General,5,23408,18302,5106,0.9165991760386291
+XGBoost_paralelo_ajustado,EDAD=80,1,7069,5374,1695,0.9228810079778854
+XGBoost_paralelo_ajustado,EDAD=80,2,7133,5425,1708,0.9229948520920795
+XGBoost_paralelo_ajustado,EDAD=80,3,7017,5276,1741,0.9229734616977423
+XGBoost_paralelo_ajustado,EDAD=80,4,7070,5367,1703,0.9335754996088075
+XGBoost_paralelo_ajustado,EDAD=80,5,7007,5302,1705,0.9172286560375048
+XGBoost_paralelo_ajustado,Otras edades,1,16340,12929,3411,0.9158662903743352
+XGBoost_paralelo_ajustado,Otras edades,2,16276,12878,3398,0.9117668062692935
+XGBoost_paralelo_ajustado,Otras edades,3,16392,13027,3365,0.9205407308697412
+XGBoost_paralelo_ajustado,Otras edades,4,16338,12935,3403,0.9157987432585518
+XGBoost_paralelo_ajustado,Otras edades,5,16401,13000,3401,0.9161890959672494
+XGBoost_paralelo_ajustado,Nuevos,1,10544,9947,597,0.8195708612429798
+XGBoost_paralelo_ajustado,Nuevos,2,10477,9847,630,0.8148169372349325
+XGBoost_paralelo_ajustado,Nuevos,3,10555,9928,627,0.8214524159273724
+XGBoost_paralelo_ajustado,Nuevos,4,10538,9948,590,0.8185048693886176
+XGBoost_paralelo_ajustado,Nuevos,5,10488,9856,632,0.8055068942133816
+XGBoost_paralelo_ajustado,Medios,1,5718,2962,2756,0.9121283720547351
+XGBoost_paralelo_ajustado,Medios,2,5710,2967,2743,0.9075951028207843
+XGBoost_paralelo_ajustado,Medios,3,5625,2879,2746,0.913160055726641
+XGBoost_paralelo_ajustado,Medios,4,5688,2908,2780,0.9170285642187762
+XGBoost_paralelo_ajustado,Medios,5,5729,2974,2755,0.9134937760652819
+XGBoost_paralelo_ajustado,Antiguos,1,7147,5394,1753,0.8792281191351401
+XGBoost_paralelo_ajustado,Antiguos,2,7222,5489,1733,0.8839418857649202
+XGBoost_paralelo_ajustado,Antiguos,3,7229,5496,1733,0.8950691516927591
+XGBoost_paralelo_ajustado,Antiguos,4,7182,5446,1736,0.8867854858171812
+XGBoost_paralelo_ajustado,Antiguos,5,7191,5472,1719,0.8889583099449224
+XGBoost_paralelo_ajustado,EDAD=80 | Nuevos,1,3216,2994,222,0.8413298067606685
+XGBoost_paralelo_ajustado,EDAD=80 | Nuevos,2,3339,3125,214,0.851836261682243
+XGBoost_paralelo_ajustado,EDAD=80 | Nuevos,3,3249,3021,228,0.8374151407980395
+XGBoost_paralelo_ajustado,EDAD=80 | Nuevos,4,3271,3066,205,0.8584363514868026
+XGBoost_paralelo_ajustado,EDAD=80 | Nuevos,5,3217,2993,224,0.8049153381700157
+XGBoost_paralelo_ajustado,EDAD=80 | Medios,1,1953,987,966,0.9171171397945549
+XGBoost_paralelo_ajustado,EDAD=80 | Medios,2,1904,929,975,0.9095310645579752
+XGBoost_paralelo_ajustado,EDAD=80 | Medios,3,1851,891,960,0.9123187897493452
+XGBoost_paralelo_ajustado,EDAD=80 | Medios,4,1919,910,1009,0.9207310033870985
+XGBoost_paralelo_ajustado,EDAD=80 | Medios,5,1978,976,1002,0.9161477250417198
+XGBoost_paralelo_ajustado,EDAD=80 | Antiguos,1,1900,1393,507,0.8857552060103278
+XGBoost_paralelo_ajustado,EDAD=80 | Antiguos,2,1890,1371,519,0.881804345168077
+XGBoost_paralelo_ajustado,EDAD=80 | Antiguos,3,1917,1364,553,0.893649939280809
+XGBoost_paralelo_ajustado,EDAD=80 | Antiguos,4,1880,1391,489,0.8978490118333018
+XGBoost_paralelo_ajustado,EDAD=80 | Antiguos,5,1812,1333,479,0.8819934628751134
+XGBoost_paralelo_ajustado,Otras edades | Nuevos,1,7328,6953,375,0.8056376623999233
+XGBoost_paralelo_ajustado,Otras edades | Nuevos,2,7138,6722,416,0.7966062570091319
+XGBoost_paralelo_ajustado,Otras edades | Nuevos,3,7306,6907,399,0.812290063511174
+XGBoost_paralelo_ajustado,Otras edades | Nuevos,4,7267,6882,385,0.797773034869809
+XGBoost_paralelo_ajustado,Otras edades | Nuevos,5,7271,6863,408,0.8057136449217601
+XGBoost_paralelo_ajustado,Otras edades | Medios,1,3765,1975,1790,0.909350965278269
+XGBoost_paralelo_ajustado,Otras edades | Medios,2,3806,2038,1768,0.9062351520211014
+XGBoost_paralelo_ajustado,Otras edades | Medios,3,3774,1988,1786,0.9135194706875067
+XGBoost_paralelo_ajustado,Otras edades | Medios,4,3769,1998,1771,0.9145825667564798
+XGBoost_paralelo_ajustado,Otras edades | Medios,5,3751,1998,1753,0.9120172654114469
+XGBoost_paralelo_ajustado,Otras edades | Antiguos,1,5247,4001,1246,0.8765431033894816
+XGBoost_paralelo_ajustado,Otras edades | Antiguos,2,5332,4118,1214,0.8840926602619752
+XGBoost_paralelo_ajustado,Otras edades | Antiguos,3,5312,4132,1180,0.8950233399511052
+XGBoost_paralelo_ajustado,Otras edades | Antiguos,4,5302,4055,1247,0.8831318963292419
+XGBoost_paralelo_ajustado,Otras edades | Antiguos,5,5379,4139,1240,0.8913123787107686
+CatBoost_ajustado,General,1,23409,18303,5106,0.918256381635514
+CatBoost_ajustado,General,2,23409,18303,5106,0.9150738486039898
+CatBoost_ajustado,General,3,23409,18303,5106,0.9214253627072623
+CatBoost_ajustado,General,4,23408,18302,5106,0.9216956601353887
+CatBoost_ajustado,General,5,23408,18302,5106,0.9163461744659808
+CatBoost_ajustado,EDAD=80,1,7069,5374,1695,0.9226689084228334
+CatBoost_ajustado,EDAD=80,2,7133,5425,1708,0.9216981620781576
+CatBoost_ajustado,EDAD=80,3,7017,5276,1741,0.9224869892992402
+CatBoost_ajustado,EDAD=80,4,7070,5367,1703,0.9337106746487227
+CatBoost_ajustado,EDAD=80,5,7007,5302,1705,0.9166405417753052
+CatBoost_ajustado,Otras edades,1,16340,12929,3411,0.9159209492231879
+CatBoost_ajustado,Otras edades,2,16276,12878,3398,0.9118007875054354
+CatBoost_ajustado,Otras edades,3,16392,13027,3365,0.9207708621173238
+CatBoost_ajustado,Otras edades,4,16338,12935,3403,0.9157147204409671
+CatBoost_ajustado,Otras edades,5,16401,13000,3401,0.9160296745301156
+CatBoost_ajustado,Nuevos,1,10544,9947,597,0.8202297974911924
+CatBoost_ajustado,Nuevos,2,10477,9847,630,0.8171914417572994
+CatBoost_ajustado,Nuevos,3,10555,9928,627,0.8190472197268499
+CatBoost_ajustado,Nuevos,4,10538,9948,590,0.8163776212576583
+CatBoost_ajustado,Nuevos,5,10488,9856,632,0.807534188517179
+CatBoost_ajustado,Medios,1,5718,2962,2756,0.9112207702989683
+CatBoost_ajustado,Medios,2,5710,2967,2743,0.907100293039942
+CatBoost_ajustado,Medios,3,5625,2879,2746,0.9132886332881931
+CatBoost_ajustado,Medios,4,5688,2908,2780,0.9175518044986293
+CatBoost_ajustado,Medios,5,5729,2974,2755,0.9131788262949189
+CatBoost_ajustado,Antiguos,1,7147,5394,1753,0.8800790360758748
+CatBoost_ajustado,Antiguos,2,7222,5489,1733,0.882468288620466
+CatBoost_ajustado,Antiguos,3,7229,5496,1733,0.895114193105661
+CatBoost_ajustado,Antiguos,4,7182,5446,1736,0.8880511591816428
+CatBoost_ajustado,Antiguos,5,7191,5472,1719,0.888360310802214
+CatBoost_ajustado,EDAD=80 | Nuevos,1,3216,2994,222,0.8409882828720504
+CatBoost_ajustado,EDAD=80 | Nuevos,2,3339,3125,214,0.8511304672897196
+CatBoost_ajustado,EDAD=80 | Nuevos,3,3249,3021,228,0.8311018775007695
+CatBoost_ajustado,EDAD=80 | Nuevos,4,3271,3066,205,0.8556910569105691
+CatBoost_ajustado,EDAD=80 | Nuevos,5,3217,2993,224,0.8042858932747841
+CatBoost_ajustado,EDAD=80 | Medios,1,1953,987,966,0.9167122908367786
+CatBoost_ajustado,EDAD=80 | Medios,2,1904,929,975,0.9074599100218044
+CatBoost_ajustado,EDAD=80 | Medios,3,1851,891,960,0.9132774504302281
+CatBoost_ajustado,EDAD=80 | Medios,4,1919,910,1009,0.92258465023579
+CatBoost_ajustado,EDAD=80 | Medios,5,1978,976,1002,0.9150755865318543
+CatBoost_ajustado,EDAD=80 | Antiguos,1,1900,1393,507,0.8844298981523565
+CatBoost_ajustado,EDAD=80 | Antiguos,2,1890,1371,519,0.8788741182968425
+CatBoost_ajustado,EDAD=80 | Antiguos,3,1917,1364,553,0.8921160505480635
+CatBoost_ajustado,EDAD=80 | Antiguos,4,1880,1391,489,0.8977828547233971
+CatBoost_ajustado,EDAD=80 | Antiguos,5,1812,1333,479,0.8826841365873828
+CatBoost_ajustado,Otras edades | Nuevos,1,7328,6953,375,0.8067067452898029
+CatBoost_ajustado,Otras edades | Nuevos,2,7138,6722,416,0.8011983112283432
+CatBoost_ajustado,Otras edades | Nuevos,3,7306,6907,399,0.8116937050894212
+CatBoost_ajustado,Otras edades | Nuevos,4,7267,6882,385,0.7964243254565835
+CatBoost_ajustado,Otras edades | Nuevos,5,7271,6863,408,0.8078599937716598
+CatBoost_ajustado,Otras edades | Medios,1,3765,1975,1790,0.9083006859486599
+CatBoost_ajustado,Otras edades | Medios,2,3806,2038,1768,0.9067072344903843
+CatBoost_ajustado,Otras edades | Medios,3,3774,1988,1786,0.9133406260632102
+CatBoost_ajustado,Otras edades | Medios,4,3769,1998,1771,0.9144302405171971
+CatBoost_ajustado,Otras edades | Medios,5,3751,1998,1753,0.91200156231531
+CatBoost_ajustado,Otras edades | Antiguos,1,5247,4001,1246,0.8782383055921413
+CatBoost_ajustado,Otras edades | Antiguos,2,5332,4118,1214,0.8833569501997498
+CatBoost_ajustado,Otras edades | Antiguos,3,5312,4132,1180,0.8957253843503372
+CatBoost_ajustado,Otras edades | Antiguos,4,5302,4055,1247,0.884667023297344
+CatBoost_ajustado,Otras edades | Antiguos,5,5379,4139,1240,0.8904223398202776
+LightGBM_ajustado,General,1,23409,18303,5106,0.9184305829029075
+LightGBM_ajustado,General,2,23409,18303,5106,0.9152372425445978
+LightGBM_ajustado,General,3,23409,18303,5106,0.9210165621961978
+LightGBM_ajustado,General,4,23408,18302,5106,0.9215502347929072
+LightGBM_ajustado,General,5,23408,18302,5106,0.9155725951110633
+LightGBM_ajustado,EDAD=80,1,7069,5374,1695,0.9227868146972256
+LightGBM_ajustado,EDAD=80,2,7133,5425,1708,0.9231039078772705
+LightGBM_ajustado,EDAD=80,3,7017,5276,1741,0.9231366534008542
+LightGBM_ajustado,EDAD=80,4,7070,5367,1703,0.9333407075119575
+LightGBM_ajustado,EDAD=80,5,7007,5302,1705,0.9163435808542342
+LightGBM_ajustado,Otras edades,1,16340,12929,3411,0.9161576568453297
+LightGBM_ajustado,Otras edades,2,16276,12878,3398,0.9112870355482579
+LightGBM_ajustado,Otras edades,3,16392,13027,3365,0.9197431645852464
+LightGBM_ajustado,Otras edades,4,16338,12935,3403,0.9157161176028654
+LightGBM_ajustado,Otras edades,5,16401,13000,3401,0.9149994458643387
+LightGBM_ajustado,Nuevos,1,10544,9947,597,0.8204023199001611
+LightGBM_ajustado,Nuevos,2,10477,9847,630,0.8125695361249338
+LightGBM_ajustado,Nuevos,3,10555,9928,627,0.8191940504326526
+LightGBM_ajustado,Nuevos,4,10538,9948,590,0.8189011674265503
+LightGBM_ajustado,Nuevos,5,10488,9856,632,0.8058868914906296
+LightGBM_ajustado,Medios,1,5718,2962,2756,0.9127060815810131
+LightGBM_ajustado,Medios,2,5710,2967,2743,0.9078690482904611
+LightGBM_ajustado,Medios,3,5625,2879,2746,0.9119133656659837
+LightGBM_ajustado,Medios,4,5688,2908,2780,0.9167963222269502
+LightGBM_ajustado,Medios,5,5729,2974,2755,0.9118032018571112
+LightGBM_ajustado,Antiguos,1,7147,5394,1753,0.8790952889490149
+LightGBM_ajustado,Antiguos,2,7222,5489,1733,0.8826481584056746
+LightGBM_ajustado,Antiguos,3,7229,5496,1733,0.8950784959485828
+LightGBM_ajustado,Antiguos,4,7182,5446,1736,0.8862779895107556
+LightGBM_ajustado,Antiguos,5,7191,5472,1719,0.8870431180238749
+LightGBM_ajustado,EDAD=80 | Nuevos,1,3216,2994,222,0.8421851209927362
+LightGBM_ajustado,EDAD=80 | Nuevos,2,3339,3125,214,0.8476388785046729
+LightGBM_ajustado,EDAD=80 | Nuevos,3,3249,3021,228,0.8367966631242124
+LightGBM_ajustado,EDAD=80 | Nuevos,4,3271,3066,205,0.8590337772262263
+LightGBM_ajustado,EDAD=80 | Nuevos,5,3217,2993,224,0.8062107715622165
+LightGBM_ajustado,EDAD=80 | Medios,1,1953,987,966,0.9180096953983568
+LightGBM_ajustado,EDAD=80 | Medios,2,1904,929,975,0.9106555159945903
+LightGBM_ajustado,EDAD=80 | Medios,3,1851,891,960,0.9108375420875421
+LightGBM_ajustado,EDAD=80 | Medios,4,1919,910,1009,0.9213730273690631
+LightGBM_ajustado,EDAD=80 | Medios,5,1978,976,1002,0.9132063741369719
+LightGBM_ajustado,EDAD=80 | Antiguos,1,1900,1393,507,0.8841283056590361
+LightGBM_ajustado,EDAD=80 | Antiguos,2,1890,1371,519,0.8796794036672104
+LightGBM_ajustado,EDAD=80 | Antiguos,3,1917,1364,553,0.8945925450621246
+LightGBM_ajustado,EDAD=80 | Antiguos,4,1880,1391,489,0.8945338055480823
+LightGBM_ajustado,EDAD=80 | Antiguos,5,1812,1333,479,0.8818196198318891
+LightGBM_ajustado,Otras edades | Nuevos,1,7328,6953,375,0.806821803538041
+LightGBM_ajustado,Otras edades | Nuevos,2,7138,6722,416,0.7957696312910536
+LightGBM_ajustado,Otras edades | Nuevos,3,7306,6907,399,0.8094093275754901
+LightGBM_ajustado,Otras edades | Nuevos,4,7267,6882,385,0.7982712289163901
+LightGBM_ajustado,Otras edades | Nuevos,5,7271,6863,408,0.804659934059592
+LightGBM_ajustado,Otras edades | Medios,1,3765,1975,1790,0.9097311364118521
+LightGBM_ajustado,Otras edades | Medios,2,3806,2038,1768,0.9060286679780992
+LightGBM_ajustado,Otras edades | Medios,3,3774,1988,1786,0.9123276895415043
+LightGBM_ajustado,Otras edades | Medios,4,3769,1998,1771,0.9138675660414789
+LightGBM_ajustado,Otras edades | Medios,5,3751,1998,1753,0.9110079845961193
+LightGBM_ajustado,Otras edades | Antiguos,1,5247,4001,1246,0.877107769606555
+LightGBM_ajustado,Otras edades | Antiguos,2,5332,4118,1214,0.8831281159661485
+LightGBM_ajustado,Otras edades | Antiguos,3,5312,4132,1180,0.8943411898862946
+LightGBM_ajustado,Otras edades | Antiguos,4,5302,4055,1247,0.8837854006211703
+LightGBM_ajustado,Otras edades | Antiguos,5,5379,4139,1240,0.8887266286854392
