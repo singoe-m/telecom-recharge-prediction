@@ -12,11 +12,11 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 
 ## Prioridades y estado
 
-1. **ROC AUC > 0.80:** alcanzado en validación cruzada y en el holdout local (0.885735); SUB_001 obtuvo 0.884 en Kaggle.
+1. **ROC AUC > 0.80:** alcanzado; SUB_002 obtuvo **0.919** de puntaje público en Kaggle, frente a 0.884 de SUB_001.
 2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación de modelos y una primera optimización de hiperparámetros.
-3. **Competir por el mejor resultado:** primera submission verificada, evaluación avanzada y optimización inicial completadas; XGBP_06 es el candidato provisional de mayor AUC observado.
+3. **Competir por el mejor resultado:** optimización inicial completada y SUB_002 enviada y verificada con XGBP_06, seleccionado entre los tres finalistas.
 
-El modelamiento básico y su cierre operativo están completados. El holdout se evaluó una sola vez y SUB_001 fue aceptada y puntuada por Kaggle.
+Hay dos submissions verificadas. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
 
 ## Resultados del baseline
 
@@ -49,7 +49,7 @@ XGBoost paralelo mejora a LightGBM en **0.000196** unidades de AUC y en **3 de 5
 
 Las configuraciones probadas de DART, Extra Trees y el bosque XGBoost no mejoraron al GBDT de referencia. Esto cierra la comparación inicial, sin descartar otras configuraciones de esas familias. El [índice de la fase](06_Modelos_avanzados/README.md) reúne los resultados y la lectura por segmento. La ejecución final es [ALT_20261124_224117_873478](06_Modelos_avanzados/00_resultados/ALT_20261124_224117_873478/).
 
-La fase no evaluó nuevamente el holdout, no generó otra submission ni seleccionó un modelo final para Kaggle. SUB_001 continúa como único envío.
+La fase 06 no evaluó nuevamente el holdout ni realizó submissions. Posteriormente, la fase 07 ajustó los finalistas y la operación SUB_002 completó su selección y envío.
 
 ## Primera submission verificada — SUB_001
 
@@ -75,6 +75,25 @@ Artefactos de [SUB_001](99_Submissions/SUB_001/):
 La carpeta incluye configuración efectiva, versiones, esquema y orden de características, predicciones del holdout, comprobación de reproducibilidad y respuesta del envío. Un fallo de codificación de consola posterior al envío se resolvió consultando su estado, sin volver a enviar; queda registrado en `operational_events.json`.
 
 Los scripts operativos tienen protecciones para evitar repetir la evaluación y el envío. No se deben volver a ejecutar como un experimento. Los notebooks y las conclusiones de fases anteriores permanecen intactos.
+
+## Segunda submission verificada — SUB_002
+
+| Finalista fijado antes de evaluar test | AUC CV previo | AUC en test local |
+|---|---:|---:|
+| **XGBP_06** | 0.918723 | **0.923901** |
+| LGB_06 | 0.918361 | 0.923564 |
+| CAT_07 | 0.918559 | 0.923276 |
+
+Se entrenó cada candidato una vez con 117 043 filas y se evaluó una vez sobre las 29 261 de `test.csv`. La regla de selección priorizó ROC AUC. XGBP_06 también obtuvo las menores pérdidas en esta comparación; las diferencias pequeñas no establecen significación estadística.
+
+El ganador conserva 300 rondas, cinco árboles por ronda, profundidad 6, tasa 0.05 y `reg_lambda=10`, con los 14 predictores originales. Un modelo nuevo se entrenó con las **146 304 filas etiquetadas** y produjo **62 702 probabilidades**. El CSV se reprodujo desde el modelo persistido con diferencia máxima **0.0**.
+
+- Kaggle: **COMPLETE**, referencia **58858044**, puntaje público **0.919**.
+- Fecha: **24/11/2026 19:42, hora de Lima**; un único intento de envío.
+- Mejora sobre SUB_001 según puntajes públicos registrados: **+0.035**.
+- [Documentación de SUB_002](99_Submissions/SUB_002/README.md), [métricas](99_Submissions/SUB_002/metrics.json), [configuración](99_Submissions/SUB_002/training_config.json), [evidencia oficial](99_Submissions/SUB_002/kaggle_verification.json) y [manifiesto](99_Submissions/SUB_002/submission_manifest.json).
+
+El test se utilizó para selección, con exposición previa; su AUC no es una evaluación final independiente. Los datos, modelos y artefactos de SUB_001 se conservaron intactos. El [checkpoint posterior al envío](00_trazabilidad/20261124_post_SUB_002/README.md) recoge el estado verificable del proyecto.
 
 ## Estructura del proyecto
 
@@ -106,10 +125,11 @@ desafio-kaggle/
 │   ├── notebooks/                     # 01 árboles/RF, 02 boosting, 03 alternativas
 │   └── 00_resultados/                 # Ejecuciones históricas y predicciones OOF
 ├── 07_Optimizacion_de_modelos/
-│   ├── README.md                      # Protocolo común y búsquedas pendientes
+│   ├── README.md                      # Optimización inicial completada
 │   └── notebooks/                     # Tres búsquedas y comparación de finalistas
 ├── 99_Submissions/
-│   └── SUB_001/                       # Modelos, CSV enviado, código y manifiesto
+│   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
+│   └── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
 ├── scripts/                          # Preparación de Git y verificación sin entrenar
 ├── .gitignore
 ├── .gitattributes
@@ -134,7 +154,7 @@ La separación 80/20 es estratificada por `RECARGA`, con semilla 42:
 | Archivo en `00_data/split_80_20` | Origen | Filas | Función |
 |---|---|---:|---|
 | `train.csv` | 80 % del train original | 117 043 | Segundo EDA, entrenamiento y validación cruzada |
-| `test.csv` | 20 % del train original | 29 261 | Holdout evaluado una sola vez para SUB_001; no usar para optimizar |
+| `test.csv` | 20 % del train original | 29 261 | Evaluación de SUB_001 y selección entre tres finalistas para SUB_002; no es una reserva intacta |
 | `val.csv` | Test original de Kaggle | 62 702 | Predicciones para el concurso; no tiene etiquetas |
 | `submission.csv` | Ejemplo original | 62 702 | Referencia del formato; sus probabilidades no son respuestas reales |
 
@@ -160,7 +180,7 @@ El primer commit de este repositorio representa un proyecto que ya estaba en mar
 
 ```powershell
 python scripts/preparar_git.py
-python scripts/verificar_estructura.py
+python scripts/verificar_checkpoint.py
 ```
 
 El filtro de Git conserva el código y el texto de los notebooks, omitiendo outputs y metadatos locales únicamente en la versión que se guarda en Git. Los notebooks de trabajo mantienen sus resultados. Se versionan configuraciones, documentación, manifiestos y métricas agregadas; se excluyen credenciales, CSV por observación, datos originales y derivados, modelos, entornos y cachés.
@@ -168,6 +188,8 @@ El filtro de Git conserva el código y el texto de los notebooks, omitiendo outp
 Una copia local de los 91 archivos previos está en `.local_backups/20261124_pre_refactor.zip`. El [registro estructural](00_trazabilidad/README.md) contiene inventarios, mapa de movimientos, manifiestos anteriores y verificaciones. No se deben repetir los scripts operativos de SUB_001 para comprobar rutas.
 
 Los hashes científicos se refieren a los archivos locales completos. Una copia obtenida solo de Git no incluye datasets, modelos, OOF individuales ni outputs históricos; para restaurar ese estado se necesitan sus copias autorizadas. La comprobación estructural no equivale a reproducir entrenamientos completos.
+
+Los inventarios de la refactorización son registros históricos. La verificación actual utiliza el checkpoint post-SUB_002 y no requiere que documentos o notebooks sigan en el estado anterior a las fases nuevas. El hash del README conservado en SUB_001 corresponde a su [snapshot anterior al checkpoint](00_trazabilidad/20261124_post_SUB_002/README_proyecto_anterior.md); el manifiesto de SUB_001 permanece intacto.
 
 ## Recorrido completado
 
@@ -184,7 +206,7 @@ La evaluación de [bosques paralelos de XGBoost, Extra Trees y LightGBM DART](06
 
 La [fase 07: optimización de modelos](07_Optimizacion_de_modelos/README.md) cuenta con resultados persistidos de las búsquedas de [XGBoost paralelo](07_Optimizacion_de_modelos/notebooks/01_finetuning_xgboost_paralelo.ipynb), [CatBoost](07_Optimizacion_de_modelos/notebooks/02_finetuning_catboost.ipynb) y [LightGBM GBDT](07_Optimizacion_de_modelos/notebooks/03_finetuning_lightgbm.ipynb). Cada una evaluó ocho configuraciones frente a su propia versión sin finetuning, manteniendo los cinco folds originales.
 
-El [notebook 04: comparación de finalistas](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb) contrasta `XGBP_06`, `CAT_07` y `LGB_06` e incorpora XGBoost paralelo sin finetuning como baseline común. Reutiliza las probabilidades OOF guardadas para revisar AUC, diferencias pareadas, pérdidas, segmentos y costo histórico, sin reentrenar. La selección sobre CV reutilizada puede ser optimista y no constituye una evaluación independiente. No se define todavía una configuración definitiva ni una nueva submission.
+El [notebook 04: comparación de finalistas](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb) contrasta `XGBP_06`, `CAT_07` y `LGB_06` e incorpora XGBoost paralelo sin finetuning como baseline común. Reutiliza las probabilidades OOF guardadas para revisar AUC, diferencias pareadas, pérdidas, segmentos y costo histórico, sin reentrenar. La selección sobre CV reutilizada puede ser optimista y no constituye una evaluación independiente. La preparación y el envío posteriores se documentan por separado en SUB_002.
 
 La optimización inicial queda cerrada con 120 ajustes nuevos y las interpretaciones de los cuatro notebooks. XGBP_06 alcanza AUC CV **0.918723**, CatBoost ajustado **0.918559**, el baseline común **0.918385** y LightGBM ajustado **0.918361**. XGBP_06 mejora al baseline en los cinco folds y presenta las menores pérdidas globales; la magnitud pequeña de las diferencias y el costo se consideran en la [discusión final](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb). Los resultados y su procedencia se conservan en [FINALISTAS_20261124_235735_400995](07_Optimizacion_de_modelos/00_resultados/FINALISTAS_20261124_235735_400995/).
 
@@ -196,7 +218,7 @@ Se priorizan mejora esperada, costo de implementación, tiempo de entrenamiento 
 - Patrones de ceros y cambios de actividad entre períodos.
 - Variantes con y sin columnas anteriores y tratamientos de extremos.
 
-Los análisis exploratorios adicionales se retomarán cuando ayuden a diseñar o interpretar estos experimentos. Las mejoras se compararán mediante validación cruzada dentro del entrenamiento de desarrollo. El holdout ya fue evaluado para SUB_001 y no se utilizará para optimizar; tampoco debe presentarse una nueva consulta sobre él como una evaluación final intacta. El modelo operativo de SUB_001 ya incorpora esas filas en el reentrenamiento completo. Futuras submissions serán decisiones separadas.
+SUB_002 completa esta etapa operativa con XGBP_06 y puntaje público 0.919. Las nuevas exploraciones se retomarán cuando ayuden a diseñar o interpretar una hipótesis concreta, priorizando ROI. El test ya se utilizó en SUB_001 y en la selección de SUB_002; no debe presentarse como una evaluación final intacta. Los dos modelos operativos incorporan esas filas en su entrenamiento completo. Futuras búsquedas se plantearán sobre el entrenamiento de desarrollo, y cualquier nuevo envío será una decisión separada.
 
 ## Herramientas de apoyo
 

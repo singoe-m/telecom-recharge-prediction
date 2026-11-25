@@ -1,0 +1,48 @@
+{
+  "captured_at_utc": "2026-11-25T00:53:00.249633+00:00",
+  "purpose": "Checkpoint after the verified SUB_002 upload; integrity and current documentation.",
+  "git_parent_commit": "8b62556844ce2c81daad989dd8204bb989aae0d9",
+  "submission_manifest": "99_Submissions/SUB_002/submission_manifest.json",
+  "kaggle_ref": "58858044",
+  "public_score": 0.919,
+  "files_sha256": {
+    "README.md": "d7e602c6de0074e849ce2bc283c099ec069014b308682ee7915d3de404a4d17a",
+    "00_data/README.md": "6226db1803aac21ce2a867e6c3d1a6e8c4f4d27b41c8ee8d3e69814f247f847a",
+    "00_trazabilidad/README.md": "734af28f41ef99ac916d57bfa19fb821f801405386a99a61fdeeea1567ee79d6",
+    "06_Modelos_avanzados/README.md": "9981b60426d80131b67c357a9db9a99f1c4e839f0017fc17ae762ff73192c927",
+    "07_Optimizacion_de_modelos/README.md": "118e2969230d468a4cd890cd484f8b0daae3eed9b57a491ab473f805c12097a2",
+    "99_Submissions/README.md": "9769495b358f9296d7421efca215c36b97ef7be31ddd82aeec58358e565471f7",
+    "99_Submissions/SUB_002/README.md": "4e4680cb0ed88aea4833de5acd486046efbbe238e4761f6be776792a6162a805",
+    "99_Submissions/SUB_002/submission_manifest.json": "4da009bd459b6ca71d9ac7250a4f17ba06866c12e6555fa92abea97881c013f4",
+    "scripts/verificar_checkpoint.py": "a5e7584c58c4a75a49052355f1beb489566e84e6006bd7eee2c5bc52ebfc3b54",
+    "requirements.txt": "a861dd1fc33034498f77b96bc0ca62b1ef324b7b82dcccb733de7b5cac9202a0",
+    "LICENSE": "d2a57ccf8c7bb4827483a7e7ea0227eb081f4c9e2c66192ed6c8cba8843d3d66",
+    "00_trazabilidad/20261124_post_SUB_002/README.md": "db00751a4cc8423d06f2411507a4a5a28dc2de204a6e4fa41f6136082a1d60d1",
+    "00_trazabilidad/20261124_post_SUB_002/README_proyecto_anterior.md": "0e46fe55c53c233a9363d1407fb639cabd8fd29f2eff4943f7542f1451388dc9"
+  },
+  "notebook_sources_sha256": {
+    "01_EDA_primera_iteracion/01_exploracion_datos.ipynb": "b119ac857fc4e45c7f738a3b55b0fb46afd5a5faa5320183b2f3612d84156d45",
+    "02_Train_test_split/01_train_test_split.ipynb": "9b72d61d3b870869dd6f73e022984d444d99ed9d5d1dff057cf82e524ba5fd2f",
+    "03_EDA_segunda_iteracion/01_eda_segunda_iteracion.ipynb": "d510d2e84919c7b2b0d2b6f179c41d531bd693e976af1a5290d07892d7ed38d5",
+    "04_Modelamiento_basico/01_modelamiento_basico.ipynb": "6a30a2cac113531cb24942315afa5d89a4d385decf9ee0a52aeda0eb55f3bdbd",
+    "05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb": "abe6be544619099e08bd0124a973da16ac3b3950b1d6fce51e1314dee2f37291",
+    "06_Modelos_avanzados/notebooks/01_arboles_y_random_forest.ipynb": "55fbbfd39ed0b8f7ba60de9536e58c974cf3c2d88a5b59268fdf9aa89facdc86",
+    "06_Modelos_avanzados/notebooks/02_boosting_lightgbm_catboost_xgboost.ipynb": "e7408043271bbf07f9fec7ca4fe12d06e3d2a712caccf81a9fa7cbce105d170d",
+    "06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb": "9e2c6c2dc27fddff15b98a0fbd53c72add102f8bc176df154b15d87817c49266",
+    "07_Optimizacion_de_modelos/notebooks/01_finetuning_xgboost_paralelo.ipynb": "ca042183b480bf545b6417e6fae365196acbabf202ff5ad54213c135822b739d",
+    "07_Optimizacion_de_modelos/notebooks/02_finetuning_catboost.ipynb": "088d268c8835a3cefe15550f4c9639c997728dc6e54e1090b5f0290b793b393f",
+    "07_Optimizacion_de_modelos/notebooks/03_finetuning_lightgbm.ipynb": "4b685a0a012608603135c1748aec701c597c0d98149b8edb1d693a1852768d09",
+    "07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb": "6f1f786d32f9507ad5069cb37e587c33118d719fa47fbef38f745b30cc6bffc3"
+  },
+  "historical_document_references": [
+    {
+      "manifest": "99_Submissions/SUB_001/submission_manifest.json",
+      "field": "project_readme",
+      "original_path": "README.md",
+      "snapshot": "00_trazabilidad/20261124_post_SUB_002/README_proyecto_anterior.md"
+    }
+  ],
+  "verification_report": "00_trazabilidad/20261124_post_SUB_002/verificacion.json",
+  "training_repeated_for_checkpoint": false,
+  "kaggle_upload_repeated_for_checkpoint": false
+}

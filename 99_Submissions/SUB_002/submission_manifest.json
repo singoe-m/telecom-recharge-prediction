@@ -1,0 +1,673 @@
+{
+  "submission_id": "SUB_002",
+  "status": "complete",
+  "created_at_utc": "2026-11-25T00:33:53.239625+00:00",
+  "created_at_lima": "2026-11-24T19:33:53.248910-05:00",
+  "competition": "desafio-de-programacion-2026-2",
+  "source_git_commit": "8b62556844ce2c81daad989dd8204bb989aae0d9",
+  "sources": {
+    "train_local": {
+      "path": "00_data/split_80_20/train.csv",
+      "sha256": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286"
+    },
+    "test_local": {
+      "path": "00_data/split_80_20/test.csv",
+      "sha256": "3cbbac63235c5bbb170c1c7ad9587a384163fc739fa5b67662ef931ad15049e3"
+    },
+    "train_original": {
+      "path": "00_data/raw/train.csv",
+      "sha256": "aca6b7462a8226e93349fbec5e1bee0055de3ff6f808c586d6f16ddb4fafe702"
+    },
+    "kaggle_val": {
+      "path": "00_data/split_80_20/val.csv",
+      "sha256": "e2136ac08b16088ebb52ee65e3de4bfc4c65cca34605eb7ae5dc8c04324c4df7"
+    },
+    "kaggle_test_original": {
+      "path": "00_data/raw/test.csv",
+      "sha256": "e2136ac08b16088ebb52ee65e3de4bfc4c65cca34605eb7ae5dc8c04324c4df7"
+    },
+    "sample_submission": {
+      "path": "00_data/raw/submission.csv",
+      "sha256": "26a340656e27fdd33ebabf6b12ee903f761ad358bee6aeaf1bb19b454811cf8d"
+    },
+    "split_metadata": {
+      "path": "00_data/split_80_20/split_metadata.json",
+      "sha256": "4b046246291a04569a0e8a21fe3d71ed1770b8792b82887226712eed215ca22c"
+    },
+    "comparison_manifest": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/FINALISTAS_20261124_235735_400995/comparison_manifest.json",
+      "sha256": "5a023f6fa3cd27b8ac1b4cff2bdcfac2428cf864ec0a04a53981993df4493f4c"
+    },
+    "comparison_provenance": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/FINALISTAS_20261124_235735_400995/procedencia.json",
+      "sha256": "75acb9dce5c0a40723e560d20cab8496a74daf907d86f283617ec720ab1807c8"
+    },
+    "comparison_summary": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/FINALISTAS_20261124_235735_400995/comparacion_general.csv",
+      "sha256": "b1ee7fe95a2e361f84eb6e82c5483a69d134d3d5544b734b4a65b8fc074700c6"
+    },
+    "source_schema": {
+      "path": "99_Submissions/SUB_001/feature_schema.json",
+      "sha256": "d47a91e268ee5dd00ba54aaded73024b180173fcbd164c94b363c7a2398cea21"
+    },
+    "preparation_code": {
+      "path": "99_Submissions/SUB_002/prepare_sub002.py",
+      "sha256": "4844c4e8b6fc22dc4a077d1917aee929ede0edabe13015af32faee794e1337c9"
+    },
+    "xgboost_paralelo_selection": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/TUNE_XGBP_20261124_233009_832989/seleccion.json",
+      "sha256": "fc5f359b4a89f03ca041571d9e3e7b91791ad050fad4b4fcd22dfcbfb32db3a7"
+    },
+    "xgboost_paralelo_manifest": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/TUNE_XGBP_20261124_233009_832989/experiment_manifest.json",
+      "sha256": "9c4f1b7734fd6054404b0592804368998607b78d2474ea3966a0feb372239ae9"
+    },
+    "catboost_selection": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/TUNE_CAT_20261124_234135_611252/seleccion.json",
+      "sha256": "ec6fefa5ef7922387210c8ed3e3ae7adf3fc282fb474b47a1e724fa45603f31c"
+    },
+    "catboost_manifest": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/TUNE_CAT_20261124_234135_611252/experiment_manifest.json",
+      "sha256": "31506d184141587c90e2f39ffe6eba8b4e11b1d21fe5b22b744eba24829ee4c1"
+    },
+    "lightgbm_selection": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/TUNE_LGB_20261124_234417_886315/seleccion.json",
+      "sha256": "bac64d138f1d915be281ee332ecb239126707d758afb5d04b253e1512bb108ec"
+    },
+    "lightgbm_manifest": {
+      "path": "07_Optimizacion_de_modelos/00_resultados/TUNE_LGB_20261124_234417_886315/experiment_manifest.json",
+      "sha256": "4d460530c2f5e95c13df58269c6d7933c15150a6b8b32254441cd1848b4b61f5"
+    }
+  },
+  "sub001_preserved_sha256": {
+    "99_Submissions/SUB_001/environment.json": "6970ceaf684e6affbb57a5df7637e7e568d048764ffc28b630037ea47ef093d0",
+    "99_Submissions/SUB_001/feature_schema.json": "d47a91e268ee5dd00ba54aaded73024b180173fcbd164c94b363c7a2398cea21",
+    "99_Submissions/SUB_001/finalize_sub001.py": "49b6f2f21d8bc2d0acf52e9c93b0e03576bdb0990d2f9d1fb9d5693fea10049e",
+    "99_Submissions/SUB_001/final_model.joblib": "3657d3ecf18052fb8c2640058b6c94009b59333d4b41d1dcbe45c3486068704a",
+    "99_Submissions/SUB_001/holdout_model.joblib": "49912baad3e01a0d60bf5003b89bb8843a4950e2fa71dba6c6947c49b1e969df",
+    "99_Submissions/SUB_001/holdout_predictions.csv": "b56dc57285f67d6c7dc57118783dfccc9b635bfb94480da9881db84df8f98971",
+    "99_Submissions/SUB_001/kaggle_cli_environment.json": "f9972ae7c9530a12c7f2d04c618a0b171ff804e3c0347d40fc6081c19587e4a8",
+    "99_Submissions/SUB_001/kaggle_preflight.json": "687b9440b94513a94b8972ecd7222423c1f7cb6a46b146532610ce640b08c61c",
+    "99_Submissions/SUB_001/kaggle_submit_response.json": "b951c025e45b3a64cee639855e325983e4f1af530d87d19aba9b8ba8656b86dc",
+    "99_Submissions/SUB_001/kaggle_verification.json": "017f905fcfaceeba1be411ff91cf33b960e0c04f4ff0ab2db1765f666e6916b0",
+    "99_Submissions/SUB_001/metrics.json": "49e4784d4833fb6634923da5d607e0f256e6e9578079e7375d6e5230824f8c8f",
+    "99_Submissions/SUB_001/notebook_configuration_reference.json": "d3aabfa55690fb20fda41620330a7d29bf73c75b9c74aca823ddaf97d77159c1",
+    "99_Submissions/SUB_001/operational_events.json": "2a8266c2c45e29dcb4c0fd9d6deead97d153abe510b9684c4158bd57929d0a40",
+    "99_Submissions/SUB_001/reproducibility.json": "a77e023e2f138f1dea1a9fa08682513cb4a49c05bd0307be9bf9609b76511052",
+    "99_Submissions/SUB_001/run_sub001.py": "bf819ff48f1c70b7c2d81bb941063ecb3ca9d6b3787345c9a3aa123cfe754e58",
+    "99_Submissions/SUB_001/submission_manifest.json": "d870dd18cf2f87a49d5656d61416fbd651eac27f5b8bff626e9bedde8c7b4354",
+    "99_Submissions/SUB_001/submit_once.py": "d6fef5fc12a14a82422c3baeafc788b86700b292a8d29d85ebe2cb2f84d694c0",
+    "99_Submissions/SUB_001/SUB_001.csv": "f6b29ef938aad71f798bebad203fe343b330767490673ee8c49c9a6a3fb69188",
+    "99_Submissions/SUB_001/training_config.json": "7832d6cfa0dca571306ac71dad9393a4937437f2119b114d8f9bf98649baed15",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/migracion.json": "53c86422371eaeb9cdabbaece2e68f25d972b1ee2131e550f38b0c5ddf347eff",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/migrar_nomenclatura.py": "9214a05276e38ed409ae827359b1d949c962c9587d9379ec0e502254fe6d06a9",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/verificacion.json": "eb1cd19a43d6d2bf39a32ca9053e68b4e8938e43f6376d086d5d4335a0da5da0",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/verificar_nomenclatura.py": "9c04078298a1e2c3a228fb2909e99cf8b761570d4a3a1e02bcd87664d28f4522",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/README.md": "44e9e966f18ec8a4c2d7affb056959dcaae2e3da6d2a8e13499d5c01bb5c71d4",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/01_EDA_primera_iteracion/01_exploracion_datos.ipynb": "b1125d2c7de5199647db78cc749f933253e2d82b16d1b51a2304c20f6729c672",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/03_EDA_segunda_iteracion/01_eda_segunda_iteracion.ipynb": "cc9744a7784267bc73919c35a8bb54d5dd93c57201c06a0f4880650e6c24b4f9",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/03_EDA_segunda_iteracion/02_conclusiones.md": "64d266e38eb077fc45a870d7f490665cb0f0a1ca2b2a6cf7388f818154e0a99b",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/04_Modelamiento_basico/01_modelamiento_basico.ipynb": "f43ad9072ef61c9ad6e699abd62134f9f85bd5c82bad05a0da179476af7c4d63",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/04_Modelamiento_basico/02_conclusiones.md": "6979ef5995acd4df9d33e470234bdc45fadf4cc500e8ed25fa6bea750f6ac805",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb": "17f46939c2fb2c3c8c6740cd25582dcb69a19682afece8809814d52510e3e849",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/finalize_sub001.py": "9726e2b16e0fa4b7aff81b2a784d6eb701febd853e96d9930213dd0eca71a787",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/notebook_configuration_reference.json": "3c94f7dfa82e77dbd336e1847016e2b9a792aa672d52b8674c7204b5b961d3b2",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/reproducibility.json": "25f8d8c98c6b8612af89a1b414f18801fddfbf62f255cc14d93992fe23bf6ba5",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/run_sub001.py": "89f22cac322b4ba71f48b2a99727b844ad1b57edc74429cbe2fb083b14d396aa",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/submission_manifest.json": "237da88dc52d07fe3cb3359866a6a39d4d530a7b699d57673fcd111e1b3996d4",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/99_Submissions/SUB_001/training_config.json": "44d7b6b505e1f05431bf6450cfbc2495414091c06bb204b6906f2cb2315cfc17",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_holdout_SUB_001.ipynb": "fae197532cde07437a4d03d731baccfbab5de10c61222a598a986fb086522681",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_archivo/05_diagnostico_oof_antes_ampliacion.ipynb": "4cf1f0cebe7ff4b39ca730a0a74844a2acf8d8fa7b6f16a5ec44573a51deab85",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_resultados/diagnostico_manifest.json": "8826a7fc6cd017533910af26fec6eab2587c571210049b86fa5fbd5ef395a8df",
+    "99_Submissions/SUB_001/00_historial/20261124_nomenclatura/originales/05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json": "93e7eaa8f9858bf99e47fff55fd08378e3eab7031a6faea3cac61c51902f2503"
+  },
+  "candidates": {
+    "XGBP_06": {
+      "modelo": "XGBoost_paralelo_ajustado",
+      "family": "xgboost_paralelo",
+      "run_id": "TUNE_XGBP_20261124_233009_832989",
+      "configuration": "XGBP_06",
+      "role": "finalista_seleccionado",
+      "estimator": "XGBClassifier",
+      "parameters": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": 0.8,
+        "colsample_bytree": 1.0,
+        "device": "cuda",
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": 0.0,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.05,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 6,
+        "max_leaves": null,
+        "min_child_weight": 1.0,
+        "missing": "nan",
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_parallel_tree": 5,
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "sampling_method": null,
+        "scale_pos_weight": 1.0,
+        "subsample": 0.8,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": 1
+      },
+      "changes_from_own_baseline": {
+        "reg_lambda": 10.0
+      },
+      "cv_auc_mean": 0.9187227412638761,
+      "cv_auc_std": 0.002804236916890376,
+      "source_selection": "07_Optimizacion_de_modelos/00_resultados/TUNE_XGBP_20261124_233009_832989/seleccion.json",
+      "fit_status": "complete",
+      "test_status": "complete",
+      "metrics": {
+        "configuration": "XGBP_06",
+        "family": "xgboost_paralelo",
+        "train_rows": 117043,
+        "test_rows": 29261,
+        "cv_auc_mean": 0.9187227412638761,
+        "test_auc": 0.9239006951796015,
+        "test_log_loss": 0.2529156264924771,
+        "test_brier": 0.07274386123975186,
+        "fit_seconds": 8.274924200028181,
+        "predict_seconds": 0.07812629989348352,
+        "actual_device": "cuda:0",
+        "rounds": 300,
+        "trees": 1500,
+        "evaluation_count": 1,
+        "effective_model": {
+          "device": "cuda:0",
+          "rounds": 300,
+          "trees": 1500,
+          "parameters": {
+            "learner": {
+              "generic_param": {
+                "device": "cuda:0",
+                "fail_on_invalid_gpu_id": "0",
+                "n_jobs": "4",
+                "nthread": "4",
+                "random_state": "42",
+                "rng_state": "75def2c7 446f24ca 88722de8 a662e3d2 b09fb96c 9a941ba8 a60fad25 4f0cf06c ad28711 24e594b3 177220fe 49421e23 2633acb9 a7aa8259 33632a4b b7d2c03b 72e3b871 30e00916 71d287c1 34a1f8f5 88dff84 202e6e89 9b0fede0 f55368a 2bfdb0cd 2cb7e6cc 244cf2be c861f2a4 8d869d18 818fc1cd 53a5722a ff6b5af4 ed0260b4 f6e7af21 f959daf3 6436954c 54540044 427e1923 f7bc57d 8a37739e cdecc792 4b5c5fe2 8c397054 4a97b064 2bb44ed9 b5813505 57db16bc 5842e940 4fe16165 639fd780 8a96f655 fe5eeab6 a5c97f1f c336ae5c ff7a7b87 5d2c25fa f7615faf 41cfc26e 8e8f98e8 82409c96 56be2ecc bb53adc0 8c85857e 65a0b1eb a2f5a372 8b1bb3c5 42f744e6 7cb69d0f 688c1ed dac89990 3d703d90 828a4bd8 5445b85c ebe91210 92a018d0 7bf40aeb 258072ea b4165da7 6f21526b fbb5b1e5 2909c7f5 5f55fa0b 4b783fee 1cfc7873 dec94b9 ceb4b14f 8349eb23 9d963012 852c5b5 27e128a 3eca9204 b7b03793 41f4ff68 d1737359 dbac747f ba1d873b 29c6636c 9d07c2ce b1072937 77d828b1 773f7415 f130701b 7920c4f9 65d313a e04d4271 625ccdfe 17d83ae7 4525cc26 6326cfab b7c55fd 5f15c64c 8d3f0a7f 1fbed0f5 ede248fd 5ae95bdf 953e0402 786797c5 9889344f a1cc62b8 4669504d 1da42e9d 10aabc78 fe0479db d44bbc8d 81148537 f26dbcb 91e6689d 232f9c8 e7f13e3 9ed06fde 2ac8f109 9dedf26f 8ff48aba 8bd26e50 2332bf41 1c94865c b49f94a 1e8945b2 b162bb12 d337f616 92cc1cb3 d6b80a87 a2c8c094 78e2477b 1b4a3a4c 30732f9b cc6d9bbe 60641928 99ddd898 938fdb9e adf2a19 57c55ffb d424391a a88e982c 90be6085 d395956a 2d4991d1 3aacc4d dd19654b 6db4073e b14ef72b 70d4a074 9ffd7207 7466eea9 f5db9749 b40748eb d4408878 4fb7ccca 36673089 b0cadce6 5af19d13 8c58c7e3 43ff67a5 a3d40cad 8186f1e8 49233019 6b81e01 5f727bb1 6ed510f1 1a17fdc0 bdd0ac96 70f62f0c f788cdf4 95f83c62 136e0a6e e3909e6 322a290c c677900a f09b22cc 590b882e ef56d71b 52b9d5c2 f4f24d2d 3966ad0 8a41abce e13b7673 bd14df59 22f1cb9a 5510811f 7fdc69be 7da4225c 604bd962 d7badf4e 16a568ab b2686b9c 6ea0d88f a833a545 bc224c4c e69c54a6 45f9acdc ee30d90e 9abf52d3 c5c814fb 6fd9adc 5fcefc52 b055951a 7347212b 8a48e17b ccd1b11e b696b403 777f8669 9f257007 6d3efcfd 4b4acb32 e6275f3b b84d9391 218d4fac 23c9586d e0f9081d 428ae8ea 2be688b1 6f6ba041 522dddaf 1bc8af84 5909ab9b 6da6e9c5 e20db5cc 26bba808 6a291fd0 3d74795 da55093b 7908faa8 1908b69b 1fe8c733 197f3b8f f3be557b cfe39013 8363e177 414301fd e29678f6 f30cab99 c0cf7066 c9879b65 e07beffb 5034c185 8ade2383 95bb0579 363c6ef0 d5248efc 62a73cb5 ee61c970 436a3fd0 f17f0155 6d4c004b a482e5ad 38d11075 f59d6e35 cd315a65 de625403 d28665cc ed36778a b61d4ca8 e37d588b 43a31198 583b91f f498f38a d1b46858 6fc3a289 f4350e10 e893de 453045ee 49a91b2 2bbc7571 5ead39be 687537ff 47317d15 e6f039b2 66932fc8 7030eada 6cd452fc 9d6e4f4c ae17e37b 4d046c1f 3b4e2781 57ab225d d2ee3e55 fa605fed 221b6fbe d5b7f21c 7147ac66 1b8396a7 c3f9b05a d999e21d d04c6d8e 3f42e394 fc8efd45 f5cfb67a d24dd4c9 533cf940 233d7a5f 27039eb7 83542144 cc592869 2999d672 14591318 b4d8ffd7 4f6e1211 c46a4eef e77879ea fcf3e77d def2b1b8 816ffcd1 eac59a74 33f1a2af 5fb20e1b 4a62cff3 efa6f612 3960df8d 59bd6419 6ee5ed1d 96a4a477 b9c2b8f6 cd633775 d7db34e8 87a1608a cd7b2831 16d61b9f 162e0b9a 7d9ee972 ae5717da 22bfb32a a5352be9 7f85af85 8b7234ff b144a3a2 e01d7c01 b9618a40 2d040f38 ccb6561d aed06b24 8f50186c 5b47e182 1245c8d4 2f4c9dd2 72f4198d 448c85eb 14375f39 544f59e c41e8fd0 47925987 998127e2 9bb46d0e d084b79a df56a8b0 94f95cae d2de40d 221f9b95 2e477a63 bffde2f2 ab96da5d 81477cda f338542a 171ae1d 3c8facd8 1567c61d 973d9a28 84bb9f0b 485163cb e428d7a 228cb440 2decb2d8 4d7b01a9 f5f358a7 c26a46cb 1ffa6cdd b1377e1c efe62d7a febcb1bf 1d1a5951 4e256e9d 36b066f8 33878aeb e19fd9f 4d906ca7 cf2b87a0 607629e7 82525bed e8c1c4a3 7ac0dc1a 10ab6a8e 3aaf1a70 442dc045 5ea82c31 e524ac8a 9cf885e7 b18ab473 3d409336 47cbfe47 3d23ea65 b59f5cfa c2d37713 6d9fb4b5 9ca7e9a2 1dd321bf c6e2038 39dfc272 59b0f510 f9cc4b56 6be5b7d5 c8b9dc46 5635aef8 84b8f4db b0e31763 46925d8a be12316d f0a673e1 21652114 b7d199cd f66224ad 9d187c8e 53a6b9fe e0792132 d37d8f90 3c300617 f4f67aef 385e6e1a d01c9f00 d5f678e9 2982633e fa0aaa8b 2af8bac1 834809d 90c10a82 767ef8b9 427ab7e4 928d11b2 cabb65e4 d0452aa 16d17814 a3c27913 9cb16aef 94b0677b cb25bf75 381f3b4f 415872b2 50845b23 e23ad096 e240dfa7 1b515cb2 4ee4c0b5 8c372837 93658c39 540828d5 5bbeeff5 9bae3e18 f31965a6 2d9d146 d121ce50 fffbbee7 a8164439 ce022fb3 f968c9 2f22a116 9b9097b6 55c46915 1d0bd383 4cdfd543 7b49500e f033c8e9 6d093ab3 496c432c 1d3bdb66 175b9935 7f8a58fc e51a4146 2eac7475 9e229179 939f63ad 54bfdad9 56a57a81 7a7da9f8 1b8229e c503884b 4e1c3114 2100c515 41de7626 ebaef24a 206d3f44 4472442c 1b256a9d d27e1ebb 7a75b318 b901b336 94972a75 baee2e1a d77f3237 5a3731a5 94d2f8a4 bfdbade0 4bb264b3 6e05d6ed 83584cdf 2eeec0f 3eb5e197 78c36f12 653a6edc 37fecce0 fce16fb8 4dd98fe3 80dcb05 fb5d2fb0 35cd4c09 33d9f52 bde57ec0 89b27b13 7379a3bf e849a2fd 7f528847 c5988380 9d2e9b5 9f867b86 775346ca 9cef56ed 112a1f25 5b59a7f8 e8b439e6 5c6b29a2 613c8cfa 2034da4d a0307f06 baef10a7 9cd47e3e 7563976b 84b741fc 4ae5dc da25ced7 e9b53aea 5d29aab1 8dab6259 551e8f13 9c16c5a2 fb147f0d f335304c 90be23c3 a1dfe50a 4d5fbe6b ca45164f 54fc49f4 ddff9903 7886bdf4 1c0f2afa f453f1cd 3a64f79 8156347c 5405471d 6a29a35f 79079d49 9e867b3c 6fea3d51 b45bc5c2 64e763fe daf26755 c0525f6f 9a0eae45 97c6a85c fed306bf b6097aad c8109aaa 634cdd26 765f0813 9ae32471 9fa62d49 3456cdff f353820f 41bc3ac6 47bd04c7 82512a94 1fbcca9f eb038ae 7be07556 9d69d19c de0b8acd 1563fc07 10da2627 4384001c 3407d171 10d1d5a2 2924cb3f 9fc01126 999693 29725111 236be3c6 c313d547 965498f9 384b36f7 1d9bfe04 8750f280 eff34865 6d80589e 8df56d6 141ce575 80613327 d8ad6f8f de8f491c 46984ac3 5ab6a54a 90a647c8 111b57fd 57f874b2 3c6d2237 18533dc0 44944b88 9dcc231e 61b59251",
+                "seed": "42",
+                "seed_per_iteration": "0",
+                "validate_parameters": "1"
+              },
+              "gradient_booster": {
+                "dart_train_param": {
+                  "normalize_type": "tree",
+                  "one_drop": "0",
+                  "rate_drop": "0",
+                  "sample_type": "uniform",
+                  "skip_drop": "0"
+                },
+                "gbtree_model_param": {
+                  "num_parallel_tree": "5",
+                  "num_trees": "1500"
+                },
+                "gbtree_train_param": {
+                  "process_type": "default",
+                  "tree_method": "hist",
+                  "updater": "grow_gpu_hist",
+                  "updater_seq": "grow_gpu_hist"
+                },
+                "name": "gbtree",
+                "specified_updater": false,
+                "tree_train_param": {
+                  "alpha": "0",
+                  "colsample_bylevel": "1",
+                  "colsample_bynode": "0.800000012",
+                  "colsample_bytree": "1",
+                  "eta": "0.0500000007",
+                  "gamma": "0",
+                  "grow_policy": "depthwise",
+                  "interaction_constraints": "",
+                  "lambda": "10",
+                  "learning_rate": "0.0500000007",
+                  "max_bin": "256",
+                  "max_cat_threshold": "64",
+                  "max_cat_to_onehot": "4",
+                  "max_delta_step": "0",
+                  "max_depth": "6",
+                  "max_leaves": "0",
+                  "min_child_weight": "1",
+                  "min_split_loss": "0",
+                  "monotone_constraints": "()",
+                  "refresh_leaf": "1",
+                  "reg_alpha": "0",
+                  "reg_lambda": "10",
+                  "sampling_method": "uniform",
+                  "sparse_threshold": "0.20000000000000001",
+                  "subsample": "0.800000012"
+                },
+                "updater": [
+                  {
+                    "hist_train_param": {
+                      "debug_synchronize": "0",
+                      "max_cached_hist_node": "18446744073709551615"
+                    },
+                    "name": "grow_gpu_hist"
+                  }
+                ]
+              },
+              "learner_model_param": {
+                "base_score": "[7.81875E-1]",
+                "boost_from_average": "1",
+                "num_class": "0",
+                "num_feature": "14",
+                "num_target": "1"
+              },
+              "learner_train_param": {
+                "booster": "gbtree",
+                "disable_default_eval_metric": "0",
+                "multi_strategy": "one_output_per_tree",
+                "objective": "binary:logistic"
+              },
+              "metrics": [
+                {
+                  "name": "logloss"
+                }
+              ],
+              "objective": {
+                "name": "binary:logistic",
+                "reg_loss_param": {
+                  "scale_pos_weight": "1"
+                }
+              }
+            },
+            "version": [
+              3,
+              4,
+              1
+            ]
+          }
+        },
+        "model": "99_Submissions/SUB_002/models_test/XGBP_06.joblib",
+        "test_minus_cv_auc": 0.005177953915725397
+      }
+    },
+    "CAT_07": {
+      "modelo": "CatBoost_ajustado",
+      "family": "catboost",
+      "run_id": "TUNE_CAT_20261124_234135_611252",
+      "configuration": "CAT_07",
+      "role": "finalista_seleccionado",
+      "estimator": "CatBoostClassifier",
+      "parameters": {
+        "iterations": 600,
+        "learning_rate": 0.05,
+        "depth": 6,
+        "l2_leaf_reg": 3,
+        "loss_function": "Logloss",
+        "thread_count": 4,
+        "random_seed": 42,
+        "use_best_model": false,
+        "verbose": false,
+        "eval_metric": "AUC",
+        "allow_writing_files": false,
+        "boosting_type": "Plain",
+        "task_type": "CPU",
+        "grow_policy": "SymmetricTree"
+      },
+      "changes_from_own_baseline": {
+        "iterations": 600
+      },
+      "cv_auc_mean": 0.9185594855096271,
+      "cv_auc_std": 0.002966021146568523,
+      "source_selection": "07_Optimizacion_de_modelos/00_resultados/TUNE_CAT_20261124_234135_611252/seleccion.json",
+      "fit_status": "complete",
+      "test_status": "complete",
+      "metrics": {
+        "configuration": "CAT_07",
+        "family": "catboost",
+        "train_rows": 117043,
+        "test_rows": 29261,
+        "cv_auc_mean": 0.9185594855096271,
+        "test_auc": 0.9232757027901846,
+        "test_log_loss": 0.253854703015122,
+        "test_brier": 0.07294978629208783,
+        "fit_seconds": 6.6409456001129,
+        "predict_seconds": 0.015083899954333901,
+        "actual_device": "CPU",
+        "rounds": 600,
+        "trees": 600,
+        "evaluation_count": 1,
+        "effective_model": {
+          "device": "CPU",
+          "rounds": 600,
+          "trees": 600,
+          "parameters": {
+            "nan_mode": "Min",
+            "eval_metric": "AUC",
+            "iterations": 600,
+            "sampling_frequency": "PerTree",
+            "leaf_estimation_method": "Newton",
+            "random_score_type": "NormalWithModelSizeDecrease",
+            "grow_policy": "SymmetricTree",
+            "penalties_coefficient": 1,
+            "boosting_type": "Plain",
+            "model_shrink_mode": "Constant",
+            "feature_border_type": "GreedyLogSum",
+            "bayesian_matrix_reg": 0.10000000149011612,
+            "eval_fraction": 0,
+            "force_unit_auto_pair_weights": false,
+            "l2_leaf_reg": 3,
+            "random_strength": 1,
+            "rsm": 1,
+            "boost_from_average": false,
+            "model_size_reg": 0.5,
+            "pool_metainfo_options": {
+              "tags": {}
+            },
+            "subsample": 0.800000011920929,
+            "use_best_model": false,
+            "class_names": [
+              0,
+              1
+            ],
+            "random_seed": 42,
+            "depth": 6,
+            "posterior_sampling": false,
+            "border_count": 254,
+            "classes_count": 0,
+            "auto_class_weights": "None",
+            "sparse_features_conflict_fraction": 0,
+            "leaf_estimation_backtracking": "AnyImprovement",
+            "best_model_min_trees": 1,
+            "model_shrink_rate": 0,
+            "min_data_in_leaf": 1,
+            "loss_function": "Logloss",
+            "learning_rate": 0.05000000074505806,
+            "score_function": "Cosine",
+            "task_type": "CPU",
+            "leaf_estimation_iterations": 10,
+            "bootstrap_type": "MVS",
+            "max_leaves": 64
+          }
+        },
+        "model": "99_Submissions/SUB_002/models_test/CAT_07.joblib",
+        "test_minus_cv_auc": 0.004716217280557489
+      }
+    },
+    "LGB_06": {
+      "modelo": "LightGBM_ajustado",
+      "family": "lightgbm",
+      "run_id": "TUNE_LGB_20261124_234417_886315",
+      "configuration": "LGB_06",
+      "role": "finalista_seleccionado",
+      "estimator": "LGBMClassifier",
+      "parameters": {
+        "boosting_type": "gbdt",
+        "class_weight": null,
+        "colsample_bytree": 1.0,
+        "importance_type": "split",
+        "learning_rate": 0.05,
+        "max_depth": -1,
+        "min_child_samples": 100,
+        "min_child_weight": 0.001,
+        "min_split_gain": 0.0,
+        "n_estimators": 300,
+        "n_jobs": 4,
+        "num_leaves": 31,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_alpha": 0.0,
+        "reg_lambda": 5.0,
+        "subsample": 1.0,
+        "subsample_for_bin": 200000,
+        "subsample_freq": 0,
+        "device_type": "cpu",
+        "deterministic": true,
+        "force_col_wise": true,
+        "verbosity": -1
+      },
+      "changes_from_own_baseline": {
+        "reg_lambda": 5.0
+      },
+      "cv_auc_mean": 0.9183614435095346,
+      "cv_auc_std": 0.0029479286119182685,
+      "source_selection": "07_Optimizacion_de_modelos/00_resultados/TUNE_LGB_20261124_234417_886315/seleccion.json",
+      "fit_status": "complete",
+      "test_status": "complete",
+      "metrics": {
+        "configuration": "LGB_06",
+        "family": "lightgbm",
+        "train_rows": 117043,
+        "test_rows": 29261,
+        "cv_auc_mean": 0.9183614435095346,
+        "test_auc": 0.9235637988902664,
+        "test_log_loss": 0.2533833727987375,
+        "test_brier": 0.0728680677181093,
+        "fit_seconds": 1.0140843000262976,
+        "predict_seconds": 0.12649989989586174,
+        "actual_device": "cpu",
+        "rounds": 300,
+        "trees": 300,
+        "evaluation_count": 1,
+        "effective_model": {
+          "device": "cpu",
+          "rounds": 300,
+          "trees": 300,
+          "parameters": {
+            "boosting_type": "gbdt",
+            "colsample_bytree": 1.0,
+            "learning_rate": 0.05,
+            "max_depth": -1,
+            "min_child_samples": 100,
+            "min_child_weight": 0.001,
+            "min_split_gain": 0.0,
+            "num_leaves": 31,
+            "random_state": 42,
+            "reg_alpha": 0.0,
+            "reg_lambda": 5.0,
+            "subsample": 1.0,
+            "subsample_for_bin": 200000,
+            "subsample_freq": 0,
+            "device_type": "cpu",
+            "deterministic": true,
+            "force_col_wise": true,
+            "verbosity": -1,
+            "objective": "binary",
+            "metric": [
+              "binary"
+            ],
+            "num_threads": 4,
+            "num_iterations": 300
+          }
+        },
+        "model": "99_Submissions/SUB_002/models_test/LGB_06.joblib",
+        "test_minus_cv_auc": 0.005202355380731771
+      }
+    }
+  },
+  "test_evaluation_count": 3,
+  "test_used_for_selection": true,
+  "independent_final_evaluation": false,
+  "kaggle": {
+    "attempt_count": 1,
+    "status": "SubmissionStatus.COMPLETE",
+    "ref": "58858044",
+    "public_score": 0.919,
+    "submitted_file_sha256": "92c6e5eb369ef8acd80877fc8bb3f9eb06dce461048de76364cf34330dec800c",
+    "message": "SUB_002 - XGBoost Parallel - XGBP_06 - reg_lambda=10",
+    "started_at_utc": "2026-11-25T00:42:38.173831+00:00",
+    "submit_returncode": 0,
+    "private_score": null,
+    "submitted_at_raw": "2026-11-25T00:42:40.857000",
+    "file_name": "SUB_002.csv",
+    "description": "SUB_002 - XGBoost Parallel - XGBP_06 - reg_lambda=10",
+    "verification_record": "99_Submissions/SUB_002/kaggle_verification.json",
+    "verified_at_utc": "2026-11-25T00:42:59.745867+00:00"
+  },
+  "updated_at_utc": "2026-11-25T00:44:44.693868+00:00",
+  "artifacts": {
+    "99_Submissions/SUB_002/00_historial/antes_envio/indice_submissions.md": {
+      "sha256": "d5ba64f0d2a56ce045aabb3a06591da170a7a6b7f5dc4de91cd0d743b91fe077",
+      "bytes": 1880
+    },
+    "99_Submissions/SUB_002/00_historial/antes_envio/README.md": {
+      "sha256": "f35e44fefc8f3cc8b3a4dbada0b6fd92bf9770a17f0d200f21301c76fda9d262",
+      "bytes": 4300
+    },
+    "99_Submissions/SUB_002/CAT_07_test_metrics.json": {
+      "sha256": "3dfb44b2c0ab7a20c3e9b8536d693b7d315cee0d5230fe556521df82ee3ab609",
+      "bytes": 2134
+    },
+    "99_Submissions/SUB_002/environment.json": {
+      "sha256": "b1296727d56abce7dc03bfdea1fa90bf22c3b12eaf6d491f2f6ee0f1d4dc044a",
+      "bytes": 346
+    },
+    "99_Submissions/SUB_002/evaluation_plan.json": {
+      "sha256": "183996e168bf836aa19a1fa78f106d335152978c4b7ff088c2904cbc6b89e539",
+      "bytes": 5051
+    },
+    "99_Submissions/SUB_002/feature_schema.json": {
+      "sha256": "d47a91e268ee5dd00ba54aaded73024b180173fcbd164c94b363c7a2398cea21",
+      "bytes": 1006
+    },
+    "99_Submissions/SUB_002/final_model.joblib": {
+      "sha256": "fa12835b12d3bede5e45c9b067e450e1b29a4ac263f64523528e3afd8d277c55",
+      "bytes": 2261960
+    },
+    "99_Submissions/SUB_002/kaggle_cli_environment.json": {
+      "sha256": "3ed18cb0cd778b06bd1510bafefcba99376c11ec11d62d27306e0e6ed065c250",
+      "bytes": 273
+    },
+    "99_Submissions/SUB_002/kaggle_preflight.json": {
+      "sha256": "8b51c4282eb3a15c7940505cb4211ac727027f2de9ba29915c9cb61f34a59c11",
+      "bytes": 555
+    },
+    "99_Submissions/SUB_002/kaggle_submit_response.json": {
+      "sha256": "4cf477b851a155b8e4ae2a80311addc79f6de304ff5ce96730acc55baede48da",
+      "bytes": 1313
+    },
+    "99_Submissions/SUB_002/kaggle_verification.json": {
+      "sha256": "c4ef91fa0b9a5264f0bba083a96233731d36e787de926e75049704204ed0aff0",
+      "bytes": 862
+    },
+    "99_Submissions/SUB_002/LGB_06_test_metrics.json": {
+      "sha256": "39312fc035f687da3c15c7dd213522ce5c63fc9157b630ede210eb02bcc8bb35",
+      "bytes": 1308
+    },
+    "99_Submissions/SUB_002/metrics.json": {
+      "sha256": "e4f938f54fdee574f62de44fc3d6f0dda2da07d3c24c22c750832402eedc8f5e",
+      "bytes": 2092
+    },
+    "99_Submissions/SUB_002/models_test/CAT_07.joblib": {
+      "sha256": "69e117c2310a7919046278b7de23f4ed9accddf3502be5e1e3ac86c9d5dfdf59",
+      "bytes": 289477
+    },
+    "99_Submissions/SUB_002/models_test/LGB_06.joblib": {
+      "sha256": "e032365e1dff4bbb5fde03952751a82de2f61c4db5bc9e9a43f9438c7e2f583d",
+      "bytes": 444107
+    },
+    "99_Submissions/SUB_002/models_test/XGBP_06.joblib": {
+      "sha256": "50a846c3c66f48c3a379f9166ce470653ad94a74e9e1cf40f06eb9316fe9b35e",
+      "bytes": 2248705
+    },
+    "99_Submissions/SUB_002/predictions_test/CAT_07.csv": {
+      "sha256": "4f19b61f03a508ac5be0f4d21185c0eb95de0e647caa860dfe99fa9040bab5c4",
+      "bytes": 862134
+    },
+    "99_Submissions/SUB_002/predictions_test/LGB_06.csv": {
+      "sha256": "239eee1b8ca0a5ce064fd2b1094645777dd56825d39a39803a5b28619c2215f9",
+      "bytes": 862051
+    },
+    "99_Submissions/SUB_002/predictions_test/XGBP_06.csv": {
+      "sha256": "34dcf221a76d3a44b69dace4ada794552e194135672ae089ff6560b861fa92ea",
+      "bytes": 862263
+    },
+    "99_Submissions/SUB_002/prepare_sub002.py": {
+      "sha256": "4844c4e8b6fc22dc4a077d1917aee929ede0edabe13015af32faee794e1337c9",
+      "bytes": 24248
+    },
+    "99_Submissions/SUB_002/README.md": {
+      "sha256": "4e4680cb0ed88aea4833de5acd486046efbbe238e4761f6be776792a6162a805",
+      "bytes": 5057
+    },
+    "99_Submissions/SUB_002/reproducibility.json": {
+      "sha256": "ad786273d5a32dd0eda7addd7d56e1b04c6ab38996987feeb4531d79de9f87a6",
+      "bytes": 216
+    },
+    "99_Submissions/SUB_002/selection.json": {
+      "sha256": "377bea94daa46dddacbe19361ae340bafc9ddf59474c6735f48ec0cb3a2dfaa4",
+      "bytes": 1519
+    },
+    "99_Submissions/SUB_002/SUB_002.csv": {
+      "sha256": "92c6e5eb369ef8acd80877fc8bb3f9eb06dce461048de76364cf34330dec800c",
+      "bytes": 1721704
+    },
+    "99_Submissions/SUB_002/submit_once.py": {
+      "sha256": "992829b88a302af18aadbcc48909463ddf31d752172d016e670329c4de7587ba",
+      "bytes": 5947
+    },
+    "99_Submissions/SUB_002/test_context.json": {
+      "sha256": "2eec7987ed51eb61bd057177f1314016c907eff4013b4d936e6611a3ccd10ee5",
+      "bytes": 167
+    },
+    "99_Submissions/SUB_002/test_predictions.csv": {
+      "sha256": "9d3f7f7facda9aa7bf75f33366b49251fe311e31f59ff707cb12647526d74f71",
+      "bytes": 2031840
+    },
+    "99_Submissions/SUB_002/training_config.json": {
+      "sha256": "83d3c77ea60bc2aed5ead783f1c25ee40f7d7a488946bced7a1592690c06ae8e",
+      "bytes": 11445
+    },
+    "99_Submissions/SUB_002/warnings.json": {
+      "sha256": "d995daa39aea1c64b98bc8ff538569dcebd223512147763cafa0630b6737661f",
+      "bytes": 624
+    },
+    "99_Submissions/SUB_002/XGBP_06_test_metrics.json": {
+      "sha256": "0c8fbdbb006be96030b60806f96dfee0e0dc4bd0421eabb010c2f809b77002e1",
+      "bytes": 9253
+    }
+  },
+  "selected_configuration": "XGBP_06",
+  "selected_family": "xgboost_paralelo",
+  "selected_test_auc": 0.9239006951796015,
+  "submission_csv": "99_Submissions/SUB_002/SUB_002.csv",
+  "final_model": "99_Submissions/SUB_002/final_model.joblib",
+  "final_training_rows": 146304,
+  "submission_rows": 62702,
+  "final_fit_seconds": 8.34466419997625,
+  "reproducibility": {
+    "passed": true,
+    "rows": 62702,
+    "atol": 1e-12,
+    "rtol": 0.0,
+    "max_absolute_difference": 0.0,
+    "model": "99_Submissions/SUB_002/final_model.joblib",
+    "csv": "99_Submissions/SUB_002/SUB_002.csv"
+  },
+  "checks": {
+    "original_equals_split_union": true,
+    "train_test_disjoint": true,
+    "original_disjoint_from_kaggle": true,
+    "source_hashes_unchanged": true,
+    "sub001_unchanged": true,
+    "csv_format_valid": true,
+    "csv_matches_persisted_model": true,
+    "selected_test_auc_above_080": true,
+    "uploaded_csv_hash_matches_prepared": true,
+    "kaggle_verified_complete": true
+  },
+  "pending": []
+}

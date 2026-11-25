@@ -1,0 +1,13 @@
+{
+  "arguments": [
+    "competitions",
+    "submissions",
+    "desafio-de-programacion-2026-2",
+    "--format",
+    "json"
+  ],
+  "returncode": 0,
+  "stdout": "[\n  {\n    \"ref\": 58858044,\n    \"fileName\": \"SUB_002.csv\",\n    \"date\": \"2026-11-25T00:42:40.857000\",\n    \"description\": \"SUB_002 - XGBoost Parallel - XGBP_06 - reg_lambda=10\",\n    \"status\": \"SubmissionStatus.COMPLETE\",\n    \"publicScore\": \"0.919\",\n    \"privateScore\": \"\"\n  },\n  {\n    \"ref\": 58791609,\n    \"fileName\": \"SUB_001.csv\",\n    \"date\": \"2026-11-23T18:56:53.980000\",\n    \"description\": \"SUB_001 - Decision Tree Baseline - max_depth=5\",\n    \"status\": \"SubmissionStatus.COMPLETE\",\n    \"publicScore\": \"0.884\",\n    \"privateScore\": \"\"\n  }\n]\n",
+  "stderr": "",
+  "checked_at_utc": "2026-11-25T00:42:59.745867+00:00"
+}

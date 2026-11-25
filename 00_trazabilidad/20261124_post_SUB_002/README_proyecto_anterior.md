@@ -1,0 +1,209 @@
+# Desafío de Programación 2026-2
+
+Diplomatura de Data Analytics — Fundamentos de Machine Learning.
+
+El objetivo es predecir la probabilidad de que un cliente prepago realice una recarga de cualquier monto durante los próximos 30 días. La evaluación utiliza **ROC AUC**.
+
+- [Competencia en Kaggle](https://www.kaggle.com/competitions/desafio-de-programacion-2026-2).
+- [Enlace de invitación](https://www.kaggle.com/t/35c6e520120d48ca944ea3d70bfe59d7).
+- Organizador: Luis Muroya.
+- Cierre observado en Kaggle: **2 de diciembre de 2026 a las 19:00, hora de Lima**.
+- Formato de submission: CSV con columnas `ID,RECARGA`, donde `RECARGA` es la probabilidad de la clase 1.
+
+## Prioridades y estado
+
+1. **ROC AUC > 0.80:** alcanzado en validación cruzada y en el holdout local (0.885735); SUB_001 obtuvo 0.884 en Kaggle.
+2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación de modelos y una primera optimización de hiperparámetros.
+3. **Competir por el mejor resultado:** primera submission verificada, evaluación avanzada y optimización inicial completadas; XGBP_06 es el candidato provisional de mayor AUC observado.
+
+El modelamiento básico y su cierre operativo están completados. El holdout se evaluó una sola vez y SUB_001 fue aceptada y puntuada por Kaggle.
+
+## Resultados del baseline
+
+Los modelos se compararon mediante cinco particiones estratificadas comunes, con mezcla y semilla 42, utilizando únicamente el nuevo entrenamiento y sus 14 predictores originales.
+
+| Modelo | AUC medio de validación cruzada | Desviación entre particiones | AUC mínimo |
+|---|---:|---:|---:|
+| Referencia constante | 0.500000 | 0.000000 | 0.500000 |
+| Regresión logística | 0.836905 | 0.002442 | 0.834138 |
+| Árbol pequeño | **0.880587** | 0.003189 | 0.876243 |
+
+Ambos modelos predictivos superaron 0.80 en todas las particiones. El árbol de profundidad máxima 5 es la mejor referencia de esta fase básica. En la comparación inicial de la fase 06, XGBoost paralelo 300×5 obtuvo la mayor media de AUC CV (**0.918385**); LightGBM GBDT (**0.918190**) conservó interés por su menor costo. Las versiones ajustadas se contrastan en la [fase 07](07_Optimizacion_de_modelos/README.md). Estos AUC de desarrollo no son puntajes de Kaggle.
+
+Los resultados, sus interpretaciones y las hipótesis para continuar se recopilan en [02_conclusiones.md](04_Modelamiento_basico/02_conclusiones.md).
+
+## Cierre de la evaluación inicial de modelos avanzados
+
+Se completaron los tres experimentos de la fase 06: árboles y Random Forest, boosting tradicional y alternativas con bosques paralelos, Extra Trees y LightGBM DART. Se mantuvieron las mismas 117 043 filas de desarrollo, los 14 predictores y los cinco folds estratificados con semilla 42. Las referencias se reutilizaron mediante sus predicciones OOF guardadas.
+
+| Configuración en la comparación final | AUC CV medio | Ajuste acumulado de cinco folds |
+|---|---:|---:|
+| XGBoost paralelo, 300 rondas × 5 árboles | **0.918385** | 34.81 s |
+| LightGBM GBDT, referencia | 0.918190 | 3.20 s |
+| LightGBM DART | 0.916784 | 21.03 s |
+| Random Forest, referencia | 0.909422 | 22.31 s |
+| XGBoost bosque, 1 ronda × 300 árboles | 0.901208 | 6.97 s |
+| Extra Trees | 0.856448 | 5.89 s |
+
+XGBoost paralelo mejora a LightGBM en **0.000196** unidades de AUC y en **3 de 5 folds**, con menor log loss y Brier. La ganancia observada es pequeña: no establece superioridad estadística ni una elección definitiva. Su costo de ajuste fue aproximadamente 10.9 veces el registro histórico de LightGBM. Los tiempos corresponden a ejecuciones y dispositivos distintos; no miden una aceleración controlada de CPU frente a GPU.
+
+Las configuraciones probadas de DART, Extra Trees y el bosque XGBoost no mejoraron al GBDT de referencia. Esto cierra la comparación inicial, sin descartar otras configuraciones de esas familias. El [índice de la fase](06_Modelos_avanzados/README.md) reúne los resultados y la lectura por segmento. La ejecución final es [ALT_20261124_224117_873478](06_Modelos_avanzados/00_resultados/ALT_20261124_224117_873478/).
+
+La fase no evaluó nuevamente el holdout, no generó otra submission ni seleccionó un modelo final para Kaggle. SUB_001 continúa como único envío.
+
+## Primera submission verificada — SUB_001
+
+- Fecha de ejecución: **23/11/2026 13:56, hora de Lima**.
+- Modelo: `DecisionTreeClassifier(max_depth=5, min_samples_leaf=100, random_state=42)`, con los 14 predictores originales.
+- Evaluación única: entrenamiento con **117 043** filas y holdout de **29 261** filas.
+- ROC AUC del holdout: **0.885734892772**; CV previamente registrado: **0.880587**; diferencia holdout menos CV: **+0.005147892772**.
+- La condición estricta de AUC > 0.80 se cumplió. Un modelo nuevo se reentrenó con las **146 304** filas etiquetadas originales y produjo **62 702** probabilidades.
+- Kaggle: identificador **58791609**, estado **COMPLETE**, puntuación pública **0.884**. Se efectuó **una sola submission**.
+- El modelo final persistido se recargó y reprodujo las probabilidades del CSV con diferencia máxima **0.0**, bajo tolerancia absoluta **1e-12** y relativa **0**.
+
+Artefactos de [SUB_001](99_Submissions/SUB_001/):
+
+| Archivo | Contenido |
+|---|---|
+| [holdout_model.joblib](99_Submissions/SUB_001/holdout_model.joblib) | Árbol entrenado en el 80 %, usado para evaluar el holdout |
+| [final_model.joblib](99_Submissions/SUB_001/final_model.joblib) | Modelo exacto reentrenado con el 100 % y utilizado para el envío |
+| [SUB_001.csv](99_Submissions/SUB_001/SUB_001.csv) | CSV exacto enviado a Kaggle |
+| [submission_manifest.json](99_Submissions/SUB_001/submission_manifest.json) | Métricas, procedencia, rutas, estado y hashes SHA-256 |
+| [run_sub001.py](99_Submissions/SUB_001/run_sub001.py) | Código de verificación, evaluación única, reentrenamiento y persistencia |
+| [kaggle_verification.json](99_Submissions/SUB_001/kaggle_verification.json) | Evidencia de las consultas oficiales del resultado |
+
+La carpeta incluye configuración efectiva, versiones, esquema y orden de características, predicciones del holdout, comprobación de reproducibilidad y respuesta del envío. Un fallo de codificación de consola posterior al envío se resolvió consultando su estado, sin volver a enviar; queda registrado en `operational_events.json`.
+
+Los scripts operativos tienen protecciones para evitar repetir la evaluación y el envío. No se deben volver a ejecutar como un experimento. Los notebooks y las conclusiones de fases anteriores permanecen intactos.
+
+## Estructura del proyecto
+
+```text
+desafio-kaggle/
+├── .venv/
+├── 00_data/
+│   ├── raw/                           # Originales y diccionario
+│   └── split_80_20/                   # Datos separados y trazabilidad
+├── 00_trazabilidad/                   # Inventarios, migración y verificaciones
+├── 01_EDA_primera_iteracion/
+│   ├── 01_exploracion_datos.ipynb
+│   └── 02_conclusiones.md
+├── 02_Train_test_split/
+│   └── 01_train_test_split.ipynb
+├── 03_EDA_segunda_iteracion/
+│   ├── 01_eda_segunda_iteracion.ipynb
+│   └── 02_conclusiones.md
+├── 04_Modelamiento_basico/
+│   ├── 01_modelamiento_basico.ipynb
+│   └── 02_conclusiones.md
+├── 05_Evaluacion_errores_SUB_001/
+│   ├── 00_archivo/                    # Diagnósticos anteriores
+│   ├── 00_resultados/                 # Predicciones OOF, métricas y procedencia
+│   ├── 01_diagnostico_roc_SUB_001.ipynb
+│   └── metricas_oof.py                # Funciones auxiliares importables
+├── 06_Modelos_avanzados/
+│   ├── README.md                      # Índice de experimentos y estado
+│   ├── notebooks/                     # 01 árboles/RF, 02 boosting, 03 alternativas
+│   └── 00_resultados/                 # Ejecuciones históricas y predicciones OOF
+├── 07_Optimizacion_de_modelos/
+│   ├── README.md                      # Protocolo común y búsquedas pendientes
+│   └── notebooks/                     # Tres búsquedas y comparación de finalistas
+├── 99_Submissions/
+│   └── SUB_001/                       # Modelos, CSV enviado, código y manifiesto
+├── scripts/                          # Preparación de Git y verificación sin entrenar
+├── .gitignore
+├── .gitattributes
+├── requirements.txt
+└── README.md
+```
+
+## Convención de nombres y referencias
+
+Las carpetas de fases conservan su secuencia (`01_` a `07_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 y 07 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
+
+Las submissions se organizan en `99_Submissions/SUB_XXX`; modelos, CSV y metadatos conservan sus nombres de función para mantener estables los identificadores de artefactos. Los registros originales de SUB_001 y las versiones anteriores a la reparación de referencias se conservan en `99_Submissions/SUB_001/00_historial/20261124_nomenclatura`. Los manifiestos actuales registran la migración y las huellas vigentes sin cambiar modelos, datos ni resultados.
+
+El [diagnóstico OOF ampliado](05_Evaluacion_errores_SUB_001/01_diagnostico_roc_SUB_001.ipynb) utiliza probabilidades congeladas de `00_resultados` y requiere `metricas_oof.py` en su carpeta. Su ejecución actual calcula diagnósticos, sin volver a entrenar modelos.
+
+## Datos y convención de nombres
+
+Los originales permanecen en `00_data/raw`: `train.csv` contiene 146 304 filas con objetivo conocido, `test.csv` contiene 62 702 filas sin etiquetas y `submission.csv` es la plantilla de submission. El [diccionario](00_data/raw/diccionario_columnas.md) recoge las definiciones proporcionadas.
+
+La separación 80/20 es estratificada por `RECARGA`, con semilla 42:
+
+| Archivo en `00_data/split_80_20` | Origen | Filas | Función |
+|---|---|---:|---|
+| `train.csv` | 80 % del train original | 117 043 | Segundo EDA, entrenamiento y validación cruzada |
+| `test.csv` | 20 % del train original | 29 261 | Holdout evaluado una sola vez para SUB_001; no usar para optimizar |
+| `val.csv` | Test original de Kaggle | 62 702 | Predicciones para el concurso; no tiene etiquetas |
+| `submission.csv` | Ejemplo original | 62 702 | Referencia del formato; sus probabilidades no son respuestas reales |
+
+**`val.csv` es una convención del proyecto: no es un conjunto de validación local y no permite calcular AUC.** La carpeta de separación también incluye el diccionario, un README y metadatos con parámetros, versiones y huellas de archivos.
+
+## Entorno y uso
+
+Se utiliza una `.venv` con **Python 3.13.3**. Desde la raíz del desafío, en PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+jupyter lab
+```
+
+La instalación solo es necesaria al preparar o sincronizar el entorno. En VS Code, se debe seleccionar como kernel el Python de `.venv`.
+
+Los notebooks están organizados para ejecutarse manualmente de arriba hacia abajo. La ejecución de las celdas de entrenamiento ajusta modelos en memoria. El notebook de separación escribe los datos derivados y se detiene si la carpeta de destino ya existe; no es necesario repetir esa fase para continuar el proyecto.
+
+## Git, archivos locales y comprobaciones
+
+El primer commit de este repositorio representa un proyecto que ya estaba en marcha: SUB_001 estaba completada y las primeras comparaciones de modelos ya tenían resultados. Los dos commits técnicos previos de la refactorización se conservan en un respaldo local, documentado en el [registro de la base Git](00_trazabilidad/20261124_base_git.json). Para preparar el filtro en otra copia, desde la raíz:
+
+```powershell
+python scripts/preparar_git.py
+python scripts/verificar_estructura.py
+```
+
+El filtro de Git conserva el código y el texto de los notebooks, omitiendo outputs y metadatos locales únicamente en la versión que se guarda en Git. Los notebooks de trabajo mantienen sus resultados. Se versionan configuraciones, documentación, manifiestos y métricas agregadas; se excluyen credenciales, CSV por observación, datos originales y derivados, modelos, entornos y cachés.
+
+Una copia local de los 91 archivos previos está en `.local_backups/20261124_pre_refactor.zip`. El [registro estructural](00_trazabilidad/README.md) contiene inventarios, mapa de movimientos, manifiestos anteriores y verificaciones. No se deben repetir los scripts operativos de SUB_001 para comprobar rutas.
+
+Los hashes científicos se refieren a los archivos locales completos. Una copia obtenida solo de Git no incluye datasets, modelos, OOF individuales ni outputs históricos; para restaurar ese estado se necesitan sus copias autorizadas. La comprobación estructural no equivale a reproducir entrenamientos completos.
+
+## Recorrido completado
+
+- **Primer EDA:** estructura, calidad básica, balance de clases, distribuciones y comparación de originales. [Conclusiones](01_EDA_primera_iteracion/02_conclusiones.md).
+- **Separación:** reserva del test local y definición de funciones de cada archivo. [Notebook](02_Train_test_split/01_train_test_split.ipynb).
+- **Segundo EDA:** antigüedad y actividad, concentración de llamadas anteriores, edad 80, canal, ceros y extremos. Las intuiciones de negocio se registraron como hipótesis. [Conclusiones](03_EDA_segunda_iteracion/02_conclusiones.md).
+- **Modelamiento básico:** referencia constante, regresión logística y árbol pequeño, con evaluación comparable y revisión de estabilidad. [Notebook y resultados](04_Modelamiento_basico/01_modelamiento_basico.ipynb).
+- **Diagnóstico OOF:** discriminación por segmento, pérdidas probabilísticas y comparación dentro y entre grupos. [Índice](05_Evaluacion_errores_SUB_001/README.md).
+- **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
+
+## Continuidad de la próxima sesión
+
+La evaluación de [bosques paralelos de XGBoost, Extra Trees y LightGBM DART](06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb) está completada y sus métricas se exportaron. XGBoost se ejecutó con CUDA en la RTX 3070; DART y Extra Trees utilizaron CPU. No hace falta compilar bibliotecas para continuar.
+
+La [fase 07: optimización de modelos](07_Optimizacion_de_modelos/README.md) cuenta con resultados persistidos de las búsquedas de [XGBoost paralelo](07_Optimizacion_de_modelos/notebooks/01_finetuning_xgboost_paralelo.ipynb), [CatBoost](07_Optimizacion_de_modelos/notebooks/02_finetuning_catboost.ipynb) y [LightGBM GBDT](07_Optimizacion_de_modelos/notebooks/03_finetuning_lightgbm.ipynb). Cada una evaluó ocho configuraciones frente a su propia versión sin finetuning, manteniendo los cinco folds originales.
+
+El [notebook 04: comparación de finalistas](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb) contrasta `XGBP_06`, `CAT_07` y `LGB_06` e incorpora XGBoost paralelo sin finetuning como baseline común. Reutiliza las probabilidades OOF guardadas para revisar AUC, diferencias pareadas, pérdidas, segmentos y costo histórico, sin reentrenar. La selección sobre CV reutilizada puede ser optimista y no constituye una evaluación independiente. No se define todavía una configuración definitiva ni una nueva submission.
+
+La optimización inicial queda cerrada con 120 ajustes nuevos y las interpretaciones de los cuatro notebooks. XGBP_06 alcanza AUC CV **0.918723**, CatBoost ajustado **0.918559**, el baseline común **0.918385** y LightGBM ajustado **0.918361**. XGBP_06 mejora al baseline en los cinco folds y presenta las menores pérdidas globales; la magnitud pequeña de las diferencias y el costo se consideran en la [discusión final](07_Optimizacion_de_modelos/notebooks/04_comparacion_finalistas.ipynb). Los resultados y su procedencia se conservan en [FINALISTAS_20261124_235735_400995](07_Optimizacion_de_modelos/00_resultados/FINALISTAS_20261124_235735_400995/).
+
+Se priorizan mejora esperada, costo de implementación, tiempo de entrenamiento y aprendizaje. Las hipótesis pendientes incluyen:
+
+- Ajustes acotados de capacidad y regularización de los modelos globales más prometedores.
+- Segmentación por antigüedad frente a modelos globales e interacciones.
+- Representaciones de edad 80 y del valor concentrado de llamadas anteriores.
+- Patrones de ceros y cambios de actividad entre períodos.
+- Variantes con y sin columnas anteriores y tratamientos de extremos.
+
+Los análisis exploratorios adicionales se retomarán cuando ayuden a diseñar o interpretar estos experimentos. Las mejoras se compararán mediante validación cruzada dentro del entrenamiento de desarrollo. El holdout ya fue evaluado para SUB_001 y no se utilizará para optimizar; tampoco debe presentarse una nueva consulta sobre él como una evaluación final intacta. El modelo operativo de SUB_001 ya incorpora esas filas en el reentrenamiento completo. Futuras submissions serán decisiones separadas.
+
+## Herramientas de apoyo
+
+Se emplearon herramientas de inteligencia artificial como apoyo en la elaboración de código y documentación. La evidencia experimental se documenta mediante configuraciones, versiones, métricas y archivos de trazabilidad; las hipótesis y limitaciones se distinguen de los resultados observados.
+
+## Supuestos y documentación
+
+Se interpreta cada fila como un cliente independiente y se asumen poblaciones comparables. No hay fechas disponibles para una validación temporal. El primer EDA examinó las etiquetas del train original completo; la separación posterior limita nuevas consultas al test reservado, pero no elimina esa exposición inicial.
+
+Las conclusiones distinguen hallazgos, intuiciones e hipótesis de experimentación, con redacción neutra. Las concentraciones de edad 80 y llamadas anteriores continúan documentadas como patrones de origen abierto.

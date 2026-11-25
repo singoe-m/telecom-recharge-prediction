@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-11-25T00:53:01.081064+00:00",
+  "checkpoint": "00_trazabilidad/20261124_post_SUB_002/checkpoint.json",
+  "hash_checks": 101,
+  "notebook_sources_checked": 12,
+  "submission_id": "SUB_002",
+  "kaggle_ref": "58858044",
+  "public_score": 0.919,
+  "submission_attempt_count": 1,
+  "csv_rows": 62702,
+  "sub001_unchanged": true,
+  "historical_readme_reference_resolved": true,
+  "reproducibility_certificate_preserved": true,
+  "training_performed": false,
+  "predictions_computed": false,
+  "test_metrics_recomputed": false,
+  "network_requests_performed": false,
+  "full_training_reproducibility_claimed": false
+}

@@ -26,6 +26,8 @@ XGBP_06 obtiene la mayor media observada y las menores pérdidas globales de est
 
 La fase completó **120 ajustes nuevos** en las búsquedas y comparó las cuatro alternativas sin entrenamiento adicional. No se evaluó nuevamente el holdout ni se realizaron nuevas submissions. Esta primera optimización puede cerrarse; una siguiente iteración debe responder una hipótesis concreta o una decisión operativa, con su criterio de aceptación y ROI.
 
+Posteriormente, [SUB_002](../99_Submissions/SUB_002/README.md) evaluó una vez cada uno de los tres seleccionados sobre `test.csv`, eligió XGBP_06 por AUC 0.923901 y reentrenó con todas las filas etiquetadas. El envío obtuvo puntaje público **0.919**, estado COMPLETE y referencia **58858044**. Esa selección sobre test es una operación posterior a la CV de esta fase y no una evaluación final independiente.
+
 ## Protocolo común
 
 - Mismas 117 043 filas de desarrollo y 14 predictores originales, sin nuevas variables ni tratamientos de datos.
@@ -62,6 +64,6 @@ La comparación exporta un destino nuevo `00_resultados/FINALISTAS_<fecha UTC>` 
 
 Cada configuración genera OOF sin entrenar con la fila predicha. Sin embargo, elegir hiperparámetros usando todos los folds introduce selección sobre la validación; el resultado del ganador puede ser optimista. Esta primera búsqueda no realiza CV anidada. La futura comparación de finalistas también será validación de desarrollo, no una evaluación independiente del proceso completo.
 
-La discusión de cada experimento distingue observaciones, inferencias e hipótesis. Los cinco folds comparten entrenamiento; su desviación no es un intervalo de confianza. El holdout ya fue evaluado para SUB_001 y no se utilizará como si permaneciera intacto.
+La discusión de cada experimento distingue observaciones, inferencias e hipótesis. Los cinco folds comparten entrenamiento; su desviación no es un intervalo de confianza. El test ya fue evaluado para SUB_001 y utilizado para seleccionar entre finalistas en SUB_002; no se considera una reserva intacta.
 
 Para revisar la fase: seleccionar la venv existente como kernel y consultar los resultados y la sección 9 de los cuatro notebooks. La comparación lee las ejecuciones fijadas por identificador y hash; no es necesario repetir las búsquedas ni las fases anteriores para continuar el proyecto.

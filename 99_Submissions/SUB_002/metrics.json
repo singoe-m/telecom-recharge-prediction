@@ -1,0 +1,62 @@
+{
+  "test_results": [
+    {
+      "configuration": "XGBP_06",
+      "family": "xgboost_paralelo",
+      "train_rows": 117043,
+      "test_rows": 29261,
+      "cv_auc_mean": 0.9187227412638761,
+      "test_auc": 0.9239006951796015,
+      "test_log_loss": 0.2529156264924771,
+      "test_brier": 0.07274386123975186,
+      "fit_seconds": 8.274924200028181,
+      "predict_seconds": 0.07812629989348352,
+      "actual_device": "cuda:0",
+      "rounds": 300,
+      "trees": 1500,
+      "evaluation_count": 1,
+      "model": "99_Submissions/SUB_002/models_test/XGBP_06.joblib",
+      "test_minus_cv_auc": 0.005177953915725397
+    },
+    {
+      "configuration": "LGB_06",
+      "family": "lightgbm",
+      "train_rows": 117043,
+      "test_rows": 29261,
+      "cv_auc_mean": 0.9183614435095346,
+      "test_auc": 0.9235637988902664,
+      "test_log_loss": 0.2533833727987375,
+      "test_brier": 0.0728680677181093,
+      "fit_seconds": 1.0140843000262976,
+      "predict_seconds": 0.12649989989586174,
+      "actual_device": "cpu",
+      "rounds": 300,
+      "trees": 300,
+      "evaluation_count": 1,
+      "model": "99_Submissions/SUB_002/models_test/LGB_06.joblib",
+      "test_minus_cv_auc": 0.005202355380731771
+    },
+    {
+      "configuration": "CAT_07",
+      "family": "catboost",
+      "train_rows": 117043,
+      "test_rows": 29261,
+      "cv_auc_mean": 0.9185594855096271,
+      "test_auc": 0.9232757027901846,
+      "test_log_loss": 0.253854703015122,
+      "test_brier": 0.07294978629208783,
+      "fit_seconds": 6.6409456001129,
+      "predict_seconds": 0.015083899954333901,
+      "actual_device": "CPU",
+      "rounds": 600,
+      "trees": 600,
+      "evaluation_count": 1,
+      "model": "99_Submissions/SUB_002/models_test/CAT_07.joblib",
+      "test_minus_cv_auc": 0.004716217280557489
+    }
+  ],
+  "selected_configuration": "XGBP_06",
+  "selection_rule": "max test ROC AUC; exact ties: min log loss, min Brier, then configuration ID",
+  "test_used_for_selection": true,
+  "independent_final_evaluation": false
+}

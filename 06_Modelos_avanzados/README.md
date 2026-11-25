@@ -43,7 +43,7 @@ En XGBoost paralelo, el AUC medio por fold dentro de nuevos, medios y antiguos e
 
 La comparación inicial se cierra con tres ejecuciones documentadas. El experimento 03 completó 20 ajustes nuevos y reutilizó las referencias históricas de RF, LightGBM y XGBoost. No es necesario repetirlo para continuar: las tablas y OOF ya están guardadas. La siguiente decisión debe fijar una hipótesis y un criterio de mejora frente a las referencias actuales, sin ampliar simultáneamente semillas, variables y parámetros.
 
-La [fase 07](../07_Optimizacion_de_modelos/README.md) define el ajuste de los tres finalistas. Cada familia se comparará primero solo contra su propia referencia; la comparación entre las versiones seleccionadas se realizará después.
+La [fase 07](../07_Optimizacion_de_modelos/README.md) completó el ajuste de los tres finalistas y su comparación conjunta. La operación posterior [SUB_002](../99_Submissions/SUB_002/README.md) seleccionó XGBP_06 mediante test local y obtuvo puntaje público 0.919 en Kaggle. Los resultados de esta fase se conservan como antecedentes y no se recalculan.
 
 XGBoost utilizó CUDA en la RTX 3070; DART y Extra Trees utilizaron CPU. No se requiere compilar LightGBM ni instalar controladores. La [prueba de compatibilidad](00_resultados/gpu_compatibilidad_20261124.json) sigue siendo una prueba sintética, independiente de los tiempos del benchmarking. No se evaluó el holdout ni se realizaron nuevas submissions.
 

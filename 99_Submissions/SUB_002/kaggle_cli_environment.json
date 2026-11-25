@@ -1,0 +1,10 @@
+{
+  "path": "C:\\Users\\Singoe\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\kaggle.exe",
+  "arguments": [
+    "--version"
+  ],
+  "returncode": 0,
+  "stdout": "Kaggle CLI 2.2.5\n",
+  "stderr": "",
+  "checked_at_utc": "2026-11-25T00:42:36.967160+00:00"
+}

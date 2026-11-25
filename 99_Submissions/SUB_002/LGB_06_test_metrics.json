@@ -1,0 +1,49 @@
+{
+  "configuration": "LGB_06",
+  "family": "lightgbm",
+  "train_rows": 117043,
+  "test_rows": 29261,
+  "cv_auc_mean": 0.9183614435095346,
+  "test_auc": 0.9235637988902664,
+  "test_log_loss": 0.2533833727987375,
+  "test_brier": 0.0728680677181093,
+  "fit_seconds": 1.0140843000262976,
+  "predict_seconds": 0.12649989989586174,
+  "actual_device": "cpu",
+  "rounds": 300,
+  "trees": 300,
+  "evaluation_count": 1,
+  "effective_model": {
+    "device": "cpu",
+    "rounds": 300,
+    "trees": 300,
+    "parameters": {
+      "boosting_type": "gbdt",
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.05,
+      "max_depth": -1,
+      "min_child_samples": 100,
+      "min_child_weight": 0.001,
+      "min_split_gain": 0.0,
+      "num_leaves": 31,
+      "random_state": 42,
+      "reg_alpha": 0.0,
+      "reg_lambda": 5.0,
+      "subsample": 1.0,
+      "subsample_for_bin": 200000,
+      "subsample_freq": 0,
+      "device_type": "cpu",
+      "deterministic": true,
+      "force_col_wise": true,
+      "verbosity": -1,
+      "objective": "binary",
+      "metric": [
+        "binary"
+      ],
+      "num_threads": 4,
+      "num_iterations": 300
+    }
+  },
+  "model": "99_Submissions/SUB_002/models_test/LGB_06.joblib",
+  "test_minus_cv_auc": 0.005202355380731771
+}

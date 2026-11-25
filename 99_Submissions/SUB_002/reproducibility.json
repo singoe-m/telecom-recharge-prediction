@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "rows": 62702,
+  "atol": 1e-12,
+  "rtol": 0.0,
+  "max_absolute_difference": 0.0,
+  "model": "99_Submissions/SUB_002/final_model.joblib",
+  "csv": "99_Submissions/SUB_002/SUB_002.csv"
+}
