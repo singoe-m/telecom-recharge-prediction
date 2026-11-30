@@ -156,3 +156,7 @@ Se cierra el alcance del notebook 01. Esta revisión no inicia otra ronda ni mod
 - [Manifiesto de entrenamiento](00_resultados/REOPT_20261130_223718_022588/manifiesto_entrenamiento.json), [manifiesto de análisis](00_resultados/REOPT_20261130_223718_022588/manifiesto_analisis.json) y [configuraciones completas](00_resultados/REOPT_20261130_223718_022588/configuraciones.json).
 
 Los modelos, preprocesadores, OOF e historiales completos permanecen locales en la misma ejecución y excluidos de Git. La revisión documental conserva las métricas y artefactos experimentales; los cambios editoriales del notebook se registran en el manifiesto de análisis.
+
+## Continuidad autorizada: ensemble multibooster
+
+La reoptimización de hiperparámetros queda cerrada. El [notebook 02 multibooster](notebooks/02_ensemble_multibooster.ipynb) se completó y revisó posteriormente: 19 estructuras arbóreas y 76 horizontales desde OOF congeladas, sin entrenar o cargar modelos. El máximo documentado aquí se preservó como referencia y el nuevo máximo fue 0.920310858514. Las [conclusiones del multibooster](03_conclusiones_ensemble_multibooster.md) desarrollan sus resultados y alternativas compactas. La optimización posterior de ponderaciones todavía no se inicia.

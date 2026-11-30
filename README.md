@@ -131,6 +131,8 @@ El [notebook 04 de combinación](10_Feature_engineering/notebooks/04_combinacion
 
 La fase de feature engineering queda **cerrada para el concurso, sin ablación**. La [fase 11](11_Reoptimizacion_de_modelos/README.md) completó 23 configuraciones, 145 ajustes y 46 mezclas 85/15. El máximo es **CAT F04+F06 histórico + MLP F03+F07 dropout 0.20**, AUC CV **0.920036873**, Log Loss **0.258013148** y Brier **0.074055014**: mejora +0.000038409 y cuatro folds frente al máximo histórico. Las [conclusiones](11_Reoptimizacion_de_modelos/02_conclusiones_reoptimizacion.md) retienen decay 0.001 como reserva y recomiendan cerrar esta ronda sin ampliar el tuning. Los 115 modelos externos reprodujeron exactamente sus OOF. La selección es exploratoria; el baseline operativo y SUB_003 permanecen intactos.
 
+La reoptimización de hiperparámetros permanece cerrada. El [notebook 02 multibooster](11_Reoptimizacion_de_modelos/notebooks/02_ensemble_multibooster.ipynb) completó 19 estructuras arbóreas y 76 horizontales OOF sin entrenamiento ni inferencia. El máximo **C4+X1+L1 con N4** obtiene AUC CV **0.920310859**, Log Loss **0.257509236** y Brier **0.073905426**: mejora +0.000273985 y cuatro folds frente al máximo anterior. Las [conclusiones](11_Reoptimizacion_de_modelos/03_conclusiones_ensemble_multibooster.md) proponen compararlo con alternativas de cinco y cuatro componentes, muy próximas en AUC, antes de adoptar mayor complejidad. La auditoría verificó 109 vectores; no se optimizaron pesos ni se realizó otra submission.
+
 ## Estructura del proyecto
 
 ```text
@@ -182,10 +184,11 @@ desafio-kaggle/
 │   ├── 04_conclusiones_blending_componentes.md
 │   └── 05_conclusiones_combinacion_features.md
 ├── 11_Reoptimizacion_de_modelos/
-│   ├── notebooks/01_reoptimizacion_finalistas.ipynb
+│   ├── notebooks/                     # 01 tuning revisado; 02 multibooster revisado
 │   ├── soporte/                       # Ajuste selectivo, análisis y recuperación
 │   ├── README.md
-│   └── 02_conclusiones_reoptimizacion.md
+│   ├── 02_conclusiones_reoptimizacion.md
+│   └── 03_conclusiones_ensemble_multibooster.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -263,7 +266,7 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 
 ## Continuidad de la próxima sesión
 
-La fase 11 está ejecutada y revisada. La candidata principal combina CAT F04+F06 histórico y MLP F03+F07 dropout 0.20 (85/15); decay 0.001 queda como reserva cercana. Se recomienda cerrar la búsqueda local y discutir una comparación reducida de componentes, sin asumir que las ganancias de dos modelos reoptimizados se suman. Esa comparación, nuevos pesos y cualquier submission requieren una decisión posterior.
+Los notebooks 01 y 02 de fase 11 están ejecutados y revisados. La reoptimización queda cerrada y el máximo multibooster es C4+X1+L1 con N4 (0.920310859). Se propone un conjunto reducido para ponderaciones: ese máximo de siete componentes, C3+X1+L1 con N4 (cinco) y C1+X1+L1 con N1 (cuatro). Las dos opciones compactas quedan a menos de 0.00003 de AUC. La optimización de pesos requiere autorización posterior; el baseline operativo y SUB_003 permanecen intactos.
 
 
 La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening, blending de componentes FE y combinación de familias. El máximo nuevo, **CAT F04+F06 + MLP F03+F07, 85/15**, obtiene AUC CV **0.919998464**, con mejora pequeña y tres folds frente a **CAT F06 + MLP F07 adición (0.919920717)**, que se conserva como referencia experimental. Se decidió cerrar feature engineering sin ablación e iniciar la preparación de la fase 11; sus experimentos ya se completaron y revisaron por separado. El baseline operativo **85 % XGBP_06 + 15 % MLP_S original** y SUB_003 permanecen intactos.

@@ -1,6 +1,6 @@
 # Fase 11 — Reoptimización selectiva de modelos
 
-**Estado: notebook 01 ejecutado y revisado.** Se completó la búsqueda cerrada sobre las representaciones elegidas en la fase 10. La fase de feature engineering queda cerrada para el concurso y se omite la ablación por bajo retorno esperado. La ejecución `REOPT_20261130_223718_022588` completó 145 ajustes y 46 mezclas, sin fallos registrados. Su invocación de entrenamiento duró 1665.6 segundos (27.8 minutos).
+**Estado: notebook 01 ejecutado y revisado; notebook 02 multibooster ejecutado y revisado.** Se completó la búsqueda cerrada sobre las representaciones elegidas en la fase 10. La fase de feature engineering queda cerrada para el concurso y se omite la ablación por bajo retorno esperado. La ejecución `REOPT_20261130_223718_022588` completó 145 ajustes y 46 mezclas, sin fallos registrados. Su invocación de entrenamiento duró 1665.6 segundos (27.8 minutos).
 
 ## Recuperación de la ejecución
 
@@ -10,7 +10,7 @@ Abrir [01_reoptimizacion_finalistas.ipynb](notebooks/01_reoptimizacion_finalista
 
 El entrenamiento persiste comprobantes por selector y fold. Si se interrumpe, se registra el fallo en el manifiesto y se reutilizan los ajustes completos y verificados. Un ajuste interrumpido antes de producir su comprobante debe repetirse; el presupuesto cuenta 145 ajustes completos, no garantiza cero trabajo perdido ante interrupciones. Si falta únicamente análisis o auditoría, se completan sin reentrenar.
 
-## Resultados y continuidad
+## Resultados del notebook 01 y continuidad
 
 | Resultado | AUC CV | Delta local | Folds favorables |
 |---|---:|---:|---:|
@@ -106,3 +106,46 @@ CUDA existente para XGBoost y MLP; CPU con cuatro hilos para CatBoost y LightGBM
 ## Cierre de la ronda
 
 Las nueve preguntas se responden en el documento de conclusiones. Se recomienda cerrar el tuning local y conservar un conjunto reducido de componentes nuevos e históricos para una futura comparación autorizada. No se entrenará esa ronda, no se optimizarán pesos, no habrá submissions ni se iniciará otro notebook sin autorización.
+
+## Notebook 02 — ensemble multibooster, ejecutado y revisado
+
+La reoptimización de hiperparámetros permanece **cerrada**. El [notebook 02](notebooks/02_ensemble_multibooster.ipynb) y las [conclusiones 03](03_conclusiones_ensemble_multibooster.md) se completaron y revisaron en `MULTIBOOST_20261130_233446_008946` (30/11/2026, 18:34, Lima). Se evaluaron 19 estructuras arbóreas y 76 horizontales, con cero entrenamientos, cargas de modelos o inferencias. La auditoría independiente pasó para los 109 vectores guardados; se preservaron las nueve horizontales históricas reutilizadas.
+
+El máximo es **C4+X1+L1 con N4**, AUC CV **0.920310858514**, AUC OOF **0.920281904344**, Log Loss **0.257509236061** y Brier **0.073905426080**. Mejora al máximo de reoptimización en **0.000273985426 y cuatro folds**. C4+X1+L1 sin red obtiene 0.920152865; añadir N4 aporta +0.000157993 y cinco folds. Las 76 comparaciones horizontales mejoran sus bloques arbóreos en cinco folds; añadir LightGBM a CAT+XGB también mejora todas las comparaciones correspondientes en cuatro folds.
+
+Las opciones compactas quedan muy cerca: **C3+X1+L1 con N4**, cinco componentes, obtiene **0.920292904** y las menores pérdidas de las 76 horizontales; **C1+X1+L1 con N1**, cuatro componentes, obtiene **0.920284946**. Se propone conservar estas dos y el máximo como conjunto reducido para una futura optimización de pesos. No se adopta automáticamente la estructura de siete componentes. N3 puede omitirse del conjunto activo y C2 de las variantes compactas, sin descartar definitivamente su utilidad.
+
+La diversidad recupera edad 80 × nuevos, pero no mejora uniformemente nuevos y pico. Las correlaciones altas no impiden el aporte observado, ni prueban independencia. Los resultados se seleccionan sobre OOF reutilizadas, sin evaluación independiente. La siguiente optimización sigue pendiente de autorización; SUB_003 permanece intacta.
+
+| Alias | Componente congelado |
+|---|---|
+| C1 | CAT F04+F06, parámetros históricos |
+| C2 | CAT F04+F06, rsm=0.8 |
+| C3 | CAT F06, parámetros históricos |
+| X1 | XGBP F04, parámetros históricos |
+| L1 | LGB F06, num_leaves=20 |
+| N1 | MLP F03+F07, dropout=0.20 |
+| N2 | MLP F03+F07, weight_decay=0.001 |
+| N3 | MLP F03+F07, parámetros históricos |
+
+Se construyen **C4=(C1+C2+C3)/3** y **N4=(N1+N2)/2**. Son promedios de variantes, no de semillas independientes. Cada C1–C4 participa sola, con X1, con L1 y con X1+L1. Se añaden X1, L1 y X1+L1: **19 configuraciones arbóreas**. Se mezclan con N1–N4 mediante **85 % árboles + 15 % red**, para **76 horizontales**, incluyendo nueve referencias previamente evaluadas y reutilizadas.
+
+La igualdad arbórea se aplica por familia. En C4+X1+L1, CatBoost recibe 1/3 del bloque y cada variante C1/C2/C3 recibe 1/9; en la mezcla horizontal esos pesos se multiplican por 0.85. N4 distribuye el 0.15 entre N1/N2, 0.075 cada una. Así no se aumenta el peso de CatBoost por disponer de más variantes. Se guardan pesos efectivos no negativos, de suma uno, y cantidad de configuraciones individuales necesarias. El número de modelos cuenta componentes distintos, no folds; el máximo autorizado contiene siete componentes originales, sin entrenar ninguno en este notebook.
+
+Las fuentes predictivas son exclusivamente OOF congeladas de `FE_SCREEN_20261130_185545_376826`, `FE_BLEND_COMPONENTES_20261130_211947_671969`, `FE_COMBINACION_20261130_215335_671010` y `REOPT_20261130_223718_022588`. Se verifican manifiestos, huellas de las tablas utilizadas, parámetros y esquemas registrados, fila, ID, RECARGA y fold. Las OOF diagnósticas de fase 05 y las particiones archivadas de fase 11 confirman los cinco folds históricos. No se llama a lectores de entrenamiento, funciones de features o módulos de ajuste.
+
+La referencia principal es **C1 85 % + N1 15 %**, AUC CV **0.920036873088**, junto con las tres referencias históricas: anterior al FE 0.918987914, provisional FE 0.919920716528 y máximo de familias 0.919998463691. Se mantienen sus probabilidades y métricas originales. Las combinaciones idénticas comparten resultados, con procedencia explícita; el control final verifica independientemente las métricas.
+
+Para recuperar la máscara histórica del pico se lee solo **ID, RECARGA y SEGUNDOS_TRAFICO_ANTERIOR** del desarrollo `train.csv`, con huella y alineación verificadas. Es una entrada exclusivamente diagnóstica, no predictiva: no se construyen features ni se ajusta ninguna transformación. Nuevos, medios, antiguos y edad se recuperan de los metadatos OOF; pico/no pico usa 28938.672875, atol=1e-6, rtol=0. No se accede al holdout ni al test de Kaggle.
+
+Los árboles se comparan con su mejor componente individual y el máximo histórico. Cada horizontal compara con su bloque arbóreo sin red, el mismo CatBoost con la misma red y el máximo histórico. Para X1, L1 y X1+L1, sin CatBoost, el control es **C1 con la misma red**, marcado como referencia común. Se contrastan además promedios intrafamilia y L1 añadido a CAT+XGB. Al añadir familias con pesos iguales se reduce proporcionalmente el peso de las anteriores; el delta no es causal.
+
+Se calculan AUC CV medio, DE muestral, AUC por fold, AUC OOF, Log Loss, Brier, deltas pareados y folds favorables. Los rankings arbóreo y horizontal se mantienen separados. Hay cuatro matrices de correlación (Pearson/Spearman de probabilidades/residuos) sobre los ocho componentes originales. Una correlación baja no demuestra utilidad; las mezclas congeladas aportan la evidencia incremental. No se descartan definitivamente componentes por perder con peso igualitario.
+
+El diagnóstico cubre los tres máximos horizontales, máximos por composición extra arbórea, tres máximos arbóreos, componentes arbóreos originales y cuatro referencias, sin duplicados. Se evalúan las 12 máscaras históricas y pico/no pico, tamaños, positivos, negativos, prevalencia, pérdidas y descomposición del AUC dentro/entre grupos. Los segmentos se solapan y las métricas locales no se suman al delta global.
+
+La ejecución guardó `00_resultados/MULTIBOOST_20261130_233446_008946/` con `configuraciones.json`, `procedencia_oof.json`, `predicciones_oof.csv`, `comparacion_general.csv` (76 horizontales), `metricas_ranking_arboles.csv`, métricas completas/por fold, contrastes, pesos, correlaciones, poblaciones, descomposición y `manifiesto.json`. Se generan exactamente seis figuras: correlaciones, ranking arbóreo, heatmap 19×4, aportes incrementales, folds de finalistas y poblaciones. Las OOF individuales permanecen excluidas de Git.
+
+La auditoría aplica un producto matricial independiente sobre los ocho componentes originales, verifica pesos y fórmulas, y recalcula con métricas de sklearn todos los resúmenes, métricas por fold y deltas. Verifica además hashes de fuentes y artefactos. No carga modelos ni invoca inferencia. La ejecución por defecto recupera el último manifiesto completo y lo audita, sin crear otra carpeta. Si se interrumpe antes de completar el manifiesto, no se usa esa carpeta como resultado terminado; como no hay entrenamientos, repetir solo recupera OOF y recalcula tablas. Un error de integridad exige revisión, no se ignora.
+
+**Para revisar:** abrir el notebook 02 con la venv existente; sus salidas y sección 8 contienen la interpretación. El manifiesto registra los cambios editoriales sin alterar resultados experimentales. Mantener `RUN_ID=None` y `CREAR_NUEVA_EJECUCION=False` para recuperar la última ejecución; un RUN_ID permite fijarla. Las diez preguntas y el conjunto reducido de finalistas están documentados en las conclusiones 03. La selección sobre muchas OOF reutilizadas puede ser optimista, no hay evaluación independiente y no se adopta mayor complejidad por diferencias diminutas. La optimización de pesos y el siguiente notebook requieren autorización posterior. SUB_003 y el baseline operativo permanecen intactos.
