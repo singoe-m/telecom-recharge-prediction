@@ -1,0 +1,15 @@
+modelo,booster,peso_mlp,tipo,prediccion_reutilizada,ejecucion_origen,columna_origen,formula_exacta_verificada,metricas_previas_disponibles
+XGBP_06,XGBP_06,0.0,individual,True,APORTE_MLPS_20261130_032221_820985,XGBP_06,True,True
+CAT_07,CAT_07,0.0,individual,True,APORTE_MLPS_20261130_032221_820985,CAT_07,True,True
+LGB_06,LGB_06,0.0,individual,True,APORTE_MLPS_20261130_032221_820985,LGB_06,True,True
+MLP_S,,1.0,individual,True,APORTE_MLPS_20261130_032221_820985,MLP_S,True,True
+XGBP_06_MLP_S_10pct,XGBP_06,0.1,mezcla_fija,True,PESOS_MLPS_20261130_144052_952531,XGBP_MLPS_010pct,True,True
+XGBP_06_MLP_S_15pct,XGBP_06,0.15,mezcla_fija,True,PESOS_MLPS_20261130_144052_952531,XGBP_MLPS_015pct,True,True
+XGBP_06_MLP_S_20pct,XGBP_06,0.2,mezcla_fija,True,PESOS_MLPS_20261130_144052_952531,XGBP_MLPS_020pct,True,True
+CAT_07_MLP_S_10pct,CAT_07,0.1,mezcla_fija,True,APORTE_MLPS_20261130_032221_820985,CAT_07_MLP_S_10pct,True,True
+CAT_07_MLP_S_15pct,CAT_07,0.15,mezcla_fija,False,combinación lineal nueva,,True,False
+CAT_07_MLP_S_20pct,CAT_07,0.2,mezcla_fija,True,APORTE_MLPS_20261130_032221_820985,CAT_07_MLP_S_20pct,True,True
+LGB_06_MLP_S_10pct,LGB_06,0.1,mezcla_fija,True,APORTE_MLPS_20261130_032221_820985,LGB_06_MLP_S_10pct,True,True
+LGB_06_MLP_S_15pct,LGB_06,0.15,mezcla_fija,False,combinación lineal nueva,,True,False
+LGB_06_MLP_S_20pct,LGB_06,0.2,mezcla_fija,True,APORTE_MLPS_20261130_032221_820985,LGB_06_MLP_S_20pct,True,True
+XGBP_06_MLP_S_17pct,XGBP_06,0.17,contexto_83_17,True,PESOS_MLPS_20261130_144052_952531,XGBP_MLPS_017pct,True,True

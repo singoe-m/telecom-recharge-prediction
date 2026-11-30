@@ -1,0 +1,174 @@
+{
+  "run_id": "COMP_BLEND_20261130_150415_289461",
+  "created_at_utc": "2026-11-30T15:04:38.736045+00:00",
+  "rows": 117043,
+  "selection": {
+    "best_absolute_blend": "XGBP_06_MLP_S_20pct",
+    "largest_incremental_blend": "LGB_06_MLP_S_20pct",
+    "recommended_blend": "XGBP_06_MLP_S_15pct",
+    "keep_baseline": true,
+    "practically_equivalent_blends": [
+      "XGBP_06_MLP_S_15pct",
+      "XGBP_06_MLP_S_20pct"
+    ],
+    "rule": "Among nine fixed blends within 0.00001 of best mean AUC: min log loss, then Brier, then weight and booster."
+  },
+  "sources": {
+    "08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/predicciones_oof.csv": "feb7badd2059f5fc371b970e54b9769de3992e2506be6d8c39d87410e64ddc84",
+    "08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/comparacion_general.csv": "f0ca39315a06a8a4bf97612f21f6addb6f4b9cd0dacc284d2edf090a8abe76e4",
+    "08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/metricas_por_fold.csv": "90e92c07078fd4488d4e362992b6d2f9d4d54ed39847fe7f808fbfab5e955a3c",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json": "3f6a3d74f99e5ccd28ffc42ae8d28aae8c1529cb1c6444829e1a09e08c4b2242",
+    "08_Benchmark_MLP/00_resultados/APORTE_MLPS_20261130_032221_820985/predicciones_oof.csv": "4e9fe5c1e1c191b7ad4fc347004393445d346d36304a10e6502feb567cd0dd9a",
+    "08_Benchmark_MLP/00_resultados/APORTE_MLPS_20261130_032221_820985/metricas_por_fold.csv": "ea7ef7d79cd177c4385444ab788c9cc7968015b413034ff7ac4c1dc3012e1b8d",
+    "08_Benchmark_MLP/00_resultados/APORTE_MLPS_20261130_032221_820985/comparacion_general.csv": "b6b741f3ef7e0a2263f6ca0bbf6628a48d14c5fa35bc6a1cd330d4a25189c3c1",
+    "08_Benchmark_MLP/00_resultados/APORTE_MLPS_20261130_032221_820985/configuracion.json": "47dabc7d2f7a74b4b5d42eb02ed669fc41f8bd10d75fd8518522448f1113880f",
+    "08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531/predicciones_oof_finalistas.csv": "f841fedee722335c98904b28bdac3baef32cb4cb545a5d644f6ee61b428436fd",
+    "08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531/metricas_por_fold.csv": "072e6c813107f151086b93f006631a467e208c99e1eb87ee0c3f3cf24884d8b4",
+    "08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531/comparacion_general.csv": "6d794e3bd09a5167d772a0bdc0be9007ba575c7d54bcfe020346bea89c98d6fd",
+    "08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531/configuracion.json": "b0858d3dc2ce937a0ff65ec458d84a07a131b91d282ad4371b71fd4e0661e04b",
+    "08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531/manifiesto.json": "69a8ca9341024131e82b93417fb79514d3335387bb2cbfc2fcf6f036c58001ba"
+  },
+  "specifications": [
+    {
+      "modelo": "XGBP_06",
+      "booster": "XGBP_06",
+      "peso_mlp": 0.0,
+      "tipo": "individual"
+    },
+    {
+      "modelo": "CAT_07",
+      "booster": "CAT_07",
+      "peso_mlp": 0.0,
+      "tipo": "individual"
+    },
+    {
+      "modelo": "LGB_06",
+      "booster": "LGB_06",
+      "peso_mlp": 0.0,
+      "tipo": "individual"
+    },
+    {
+      "modelo": "MLP_S",
+      "booster": null,
+      "peso_mlp": 1.0,
+      "tipo": "individual"
+    },
+    {
+      "modelo": "XGBP_06_MLP_S_10pct",
+      "booster": "XGBP_06",
+      "peso_mlp": 0.1,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "XGBP_06_MLP_S_15pct",
+      "booster": "XGBP_06",
+      "peso_mlp": 0.15,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "XGBP_06_MLP_S_20pct",
+      "booster": "XGBP_06",
+      "peso_mlp": 0.2,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "CAT_07_MLP_S_10pct",
+      "booster": "CAT_07",
+      "peso_mlp": 0.1,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "CAT_07_MLP_S_15pct",
+      "booster": "CAT_07",
+      "peso_mlp": 0.15,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "CAT_07_MLP_S_20pct",
+      "booster": "CAT_07",
+      "peso_mlp": 0.2,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "LGB_06_MLP_S_10pct",
+      "booster": "LGB_06",
+      "peso_mlp": 0.1,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "LGB_06_MLP_S_15pct",
+      "booster": "LGB_06",
+      "peso_mlp": 0.15,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "LGB_06_MLP_S_20pct",
+      "booster": "LGB_06",
+      "peso_mlp": 0.2,
+      "tipo": "mezcla_fija"
+    },
+    {
+      "modelo": "XGBP_06_MLP_S_17pct",
+      "booster": "XGBP_06",
+      "peso_mlp": 0.17,
+      "tipo": "contexto_83_17"
+    }
+  ],
+  "prior_prediction_reuse_count": 12,
+  "new_linear_combination_count": 2,
+  "fixed_blend_count": 9,
+  "individual_reference_count": 4,
+  "context_reference_count": 1,
+  "new_model_fits": 0,
+  "new_weight_search": false,
+  "holdout_used": false,
+  "kaggle_test_used": false,
+  "submission_performed": false,
+  "bootstrap_paired_across_families": true,
+  "bootstrap_corrects_selection_bias": false,
+  "relevant_oof_columns": [
+    "CAT_07_MLP_S_15pct",
+    "LGB_06_MLP_S_15pct",
+    "LGB_06_MLP_S_20pct",
+    "XGBP_06_MLP_S_15pct",
+    "XGBP_06_MLP_S_17pct",
+    "XGBP_06_MLP_S_20pct"
+  ],
+  "seconds_total": 23.446611500010476,
+  "code_hashes": {
+    "08_Benchmark_MLP/soporte/blending_comparativo.py": "41c203c256c5ca7a823d1269f18ad22767e73d2fce54613d21cf8bd664d39e8e",
+    "08_Benchmark_MLP/soporte/aporte_mlp_s.py": "e0b66fb1b5fa94fc327530d83898490046be99adcfe790f88ae40015cf7f5e75",
+    "08_Benchmark_MLP/soporte/analisis_mlp.py": "4fa6bf8b830bca0fbdd3e6eee5360293981b25a68685db83a81b9aec721227b9",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff",
+    "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22"
+  },
+  "artifact_hashes": {
+    "bootstrap_ganancias.csv": "ef88e30a2cf30929e2f8afc4cd35db23df4a15f2fffe3aeb1c8b92cb6898d91d",
+    "comparacion_general.csv": "d81f894f89fdda92a9959de1b1c30291b00885a3e55fb51512d279b58737a92c",
+    "configuracion.json": "891e34880bd51cc27890200748ae0c85d227b0613ae350445f432b3dfe4f88a3",
+    "metricas_aporte_peso_comun.csv": "79fa79a69e4873e056ed8b9c989e4742e22da31abf41ce84d8f096f06f63c217",
+    "metricas_contrastes_aporte.csv": "ec8123fb93fdca956066f68cd57033d31fe3902b228bb63e7ceca438c3a2dd7b",
+    "metricas_por_fold.csv": "47362de3a7b88b8c5c0b501f7b2a78584a1c0bf4e93d8a222210c9f986a5f541",
+    "metricas_por_segmento.csv": "005aa07a5b6fb75646dc670c4d4b952ddb807651e55b5afdb149c08b06c5b1e8",
+    "metricas_procedencia.csv": "d50f19ba2f4b413eb4e3f5773a68c15b061693bb242fd52cd6f2d6ed3b2c3576",
+    "metricas_segmentos_por_fold.csv": "4bde87f516a45d9bf834c73bfa7ee40fb7664f29b9bfd66a5042796088f2e38f",
+    "predicciones_oof_candidatos.csv": "fbbd804ca18e7dfa8638df13ed3316b2bbda906047e2bd939799eb1afc35b945",
+    "graficos/01_auc_por_booster.png": "243cc7b24e820af28b7ef53081e1ef97d2e1546626d94b009f5cfaf1af00d242",
+    "graficos/02_aporte_incremental.png": "c49f1b598a9b84ef4785cd0ffde76c4635d164aac813bd484ea1beabe7357886",
+    "graficos/03_metricas_finalistas.png": "30326a0ca1237a39d76125c195d35a9ce27699c625d709b49de7f7ff0675b877",
+    "graficos/04_delta_auc_segmentos.png": "5854a6efb4180004ddcab8b3dea726a04852f355ee3bc70037c64959870ada6a"
+  },
+  "code_hashes_at_initial_execution": {
+    "08_Benchmark_MLP/soporte/blending_comparativo.py": "e13088ff62a0c5a611c584cc17225e96e50e40133bec9d4354d2cc511b476793",
+    "08_Benchmark_MLP/soporte/aporte_mlp_s.py": "e0b66fb1b5fa94fc327530d83898490046be99adcfe790f88ae40015cf7f5e75",
+    "08_Benchmark_MLP/soporte/analisis_mlp.py": "4fa6bf8b830bca0fbdd3e6eee5360293981b25a68685db83a81b9aec721227b9",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff",
+    "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22"
+  },
+  "visual_postprocessing": {
+    "change": "fewer x-axis ticks and explicit decimal format on finalist metric plot",
+    "tables_oof_and_bootstrap_unchanged": true,
+    "additional_experiments": 0
+  }
+}

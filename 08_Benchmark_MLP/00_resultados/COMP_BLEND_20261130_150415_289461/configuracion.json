@@ -1,0 +1,47 @@
+{
+  "boosters": [
+    "XGBP_06",
+    "CAT_07",
+    "LGB_06"
+  ],
+  "mlp": "MLP_S",
+  "mlp_weights": [
+    0.1,
+    0.15,
+    0.2
+  ],
+  "formula": "(1-w) * p_booster + w * p_MLP_S",
+  "baseline": "XGBP_06_MLP_S_15pct",
+  "context_reference": "XGBP_06_MLP_S_17pct",
+  "auc_equivalence_tolerance": 1e-05,
+  "decision": "Among nine fixed blends within 0.00001 of best mean AUC: min log loss, then Brier, then weight and booster.",
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 31042,
+    "strata": [
+      "external_fold",
+      "RECARGA"
+    ],
+    "paired": true,
+    "interval": "percentile 2.5%, 97.5%, conditional on frozen scores"
+  },
+  "gain_contrast_weight": 0.15,
+  "gain_contrasts": [
+    [
+      "LGB_06",
+      "XGBP_06"
+    ],
+    [
+      "CAT_07",
+      "XGBP_06"
+    ],
+    [
+      "LGB_06",
+      "CAT_07"
+    ]
+  ],
+  "bootstrap_scope": "conditional frozen scores; no training uncertainty, selection or multiplicity correction",
+  "prior_blends_run": "APORTE_MLPS_20261130_032221_820985",
+  "prior_weight_run": "PESOS_MLPS_20261130_144052_952531",
+  "new_weight_search": false
+}

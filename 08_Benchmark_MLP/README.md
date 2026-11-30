@@ -9,8 +9,9 @@ La fase compara tres MLP globales con los boosters ajustados y Random Forest, y 
 | [01: benchmark MLP](notebooks/01_benchmark_mlp.ipynb) | `MLP_20261130_025939_587466` | MLP_S: AUC CV 0.913315; supera RF y queda por debajo de los tres boosters |
 | [02: aporte de MLP_S](notebooks/02_aporte_incremental_mlp_s.ipynb) | `APORTE_MLPS_20261130_032221_820985` | 90 % XGBP_06 + 10 % MLP_S: AUC CV 0.918947, delta +0.000224 |
 | [03: optimización de ponderaciones](notebooks/03_optimizacion_ponderaciones_ensemble.ipynb) | `PESOS_MLPS_20261130_144052_952531` | Máximo 17 % MLP_S: 0.918994; candidata 15 %: 0.918988 |
+| [04: blending comparativo](notebooks/04_blending_comparativo_boosters.ipynb) | `COMP_BLEND_20261130_150415_289461` | LightGBM recibe más aporte incremental; se conserva XGBoost 85/15 |
 
-Las ejecuciones comenzaron el 29/11/2026 a las 21:59 y 22:22, hora de Lima, respectivamente. El benchmark completó 15 selecciones internas y 15 reajustes externos en 561.6 segundos. La continuación calculó nueve mezclas y 1 000 réplicas bootstrap en unos 10 segundos, sin ajustar modelos o pesos.
+Las dos primeras ejecuciones comenzaron el 29/11/2026 a las 21:59 y 22:22, hora de Lima, respectivamente. El benchmark completó 15 selecciones internas y 15 reajustes externos en 561.6 segundos. La primera continuación calculó nueve mezclas y 1 000 réplicas bootstrap en unos 10 segundos, sin ajustar modelos o pesos. La búsqueda de ponderaciones y la comparación entre boosters se completaron el 30/11/2026.
 
 | Modelo | AUC CV medio | DE entre folds | Log loss OOF | Brier OOF |
 |---|---:|---:|---:|---:|
@@ -28,35 +29,38 @@ La mezcla principal aumenta AUC en cinco folds y reduce log loss OOF a **0.25989
 
 **Inferencia:** MLP_S tiene aporte complementario en estas OOF pese a rendir peor individualmente. La mejora es pequeña y no constituye validación independiente. Se conserva como componente candidato, sin elegir peso final ni justificar todavía especialización neuronal o TabM.
 
-Interpretaciones completas: [benchmark](02_conclusiones.md), [aporte incremental](03_conclusiones_aporte_mlp_s.md) y [optimización de ponderaciones](04_conclusiones_optimizacion_ensemble.md).
+Conclusiones consolidadas por etapa: [benchmark](02_conclusiones.md#benchmark-mlp), [aporte incremental](02_conclusiones.md#aporte-incremental), [optimización de ponderaciones](02_conclusiones.md#optimizacion-ponderaciones) y [blending comparativo](02_conclusiones.md#blending-comparativo).
 
 ## Archivos necesarios
+
+`02_conclusiones.md` es el único documento de conclusiones de la fase. Reúne una síntesis vigente y los cuatro análisis completos, con enlaces por etapa desde cada notebook.
 
 ```text
 08_Benchmark_MLP/
 |-- README.md
 |-- 02_conclusiones.md
-|-- 03_conclusiones_aporte_mlp_s.md
-|-- 04_conclusiones_optimizacion_ensemble.md
 |-- requirements_torch.txt
 |-- notebooks/
 |   |-- 01_benchmark_mlp.ipynb
 |   |-- 02_aporte_incremental_mlp_s.ipynb
-|   `-- 03_optimizacion_ponderaciones_ensemble.ipynb
+|   |-- 03_optimizacion_ponderaciones_ensemble.ipynb
+|   `-- 04_blending_comparativo_boosters.ipynb
 |-- soporte/
 |   |-- benchmark_mlp.py
 |   |-- analisis_mlp.py
 |   |-- aporte_mlp_s.py
-|   `-- optimizacion_ensemble.py
+|   |-- optimizacion_ensemble.py
+|   `-- blending_comparativo.py
 `-- 00_resultados/
     |-- MLP_20261130_025939_587466/
     |-- APORTE_MLPS_20261130_032221_820985/
-    `-- PESOS_MLPS_20261130_144052_952531/
+    |-- PESOS_MLPS_20261130_144052_952531/
+    `-- COMP_BLEND_20261130_150415_289461/
 ```
 
-Cada ejecución conserva **un único `configuracion.json` que su notebook carga y contrasta con el código**, junto con tablas, OOF y gráficos. El benchmark conserva además índices de folds, historiales, modelos y transformadores. El notebook 03 carga también `manifiesto.json` para recuperar regiones, selección y huellas de integridad. La documentación de entorno y método está en este README.
+Cada ejecución conserva **un único `configuracion.json` que su notebook carga y contrasta con el código**, junto con tablas, OOF y gráficos. El benchmark conserva además índices de folds, historiales, modelos y transformadores. Los notebooks 03 y 04 cargan también `manifiesto.json` para recuperar selección, procedencia y huellas de integridad. La documentación de entorno y método está en este README.
 
-Los cuatro módulos de soporte son dependencias funcionales de los notebooks. Los notebooks conservan sus comprobaciones, análisis y resultados ejecutados. Por defecto leen los resultados persistidos; `REENTRENAR`, `EJECUTAR_NUEVA_PRUEBA` y `REPETIR_BUSQUEDA` permanecen en `False`. Activarlos inicia otra ejecución con identificador nuevo. El entrenamiento y las mezclas iniciales documentan nuevos contextos en este README; la búsqueda de ponderaciones los conserva en su manifiesto consumido por el notebook.
+Los cinco módulos de soporte son dependencias funcionales de los notebooks. Los notebooks conservan sus comprobaciones, análisis y resultados ejecutados. Por defecto leen los resultados persistidos; `REENTRENAR`, `EJECUTAR_NUEVA_PRUEBA`, `REPETIR_BUSQUEDA` y `REPETIR_COMPARACION` permanecen en `False`. Activarlos inicia otra ejecución con identificador nuevo. El entrenamiento y las mezclas iniciales documentan nuevos contextos en este README; las últimas dos pruebas los conservan en sus manifiestos consumidos por los notebooks.
 
 | Módulo | Dependencia en los notebooks |
 |---|---|
@@ -64,6 +68,7 @@ Los cuatro módulos de soporte son dependencias funcionales de los notebooks. Lo
 | `analisis_mlp.py` | Notebook 01: repetición opcional del análisis; funciones de segmentos y pérdidas utilizadas por el notebook 02 |
 | `aporte_mlp_s.py` | Notebook 02: mezclas fijas, bootstrap y comprobaciones de las predicciones persistidas |
 | `optimizacion_ensemble.py` | Notebook 03: rejillas gruesa/fina, estabilidad, diagnóstico de finalistas e integridad |
+| `blending_comparativo.py` | Notebook 04: reutilización de mezclas, comparación entre boosters y contrastes de aporte |
 
 Los modelos `.pt`, transformadores `.joblib`, índices `.npz` y CSV por observación permanecen locales y excluidos de Git. Las OOF individuales conservan `row_index`, `ID`, `RECARGA`, `EDAD`, `ANTIG`, `fold` y `probabilidad`; el archivo conjunto conserva una columna por modelo o mezcla. No se promedian folds. El modelo y transformador de cada fold permiten reproducir sus predicciones.
 
@@ -223,8 +228,36 @@ El compromiso es explícito: 85/15 tiene log loss **0.259940244** y Brier **0.07
 
 El bootstrap condicional del delta de AUC frente a 90/10 da aproximadamente **[+0.000005, +0.000081] para 85/15** y **[−0.000002, +0.000104] para 83/17**. No corrige la selección de pesos en estas OOF ni incluye incertidumbre de entrenamiento. No se presenta como confirmación independiente. Se recomienda detener el afinamiento y validar posteriormente la candidata congelada o el procedimiento completo con aislamiento adecuado.
 
-La [interpretación completa](04_conclusiones_optimizacion_ensemble.md) y el [notebook 03](notebooks/03_optimizacion_ponderaciones_ensemble.ipynb) incluyen la curva completa, top diez, pérdidas, poblaciones, descomposición del AUC y limitaciones. Para verificar esta ejecución sin repetir la búsqueda:
+La [interpretación completa](02_conclusiones.md#optimizacion-ponderaciones) y el [notebook 03](notebooks/03_optimizacion_ponderaciones_ensemble.ipynb) incluyen la curva completa, top diez, pérdidas, poblaciones, descomposición del AUC y limitaciones. Para verificar esta ejecución sin repetir la búsqueda:
 
 ```powershell
 python 08_Benchmark_MLP/soporte/optimizacion_ensemble.py --verificar 08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531
+```
+
+## Protocolo del blending comparativo: notebook 04
+
+La extensión compara únicamente los pesos 10 %, 15 % y 20 % de MLP_S con XGBP_06, CAT_07 y LGB_06. Son nueve mezclas fijas, cuatro modelos individuales de referencia y XGBoost 83/17 como contexto del máximo observado. El baseline principal es XGBoost 85/15. No se refina ninguna rejilla ni se ajustan modelos o pesos.
+
+Se reutilizan las OOF existentes cuando coinciden ID, etiqueta, fold y fórmula exacta con las cuatro fuentes base congeladas. Para los resultados del notebook 03 se contrastan además las huellas del manifiesto original. Solo CatBoost 85/15 y LightGBM 85/15 requieren calcular una combinación que no estaba persistida. Las métricas previas se contrastan antes de reutilizarlas; las diferencias respecto del nuevo baseline se calculan en esta comparación.
+
+Se informan AUC CV medio, desviación muestral, AUC agrupado, pérdidas, deltas y número de folds que mejoran al booster propio, al baseline y a ambos simultáneamente. La comparación por población usa las definiciones originales, sin modificar pesos. Se distingue explícitamente mayor incremento sobre el booster propio de mayor AUC absoluto del ensemble.
+
+Para determinar si cambia la ganancia neuronal entre algoritmos se fija el peso común del 15 %. Se reutiliza el bootstrap pareado por fold y clase, 1 000 réplicas y semilla 31042, con los mismos remuestreos para las tres familias. Se comparan las ganancias `(AUC mezcla − AUC booster)` mediante contrastes LightGBM−XGBoost, CatBoost−XGBoost y LightGBM−CatBoost. Los intervalos son condicionales a puntuaciones congeladas, no incorporan entrenamiento ni corrigen selección previa o multiplicidad; no establecen superioridad poblacional independiente.
+
+Para decidir continuidad se mantiene la tolerancia descriptiva de AUC **0.00001** del notebook 03. Entre las nueve mezclas a esa distancia del mejor AUC se priorizan menor log loss y luego Brier. La referencia 83/17 se presenta como contexto, no como una décima combinación candidata. Esta regla se fija antes de calcular las dos mezclas nuevas. No se ejecutan aprendizaje residual, calibración, segmentación, stacking, submissions, commit o push en esta extensión.
+
+## Resultados del blending comparativo
+
+La ejecución [COMP_BLEND_20261130_150415_289461](00_resultados/COMP_BLEND_20261130_150415_289461/) comparó nueve mezclas y cinco referencias en **23.4 segundos**. Se reutilizaron siete mezclas y las cinco referencias; solo CatBoost 85/15 y LightGBM 85/15 requirieron combinaciones nuevas. No se ajustaron modelos o pesos adicionales.
+
+**LightGBM recibe el mayor aporte incremental**, pero **XGBoost conserva el mayor AUC absoluto**. Al mismo peso neuronal del 15 %, LightGBM gana 0.000399754 de AUC respecto a su booster, CatBoost 0.000302241 y XGBoost 0.000265172. Todas las nueve mezclas superan a su booster individual en cinco folds.
+
+Ninguna mezcla de CatBoost o LightGBM supera el baseline común de AUC CV **0.918987914**. XGBoost 80/20 alcanza **0.918990161**, una mejora de apenas **0.000002247**, con victoria en dos folds y pérdidas mayores. La referencia previa 83/17 sigue en 0.918994218, también con pérdidas mayores que 85/15. La regla de equivalencia práctica y pérdidas **conserva XGBoost 85/15**.
+
+Los contrastes bootstrap de ganancias al 15 % son compatibles con mayor aporte a LightGBM en estas OOF; la diferencia CatBoost–XGBoost no queda separada de cero. Los intervalos son condicionales, sin corrección por selección o multiplicidad. Por población, CatBoost presenta algunas mejoras de AUC entre nuevos de otras edades y retrocesos en EDAD=80; no aparece una alternativa uniformemente superior ni con mejores pérdidas.
+
+La [interpretación completa](02_conclusiones.md#blending-comparativo) responde las cinco preguntas de continuidad. Se cierra la extensión de blending manteniendo el baseline; no se inicia aprendizaje residual automáticamente. Para verificar sin repetir la comparación:
+
+```powershell
+python 08_Benchmark_MLP/soporte/blending_comparativo.py --verificar 08_Benchmark_MLP/00_resultados/COMP_BLEND_20261130_150415_289461
 ```
