@@ -1,0 +1,117 @@
+{
+  "run_id": "PESOS_MLPS_20261130_144052_952531",
+  "created_at_utc": "2026-11-30T14:41:24.650174+00:00",
+  "rows": 117043,
+  "sources": {
+    "08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/predicciones_oof.csv": "feb7badd2059f5fc371b970e54b9769de3992e2506be6d8c39d87410e64ddc84",
+    "08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/comparacion_general.csv": "f0ca39315a06a8a4bf97612f21f6addb6f4b9cd0dacc284d2edf090a8abe76e4",
+    "08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/metricas_por_fold.csv": "90e92c07078fd4488d4e362992b6d2f9d4d54ed39847fe7f808fbfab5e955a3c",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json": "3f6a3d74f99e5ccd28ffc42ae8d28aae8c1529cb1c6444829e1a09e08c4b2242"
+  },
+  "selection": {
+    "best_weight_percent": 17,
+    "recommended_weight_percent": 15,
+    "recommendation_fallback_used": false,
+    "competitive_weights_percent": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "near_best_mean_weights_percent": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "rule": "within mean AUC tolerance, require fold regret tolerance; min log loss, then min w. If empty: within mean tolerance, min max fold regret, then min log loss, then min w.",
+    "independent_generalization_estimate": false
+  },
+  "fine_regions_percent": [
+    [
+      5,
+      30
+    ]
+  ],
+  "fine_region_reasons": [
+    {
+      "weight_percent": 10,
+      "auc_cv_media": 0.9189470140983321,
+      "reason": "punto grueso próximo al máximo"
+    },
+    {
+      "weight_percent": 15,
+      "auc_cv_media": 0.9189879136863282,
+      "reason": "punto grueso próximo al máximo"
+    },
+    {
+      "weight_percent": 20,
+      "auc_cv_media": 0.9189901607597694,
+      "reason": "máximo local competitivo; punto grueso próximo al máximo"
+    },
+    {
+      "weight_percent": 25,
+      "auc_cv_media": 0.9189542828077736,
+      "reason": "punto grueso próximo al máximo"
+    }
+  ],
+  "coarse_count": 21,
+  "additional_fine_count": 20,
+  "total_weight_count": 41,
+  "finalist_weights_percent": [
+    0,
+    9,
+    10,
+    11,
+    15,
+    17,
+    20,
+    100
+  ],
+  "min_log_loss_weight_percent": 9,
+  "min_brier_weight_percent": 11,
+  "new_model_fit_count": 0,
+  "weight_selection_on_reused_oof": true,
+  "holdout_used": false,
+  "kaggle_test_used": false,
+  "submission_performed": false,
+  "bootstrap_conditional": true,
+  "bootstrap_corrects_selection_bias": false,
+  "seconds_total": 31.697668599997996,
+  "code_hashes": {
+    "08_Benchmark_MLP/soporte/optimizacion_ensemble.py": "fc6bc8f5f034f3f0c2f8cb701c377b19069bf5b6f4db5a68832be28ee0d91b86",
+    "08_Benchmark_MLP/soporte/aporte_mlp_s.py": "e0b66fb1b5fa94fc327530d83898490046be99adcfe790f88ae40015cf7f5e75",
+    "08_Benchmark_MLP/soporte/analisis_mlp.py": "4fa6bf8b830bca0fbdd3e6eee5360293981b25a68685db83a81b9aec721227b9",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff",
+    "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22"
+  },
+  "artifact_hashes": {
+    "bootstrap_replicas.csv": "88cc76562045a7bf61c00ecc4251dc5289be1adeba271f9a0db2081aa20f81ed",
+    "comparacion_general.csv": "6d794e3bd09a5167d772a0bdc0be9007ba575c7d54bcfe020346bea89c98d6fd",
+    "configuracion.json": "b0858d3dc2ce937a0ff65ec458d84a07a131b91d282ad4371b71fd4e0661e04b",
+    "diferencias_pareadas_vs_90_10.csv": "7bd3f39ca4954607d82eb99342b44315630911c7bb1e7fe0523bd99b8c3c9495",
+    "metricas_busqueda_gruesa.csv": "b2ca2302410531606d1e6b0a911a7402cb5f17b8756c6f9ca4cd68d366b41e07",
+    "metricas_descomposicion_auc.csv": "966efd7b8d2921553f947ab9acdaadc563d8d2227e68a4347f957b6114fcbe9f",
+    "metricas_intervalos_bootstrap.csv": "9feff4f36c59691223585c47ecedc2f4e5a41c3b11a756b935fb4aa52c2c2c5c",
+    "metricas_optimos_por_fold.csv": "6a24d460c351bf020a356040685204f16c149c83b4c9bcac3d0fba6046aec910",
+    "metricas_por_fold.csv": "072e6c813107f151086b93f006631a467e208c99e1eb87ee0c3f3cf24884d8b4",
+    "metricas_por_segmento.csv": "b31adacfb812ff3d9b8a66c16d52fe877c1038a21991e7898534c38a02ae4f45",
+    "metricas_segmentos_por_fold.csv": "4e24ce6d3983929de15ad8ad49b9065fcea3ccbbcbbdb928344f77e3a21c6004",
+    "metricas_sensibilidad_local.csv": "c846f4514dcc50840e058987e609d9a47706d96e74478aa9e3b3b2bac8c91d61",
+    "metricas_top_10.csv": "5a14d9e9743a2f56af72986b49352bb6a52fdc5098453583ffa29ec0ff27bf5d",
+    "predicciones_oof_finalistas.csv": "f841fedee722335c98904b28bdac3baef32cb4cb545a5d644f6ee61b428436fd",
+    "graficos/01_auc_intervalo_completo.png": "af3730d9494501b58899457463fa45bb2278dcb738f31a306003ff4c5d0e0468",
+    "graficos/02_zoom_regiones.png": "446a185ac8b6be70d302a4a0ff9ba944ac0e08b0fb393e8a9da5bab9da8b3676",
+    "graficos/03_auc_por_fold.png": "b9dffa8bf7459ca1e5356ebec76139900b01b98b981da4058d9220ecd3542ca4",
+    "graficos/04_log_loss.png": "258f25bb249f4871c2ef26bad8d0de73296b4984e368945030d49f4b49915bb4",
+    "graficos/05_brier.png": "d98ff18f2c6d6343106450500c8b43796c4d7178a97d7a40850bc6385324470a",
+    "graficos/06_finalistas_por_segmento.png": "23d609709380f67d10d50d9831332d88f7e8078a4fc5637a93edfdc594b68c5b"
+  }
+}

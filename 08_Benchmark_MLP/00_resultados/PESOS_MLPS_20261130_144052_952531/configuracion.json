@@ -1,0 +1,30 @@
+{
+  "models": [
+    "XGBP_06",
+    "MLP_S"
+  ],
+  "baseline_weight_mlp": 0.1,
+  "formula": "(1 - w) * p_XGBP_06 + w * p_MLP_S",
+  "criterion": "max mean external fold ROC AUC; exact ties: min OOF log loss, then min w",
+  "coarse_step": 0.05,
+  "fine_step": 0.01,
+  "refine_local_peaks_within_auc": 0.0001,
+  "refine_coarse_points_within_auc": 5e-05,
+  "refinement_neighborhood": 0.05,
+  "competitive_mean_auc_tolerance": 1e-05,
+  "competitive_max_fold_regret": 5e-05,
+  "recommendation": "within mean AUC tolerance, require fold regret tolerance; min log loss, then min w. If empty: within mean tolerance, min max fold regret, then min log loss, then min w.",
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 31042,
+    "strata": [
+      "external_fold",
+      "RECARGA"
+    ],
+    "paired": true,
+    "interval": "percentile 2.5%, 97.5%, conditional on frozen scores"
+  },
+  "uncertainty_scope": "conditional on frozen OOF; does not correct weight/model selection bias or training uncertainty",
+  "independent_validation": false,
+  "nested_cv": false
+}

@@ -8,6 +8,7 @@ La fase compara tres MLP globales con los boosters ajustados y Random Forest, y 
 |---|---|---|
 | [01: benchmark MLP](notebooks/01_benchmark_mlp.ipynb) | `MLP_20261130_025939_587466` | MLP_S: AUC CV 0.913315; supera RF y queda por debajo de los tres boosters |
 | [02: aporte de MLP_S](notebooks/02_aporte_incremental_mlp_s.ipynb) | `APORTE_MLPS_20261130_032221_820985` | 90 % XGBP_06 + 10 % MLP_S: AUC CV 0.918947, delta +0.000224 |
+| [03: optimización de ponderaciones](notebooks/03_optimizacion_ponderaciones_ensemble.ipynb) | `PESOS_MLPS_20261130_144052_952531` | Máximo 17 % MLP_S: 0.918994; candidata 15 %: 0.918988 |
 
 Las ejecuciones comenzaron el 29/11/2026 a las 21:59 y 22:22, hora de Lima, respectivamente. El benchmark completó 15 selecciones internas y 15 reajustes externos en 561.6 segundos. La continuación calculó nueve mezclas y 1 000 réplicas bootstrap en unos 10 segundos, sin ajustar modelos o pesos.
 
@@ -27,7 +28,7 @@ La mezcla principal aumenta AUC en cinco folds y reduce log loss OOF a **0.25989
 
 **Inferencia:** MLP_S tiene aporte complementario en estas OOF pese a rendir peor individualmente. La mejora es pequeña y no constituye validación independiente. Se conserva como componente candidato, sin elegir peso final ni justificar todavía especialización neuronal o TabM.
 
-Interpretaciones completas: [benchmark](02_conclusiones.md) y [aporte incremental](03_conclusiones_aporte_mlp_s.md).
+Interpretaciones completas: [benchmark](02_conclusiones.md), [aporte incremental](03_conclusiones_aporte_mlp_s.md) y [optimización de ponderaciones](04_conclusiones_optimizacion_ensemble.md).
 
 ## Archivos necesarios
 
@@ -36,28 +37,33 @@ Interpretaciones completas: [benchmark](02_conclusiones.md) y [aporte incrementa
 |-- README.md
 |-- 02_conclusiones.md
 |-- 03_conclusiones_aporte_mlp_s.md
+|-- 04_conclusiones_optimizacion_ensemble.md
 |-- requirements_torch.txt
 |-- notebooks/
 |   |-- 01_benchmark_mlp.ipynb
-|   `-- 02_aporte_incremental_mlp_s.ipynb
+|   |-- 02_aporte_incremental_mlp_s.ipynb
+|   `-- 03_optimizacion_ponderaciones_ensemble.ipynb
 |-- soporte/
 |   |-- benchmark_mlp.py
 |   |-- analisis_mlp.py
-|   `-- aporte_mlp_s.py
+|   |-- aporte_mlp_s.py
+|   `-- optimizacion_ensemble.py
 `-- 00_resultados/
     |-- MLP_20261130_025939_587466/
-    `-- APORTE_MLPS_20261130_032221_820985/
+    |-- APORTE_MLPS_20261130_032221_820985/
+    `-- PESOS_MLPS_20261130_144052_952531/
 ```
 
-Cada ejecución conserva **un único `configuracion.json` que su notebook carga y contrasta con el código**, junto con tablas, OOF y gráficos. El benchmark conserva además índices de folds, historiales, modelos y transformadores. La documentación de entorno, decisiones, protocolo y verificaciones está en este README; no se necesitan generadores de notebooks, manifiestos, cierres o reportes de estado separados.
+Cada ejecución conserva **un único `configuracion.json` que su notebook carga y contrasta con el código**, junto con tablas, OOF y gráficos. El benchmark conserva además índices de folds, historiales, modelos y transformadores. El notebook 03 carga también `manifiesto.json` para recuperar regiones, selección y huellas de integridad. La documentación de entorno y método está en este README.
 
-Los tres módulos de soporte son dependencias funcionales de los notebooks. Los notebooks conservan sus comprobaciones, análisis y resultados ejecutados. Por defecto leen los resultados persistidos; `REENTRENAR` y `EJECUTAR_NUEVA_PRUEBA` permanecen en `False`. Activarlos inicia otra ejecución con identificador nuevo. Los nuevos contextos de ejecución se documentan al final de este README.
+Los cuatro módulos de soporte son dependencias funcionales de los notebooks. Los notebooks conservan sus comprobaciones, análisis y resultados ejecutados. Por defecto leen los resultados persistidos; `REENTRENAR`, `EJECUTAR_NUEVA_PRUEBA` y `REPETIR_BUSQUEDA` permanecen en `False`. Activarlos inicia otra ejecución con identificador nuevo. El entrenamiento y las mezclas iniciales documentan nuevos contextos en este README; la búsqueda de ponderaciones los conserva en su manifiesto consumido por el notebook.
 
 | Módulo | Dependencia en los notebooks |
 |---|---|
 | `benchmark_mlp.py` | Notebook 01: fuentes, entrenamiento opcional, preprocesamiento e inferencia; funciones comunes utilizadas por los otros módulos |
 | `analisis_mlp.py` | Notebook 01: repetición opcional del análisis; funciones de segmentos y pérdidas utilizadas por el notebook 02 |
 | `aporte_mlp_s.py` | Notebook 02: mezclas fijas, bootstrap y comprobaciones de las predicciones persistidas |
+| `optimizacion_ensemble.py` | Notebook 03: rejillas gruesa/fina, estabilidad, diagnóstico de finalistas e integridad |
 
 Los modelos `.pt`, transformadores `.joblib`, índices `.npz` y CSV por observación permanecen locales y excluidos de Git. Las OOF individuales conservan `row_index`, `ID`, `RECARGA`, `EDAD`, `ANTIG`, `fold` y `probabilidad`; el archivo conjunto conserva una columna por modelo o mezcla. No se promedian folds. El modelo y transformador de cada fold permiten reproducir sus predicciones.
 
@@ -192,3 +198,33 @@ Huellas SHA-256 de datos y predicciones de referencia:
 | `08_Benchmark_MLP/00_resultados/MLP_20261130_025939_587466/metricas_por_fold.csv` | `90e92c07078fd4488d4e362992b6d2f9d4d54ed39847fe7f808fbfab5e955a3c` |
 
 Las tres últimas huellas se comprueban antes de reutilizar las predicciones del benchmark para las mezclas. Las comprobaciones restantes se realizan sobre los datos y artefactos que consume cada notebook, sin reportes auxiliares persistidos. No se ejecutaron entrenamientos ni experimentos nuevos al consolidar esta documentación.
+
+## Optimización de ponderaciones: protocolo del notebook 03
+
+Se amplía la búsqueda exclusivamente para XGBP_06 + MLP_S con las OOF congeladas, sin modificar los dos experimentos anteriores. La referencia principal es 90/10 y el objetivo es el AUC medio de los cinco folds históricos. Se incluyen ambos modelos individuales como extremos.
+
+1. Búsqueda gruesa: 21 pesos de MLP_S entre 0 y 1, paso 0.05.
+2. Refinamiento a paso 0.01 alrededor de todos los máximos locales cuyo AUC esté a no más de 0.0001 del mejor punto grueso, y de todos los puntos gruesos a no más de 0.00005. Se amplía cada punto en ±0.05, se fusionan intervalos solapados y se conservan regiones separadas. No se presupone unimodalidad ni se explora precisión mayor.
+3. Se registra el máximo observado, con desempate exacto por menor log loss y luego menor peso. Se informa también una región competitiva con media a no más de 0.00001 del máximo y pérdida de AUC respecto al óptimo individual de cada fold no mayor que 0.00005. Este segundo criterio es un límite descriptivo de *regret*, no incertidumbre estadística.
+4. Como candidata se toma el menor log loss dentro de esa región, con desempate por menor peso. Si la intersección es vacía, dentro de la banda de AUC medio se minimiza el peor regret por fold, luego log loss y peso. Se documenta explícitamente si se usa esta alternativa.
+5. Se calcula el bootstrap pareado anterior para el máximo observado y la candidata si difieren: 1 000 réplicas, semilla 31042, estratos por fold y clase. Es condicional a OOF congeladas y **no corrige el sesgo por seleccionar el peso usando esas mismas OOF**, ni incluye incertidumbre de entrenamiento.
+
+Los umbrales se fijaron antes de ejecutar esta búsqueda. Las métricas por población y la descomposición dentro/entre grupos son diagnósticos; no se ajustan pesos por segmento. Se guardan configuración, métricas de todos los pesos, OOF de finalistas y gráficos. El notebook carga `manifiesto.json` para recuperar la selección, las regiones refinadas y las huellas de integridad solicitadas para este experimento. No se crean reportes de ejecución separados.
+
+Esta búsqueda es exploratoria sobre desarrollo reutilizado. No se reentrena, no se usa holdout ni test de Kaggle, no se recalibran probabilidades y no se realiza una submission, commit o push automáticamente.
+
+## Resultados de la optimización de ponderaciones
+
+La ejecución [PESOS_MLPS_20261130_144052_952531](00_resultados/PESOS_MLPS_20261130_144052_952531/) evaluó **41 pesos**: 21 gruesos y 20 nuevos al refinar [0.05, 0.30]. El máximo observado corresponde a **83 % XGBP_06 + 17 % MLP_S**, con AUC CV **0.918994218**. El 18 % difiere en apenas 0.000000029 de AUC; no se justifica interpretar el máximo como un peso poblacional preciso.
+
+La región competitiva bajo los umbrales fijados es **15–21 % de MLP_S**. La regla recomienda **85/15** como candidata para el siguiente baseline experimental: AUC CV **0.918987914**, **+0.000040900 frente a 90/10**, con mejora en cinco folds y pérdida de solo 0.000006305 frente al máximo observado. Los mejores pesos individuales por fold son 22 %, 15 %, 16 %, 17 % y 19 %.
+
+El compromiso es explícito: 85/15 tiene log loss **0.259940244** y Brier **0.074668579**, ligeramente peores que 90/10 (0.259890511 y 0.074661824), aunque mejores que XGBP_06 solo. Los mínimos de log loss y Brier en la rejilla aparecen con 9 % y 11 % de MLP_S. El AUC por población no mejora en todas las intersecciones.
+
+El bootstrap condicional del delta de AUC frente a 90/10 da aproximadamente **[+0.000005, +0.000081] para 85/15** y **[−0.000002, +0.000104] para 83/17**. No corrige la selección de pesos en estas OOF ni incluye incertidumbre de entrenamiento. No se presenta como confirmación independiente. Se recomienda detener el afinamiento y validar posteriormente la candidata congelada o el procedimiento completo con aislamiento adecuado.
+
+La [interpretación completa](04_conclusiones_optimizacion_ensemble.md) y el [notebook 03](notebooks/03_optimizacion_ponderaciones_ensemble.ipynb) incluyen la curva completa, top diez, pérdidas, poblaciones, descomposición del AUC y limitaciones. Para verificar esta ejecución sin repetir la búsqueda:
+
+```powershell
+python 08_Benchmark_MLP/soporte/optimizacion_ensemble.py --verificar 08_Benchmark_MLP/00_resultados/PESOS_MLPS_20261130_144052_952531
+```

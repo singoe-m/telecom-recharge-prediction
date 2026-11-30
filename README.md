@@ -101,7 +101,9 @@ La [fase 08](08_Benchmark_MLP/README.md) comparó tres MLP globales mediante sel
 
 El [notebook 02](08_Benchmark_MLP/notebooks/02_aporte_incremental_mlp_s.ipynb) evaluó nueve mezclas fijas sin reentrenar modelos. La comparación principal, **90 % XGBP_06 + 10 % MLP_S**, mejoró AUC CV de **0.918723 a 0.918947**, con mejora en los cinco folds y menores pérdidas globales. El bootstrap es condicional a las OOF congeladas; no representa validación independiente de todo el entrenamiento y selección. No se eligió un peso final ni se preparó otra submission.
 
-La fase conserva dos notebooks, tres módulos funcionales y una configuración por ejecución. Método, entorno y trazabilidad se reúnen en su README; los modelos, transformadores y predicciones por observación permanecen locales. Ambos notebooks se ejecutan por defecto sobre resultados guardados, con el entrenamiento desactivado.
+El [notebook 03: optimización de ponderaciones](08_Benchmark_MLP/notebooks/03_optimizacion_ponderaciones_ensemble.ipynb) exploró 41 pesos de XGBP_06 + MLP_S. El máximo observado se sitúa en 17 % de MLP_S (**0.918994218**); la región competitiva abarca 15–21 %. Se recomienda **85/15** como candidata experimental (**0.918987914**), con mejora de AUC en cinco folds frente a 90/10 y pérdidas ligeramente mayores. La [interpretación](08_Benchmark_MLP/04_conclusiones_optimizacion_ensemble.md) distingue la selección sobre OOF reutilizadas de una evaluación independiente.
+
+La fase conserva tres notebooks, cuatro módulos funcionales y una configuración por ejecución. El notebook 03 utiliza además un manifiesto para recuperar selección e integridad. Método y entorno se reúnen en su README; los modelos, transformadores y predicciones por observación permanecen locales. Los notebooks se ejecutan por defecto sobre resultados guardados, con entrenamiento y repetición de búsquedas desactivados.
 
 ## Estructura del proyecto
 
@@ -136,11 +138,12 @@ desafio-kaggle/
 │   ├── README.md                      # Optimización inicial completada
 │   └── notebooks/                     # Tres búsquedas y comparación de finalistas
 ├── 08_Benchmark_MLP/
-│   ├── notebooks/                     # 01 benchmark y 02 aporte incremental de MLP_S
-│   ├── soporte/                       # Tres módulos utilizados por los notebooks
+│   ├── notebooks/                     # Benchmark, aporte MLP_S y optimización de pesos
+│   ├── soporte/                       # Cuatro módulos utilizados por los notebooks
 │   ├── 00_resultados/                 # Modelos, transformadores, OOF y gráficos
 │   ├── 02_conclusiones.md
-│   └── 03_conclusiones_aporte_mlp_s.md
+│   ├── 03_conclusiones_aporte_mlp_s.md
+│   └── 04_conclusiones_optimizacion_ensemble.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   └── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -215,6 +218,8 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
 
 ## Continuidad de la próxima sesión
+
+La búsqueda de ponderaciones del notebook 03 propone **85 % XGBP_06 + 15 % MLP_S** como candidata al siguiente baseline experimental, dentro de una meseta competitiva de 15–21 %. El máximo del 17 % apenas mejora su AUC y tiene pérdidas mayores. Se recomienda congelar la candidata y detener el refinamiento sobre estas OOF; 90/10 conserva menores pérdidas y sirve de referencia para una validación posterior. Ninguna ponderación se validó de forma independiente ni se envió a Kaggle en esta fase.
 
 La [fase 08](08_Benchmark_MLP/README.md) completó sus tres arquitecturas y una prueba de aporte incremental de MLP_S. Individualmente obtuvo AUC CV medio 0.913315, superior a Random Forest y por debajo de los tres boosters ajustados. Su mezcla predefinida de 10 % con XGBP_06 mejoró AUC CV en 0.000224, con mejora en cinco folds y menores pérdidas globales. Las [conclusiones de la continuación](08_Benchmark_MLP/03_conclusiones_aporte_mlp_s.md) justifican conservarla como componente candidato, sin seleccionar un peso final ni afirmar validación independiente. No se probó TabM ni especialización neuronal. El recorrido de árboles y optimización que sustenta las referencias se conserva a continuación.
 
