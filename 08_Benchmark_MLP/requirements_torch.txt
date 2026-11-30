@@ -1,0 +1,4 @@
+# Rueda oficial usada en Windows/Python 3.13, con CUDA 12.8 para RTX 3070.
+# Instalación: python -m pip install -r 08_Benchmark_MLP/requirements_torch.txt
+--index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128

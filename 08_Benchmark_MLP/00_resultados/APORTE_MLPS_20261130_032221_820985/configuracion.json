@@ -1,0 +1,30 @@
+{
+  "parent_run": "MLP_20261130_025939_587466",
+  "boosters": [
+    "XGBP_06",
+    "CAT_07",
+    "LGB_06"
+  ],
+  "mlp": "MLP_S",
+  "mlp_weights": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "formula": "(1 - peso_mlp) * p_booster + peso_mlp * p_MLP_S",
+  "primary_baseline": "XGBP_06",
+  "primary_candidate": "XGBP_06_MLP_S_10pct",
+  "primary_metric": "mean of five external fold ROC AUC differences",
+  "weight_fitting": false,
+  "weight_selection": false,
+  "bootstrap": {
+    "replicates": 1000,
+    "seed": 31042,
+    "strata": [
+      "external_fold",
+      "RECARGA"
+    ],
+    "paired": true,
+    "interval": "percentile 2.5%, 97.5%, conditional on frozen scores"
+  }
+}

@@ -1,0 +1,4 @@
+metrica,estimacion,limite_inferior,limite_superior,replicas,alcance
+delta_auc_cv_media,0.00022427283445602963,0.00014888788384432138,0.0003090580807051707,1000,condicional a probabilidades OOF congeladas; no incertidumbre total de entrenamiento/selección
+delta_log_loss_oof,-0.00015388458666332205,-0.00026431951967562025,-4.6981874506243736e-05,1000,condicional a probabilidades OOF congeladas; no incertidumbre total de entrenamiento/selección
+delta_brier_oof,-5.674125779399353e-05,-9.222967971301793e-05,-2.1812100498361112e-05,1000,condicional a probabilidades OOF congeladas; no incertidumbre total de entrenamiento/selección

@@ -13,7 +13,7 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 ## Prioridades y estado
 
 1. **ROC AUC > 0.80:** alcanzado; SUB_002 obtuvo **0.919** de puntaje público en Kaggle, frente a 0.884 de SUB_001.
-2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación de modelos y una primera optimización de hiperparámetros.
+2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación de modelos, una primera optimización de hiperparámetros y un benchmark de tres redes MLP.
 3. **Competir por el mejor resultado:** optimización inicial completada y SUB_002 enviada y verificada con XGBP_06, seleccionado entre los tres finalistas.
 
 Hay dos submissions verificadas. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
@@ -95,6 +95,14 @@ El ganador conserva 300 rondas, cinco árboles por ronda, profundidad 6, tasa 0.
 
 El test se utilizó para selección, con exposición previa; su AUC no es una evaluación final independiente. Los datos, modelos y artefactos de SUB_001 se conservaron intactos. El [checkpoint posterior al envío](00_trazabilidad/20261124_post_SUB_002/README.md) recoge el estado verificable del proyecto.
 
+## Benchmark neuronal y aporte incremental
+
+La [fase 08](08_Benchmark_MLP/README.md) comparó tres MLP globales mediante selección interna de épocas y los mismos cinco folds externos históricos, utilizando solo desarrollo. MLP_S obtuvo el mejor AUC CV neuronal (**0.913315**), por encima de Random Forest y por debajo de los tres boosters ajustados. Sus [conclusiones](08_Benchmark_MLP/02_conclusiones.md) distinguen el resultado global del comportamiento por población.
+
+El [notebook 02](08_Benchmark_MLP/notebooks/02_aporte_incremental_mlp_s.ipynb) evaluó nueve mezclas fijas sin reentrenar modelos. La comparación principal, **90 % XGBP_06 + 10 % MLP_S**, mejoró AUC CV de **0.918723 a 0.918947**, con mejora en los cinco folds y menores pérdidas globales. El bootstrap es condicional a las OOF congeladas; no representa validación independiente de todo el entrenamiento y selección. No se eligió un peso final ni se preparó otra submission.
+
+La fase conserva dos notebooks, tres módulos funcionales y una configuración por ejecución. Método, entorno y trazabilidad se reúnen en su README; los modelos, transformadores y predicciones por observación permanecen locales. Ambos notebooks se ejecutan por defecto sobre resultados guardados, con el entrenamiento desactivado.
+
 ## Estructura del proyecto
 
 ```text
@@ -127,6 +135,12 @@ desafio-kaggle/
 ├── 07_Optimizacion_de_modelos/
 │   ├── README.md                      # Optimización inicial completada
 │   └── notebooks/                     # Tres búsquedas y comparación de finalistas
+├── 08_Benchmark_MLP/
+│   ├── notebooks/                     # 01 benchmark y 02 aporte incremental de MLP_S
+│   ├── soporte/                       # Tres módulos utilizados por los notebooks
+│   ├── 00_resultados/                 # Modelos, transformadores, OOF y gráficos
+│   ├── 02_conclusiones.md
+│   └── 03_conclusiones_aporte_mlp_s.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   └── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -139,7 +153,7 @@ desafio-kaggle/
 
 ## Convención de nombres y referencias
 
-Las carpetas de fases conservan su secuencia (`01_` a `07_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 y 07 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
+Las carpetas de fases conservan su secuencia (`01_` a `08_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 08 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
 
 Las submissions se organizan en `99_Submissions/SUB_XXX`; modelos, CSV y metadatos conservan sus nombres de función para mantener estables los identificadores de artefactos. Los registros originales de SUB_001 y las versiones anteriores a la reparación de referencias se conservan en `99_Submissions/SUB_001/00_historial/20261124_nomenclatura`. Los manifiestos actuales registran la migración y las huellas vigentes sin cambiar modelos, datos ni resultados.
 
@@ -170,7 +184,7 @@ python -m pip install -r requirements.txt
 jupyter lab
 ```
 
-La instalación solo es necesaria al preparar o sincronizar el entorno. En VS Code, se debe seleccionar como kernel el Python de `.venv`.
+La instalación solo es necesaria al preparar o sincronizar el entorno. Para el componente neuronal de la fase 08 se instala adicionalmente `python -m pip install -r 08_Benchmark_MLP/requirements_torch.txt`, que fija la rueda oficial CUDA utilizada en Windows. En VS Code, se debe seleccionar como kernel el Python de `.venv`.
 
 Los notebooks están organizados para ejecutarse manualmente de arriba hacia abajo. La ejecución de las celdas de entrenamiento ajusta modelos en memoria. El notebook de separación escribe los datos derivados y se detiene si la carpeta de destino ya existe; no es necesario repetir esa fase para continuar el proyecto.
 
@@ -180,7 +194,7 @@ El primer commit de este repositorio representa un proyecto que ya estaba en mar
 
 ```powershell
 python scripts/preparar_git.py
-python scripts/verificar_checkpoint.py
+python 08_Benchmark_MLP/soporte/aporte_mlp_s.py --verificar
 ```
 
 El filtro de Git conserva el código y el texto de los notebooks, omitiendo outputs y metadatos locales únicamente en la versión que se guarda en Git. Los notebooks de trabajo mantienen sus resultados. Se versionan configuraciones, documentación, manifiestos y métricas agregadas; se excluyen credenciales, CSV por observación, datos originales y derivados, modelos, entornos y cachés.
@@ -189,7 +203,7 @@ Una copia local de los 91 archivos previos está en `.local_backups/20261124_pre
 
 Los hashes científicos se refieren a los archivos locales completos. Una copia obtenida solo de Git no incluye datasets, modelos, OOF individuales ni outputs históricos; para restaurar ese estado se necesitan sus copias autorizadas. La comprobación estructural no equivale a reproducir entrenamientos completos.
 
-Los inventarios de la refactorización son registros históricos. La verificación actual utiliza el checkpoint post-SUB_002 y no requiere que documentos o notebooks sigan en el estado anterior a las fases nuevas. El hash del README conservado en SUB_001 corresponde a su [snapshot anterior al checkpoint](00_trazabilidad/20261124_post_SUB_002/README_proyecto_anterior.md); el manifiesto de SUB_001 permanece intacto.
+Los inventarios de la refactorización y el checkpoint post-SUB_002 son registros históricos. `scripts/verificar_checkpoint.py` contrasta las huellas de aquel estado; los cambios posteriores en documentación y dependencias impiden usarlo como verificación del estado actual. La fase 08 comprueba fuentes, índices, escaladores y OOF desde sus notebooks; el método y la trazabilidad se documentan en su README. El hash del README conservado en SUB_001 corresponde a su [snapshot anterior al checkpoint](00_trazabilidad/20261124_post_SUB_002/README_proyecto_anterior.md); los manifiestos de ambas submissions permanecen intactos.
 
 ## Recorrido completado
 
@@ -201,6 +215,8 @@ Los inventarios de la refactorización son registros históricos. La verificaci�
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
 
 ## Continuidad de la próxima sesión
+
+La [fase 08](08_Benchmark_MLP/README.md) completó sus tres arquitecturas y una prueba de aporte incremental de MLP_S. Individualmente obtuvo AUC CV medio 0.913315, superior a Random Forest y por debajo de los tres boosters ajustados. Su mezcla predefinida de 10 % con XGBP_06 mejoró AUC CV en 0.000224, con mejora en cinco folds y menores pérdidas globales. Las [conclusiones de la continuación](08_Benchmark_MLP/03_conclusiones_aporte_mlp_s.md) justifican conservarla como componente candidato, sin seleccionar un peso final ni afirmar validación independiente. No se probó TabM ni especialización neuronal. El recorrido de árboles y optimización que sustenta las referencias se conserva a continuación.
 
 La evaluación de [bosques paralelos de XGBoost, Extra Trees y LightGBM DART](06_Modelos_avanzados/notebooks/03_bosques_paralelos_extra_trees_y_dart.ipynb) está completada y sus métricas se exportaron. XGBoost se ejecutó con CUDA en la RTX 3070; DART y Extra Trees utilizaron CPU. No hace falta compilar bibliotecas para continuar.
 
