@@ -1,0 +1,50 @@
+{
+  "context_token": "f53bf6c5465357bc6cc0448fc27eb51ccf02e021a317abe5d1a217e9c98737fa",
+  "fit_index_sha256": "5e40d0be2ae2e9f50dc74c4a2d93d6bf096ea3429551c65e6b7df7370487a365",
+  "valid_index_sha256": "0575c30235ed4db585fdba72a22700a8ab613d048837536526b5bb4be56fed5c",
+  "metrics": {
+    "id": "MLPS_F03_F06_F07",
+    "modelo_base": "MLP_S",
+    "families": [
+      "F03",
+      "F06",
+      "F07"
+    ],
+    "n_features": 33,
+    "fold": 3,
+    "n_ajuste": 93634,
+    "n_validacion": 23409,
+    "n_predictores": 33,
+    "auc_validacion": 0.9196744420139729,
+    "log_loss": 0.25778718305527365,
+    "brier_score": 0.07385604725309124,
+    "auc_ajuste": 0.9215232986783188,
+    "loss_ajuste_eval": 0.2556840479373932,
+    "segundos_reajuste": 9.596158700005617,
+    "segundos_prediccion": 0.024406800002907403,
+    "recarga_modelo_max_diferencia": 0.0,
+    "epocas_seleccionadas": 38,
+    "epocas_ejecutadas_internas": 53,
+    "mejor_loss_interna": 0.2656029462814331,
+    "segundos_seleccion": 12.260426399996504,
+    "segundos_ajuste": 21.85658510000212,
+    "segundos_totales": 21.88099190000503,
+    "dispositivo": "cuda",
+    "semilla_seleccion": 10003,
+    "semilla_reajuste": 20003,
+    "n_ajuste_interno": 74907,
+    "n_validacion_interna": 18727,
+    "warnings": [],
+    "brecha_auc": 0.001848856664345977
+  },
+  "artifact_hashes": {
+    "seleccion.json": "652995553a582233dfefbc07ff4993cdc089af028f9cdcc07a77dcee7dd02c3e",
+    "seleccion_interna.pt": "901f8d0051e392b4a2aa35cec30b68c87290bcb6108e9012b4140d724243c5be",
+    "preprocesador_interno.joblib": "44d39f3add721ea39e26647fa2dfe24b962ed4359f051a6edde05e00128ab74d",
+    "historial_interno.csv": "a819700d48ef2e9a9a30f2608caebfcb8b07caeffb68306089a800cc39ccfa3e",
+    "modelo.pt": "1ea0d8a80597647e23ac46ae9db2d1c654422409922fca9d2df7cb0cec646553",
+    "preprocesador.joblib": "b4cc43707698695aff9ee0e49919fa99d1fe5b34bc3c2b2faad1477c6833d034",
+    "historial_reajuste.csv": "dd0cef2d1dc3f9899e1075c31c6b8683a6910a67659aeda12d6b6d11d1374ac9",
+    "predicciones.npz": "c4158b00e4064e9708ccdc0088f962ec67f0710a8b123901bab907ba30344479"
+  }
+}

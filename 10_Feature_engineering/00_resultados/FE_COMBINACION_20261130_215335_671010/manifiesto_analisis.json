@@ -1,0 +1,82 @@
+{
+  "status": "complete",
+  "training_manifest_sha256": "9ddaee937dd15b8843802ce806fc0d7f65a5940f1a2dced3b3ed8a38933f25f6",
+  "new_individual_configurations": 6,
+  "new_ensembles": 33,
+  "groups": {
+    "A": 6,
+    "B": 18,
+    "C": 9
+  },
+  "featured": [
+    "CAT_F04_F06",
+    "XGBP_F04_F06",
+    "LGB_F04_F06",
+    "MLPS_F03_F06_F07",
+    "E_C_CAT_F04_F06__MLPS_F03_F07",
+    "E_A_CAT_F04_F06__MLP_S_F07_replace",
+    "E_B_CAT_07_F06__MLPS_F03_F07",
+    "E_B_XGBP_06_F04__MLPS_F03_F07",
+    "E_B_LGB_06_F06__MLPS_F03_F07",
+    "XGBP_06_F04",
+    "CAT_07_F06",
+    "LGB_06_F06",
+    "MLP_S_F07",
+    "ENS_ORIGINAL_XGBP_06",
+    "BLEND_CAT_07_F06__MLP_S_F07",
+    "BLEND_CAT_07_F06__MLP_S_F07_replace"
+  ],
+  "selected_ensembles": [
+    "E_C_CAT_F04_F06__MLPS_F03_F07",
+    "E_A_CAT_F04_F06__MLP_S_F07_replace",
+    "E_B_CAT_07_F06__MLPS_F03_F07",
+    "E_B_XGBP_06_F04__MLPS_F03_F07",
+    "E_B_LGB_06_F06__MLPS_F03_F07"
+  ],
+  "best_observed": "E_C_CAT_F04_F06__MLPS_F03_F07",
+  "third_order_interaction_identifiable": false,
+  "missing_factorial_configuration": "MLP_S F03+F06 (no autorizada)",
+  "independent_generalization_evaluation": false,
+  "weight_optimization": false,
+  "code_hashes": {
+    "10_Feature_engineering/soporte/analisis_combinacion_features.py": "e96ca9b8cdad0fdeaeee2b16ac4901cf6fcbbe1ac866542298b6285938374d96",
+    "10_Feature_engineering/soporte/blending_componentes.py": "df7d307fafad5577d62ca74e1b553c9d9d0b2fc77433b7047b25d451764b7284",
+    "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22"
+  },
+  "notebook_source_sha256": "071e870dd273b8d7a7eb40ef5632fc600e8669a344ffd1b2bd2129f1989a9287",
+  "artifact_hashes": {
+    "comparacion_general.csv": "4aa6a342e337c263da7b22aebc60318d77eb314896e368e0c7b34bedf4f94362",
+    "historiales_neuronales.csv": "6df0142c0c6fc82cb62394ab89b9116455d6ab95a5d23e9e8ec8f2be714e0937",
+    "metricas_advertencias.csv": "2c2dad23e5c260e094337591da45ef794fad0c747343bd0e31e25fab6374e481",
+    "metricas_contrastes_ensembles.csv": "d0e1a733164404c3608cfa09481d04a43e8df65177b9a2d603df8404c2b81ad2",
+    "metricas_contrastes_individuales.csv": "b09ab71763703ffa07aadc303c678e6c8a76824faa9832a412266ae85a1e6a25",
+    "metricas_deltas_por_fold.csv": "6d5921121e0d3b9139c539d031dfae29181a707d8f8975dfacb169136ebc5092",
+    "metricas_descomposicion_auc.csv": "06aa8fded4b50eb3d7654e66e306592914a81ac87d89b42dc45bbb8adc0737bb",
+    "metricas_entrenamiento.csv": "2db3b6f39297b9724ac3d587590619eebd15d7cc77098817157166afec4efbcc",
+    "metricas_incrementos_triple.csv": "18009fabefb56c371079fb6314b0b2a555b1904ec5931838f0c913ab03cebe8e",
+    "metricas_interacciones.csv": "36a61853fea60937ffbe69f756cec6aae3de020d189a441b3b7e1f08d52f3416",
+    "metricas_interacciones_por_fold.csv": "6d83943b1c6c5b968f7e851dbfe7efb053b84a7ab1ca9d0a7c3950dabaf971a8",
+    "metricas_pares_auc.csv": "f05a3f070c25076e2012fe9f02d4b2f3eb740004e487a0e0d0100ab50868cd6b",
+    "metricas_por_fold.csv": "30144ee21c7f723adee20a292de28c7d25d4918c52af434c017323fea15d4a6b",
+    "metricas_por_segmento.csv": "587dde60a2b50a42da12e7a7402653ce9f47d683aa5661526e3f44daab81a12b",
+    "metricas_ranking_individual.csv": "bfb3752602139acf7ebb6c091ee276305e910b167f779b2a36f5590de6b093bf",
+    "metricas_referencias_ensembles.csv": "ec5e5ae310d868fde4b3efed65690b83d910bbfc6449afb552971420c42a96ae",
+    "metricas_referencias_ensembles_por_fold.csv": "c71ff4e8ffe6a1e7ff931bc90e1b759c996cba5ab165c59c798519bdebf01bf2",
+    "predicciones_ensembles.csv": "d5231513dc164089bbca2093aed1fef364436afc52206dac7a803780b44810ad",
+    "graficos/01_individuales.png": "9a31ce48944e6b8ead7289d411f1345dd75cac41f886f69bde9ef96908a1efb7",
+    "graficos/02_deltas_folds.png": "a5afb92c70aed9a7378712df8db110c91d0488b1986bdd4f56bb3c58d974d1ad",
+    "graficos/03_interacciones.png": "fc0d971263b7f2d3338dfa4baea72d8d51661ab2d0bf5ca90fc7d08810085446",
+    "graficos/04_ensembles.png": "2f3687c1e0baa825731bab0ad0a7039ba269c6bd6ef3cfb41fa86f7a5a4f9277",
+    "graficos/05_convergencia.png": "0f190970a6dd13f662988d776af15debba827b93e43ace78ed5280c9dd8e8608",
+    "graficos/06_poblaciones.png": "ab04c0ad83a9f5daad08b27cb85a21cab103f213f90ae5988ad119cd663806e6",
+    "metricas_reproduccion.csv": "218ff5d13fa0befaabd51c77a8fc1ad7005f93a41c64abc3b786818def419f00"
+  },
+  "notebook_editorial_history": [
+    {
+      "reviewed_at_utc": "2026-11-30T22:15:33.112743+00:00",
+      "previous_source_sha256": "7ebbcdf95663ca166aa4f71759d28071f7405fff7bfbdd835bdd9fa8069a4666",
+      "new_source_sha256": "071e870dd273b8d7a7eb40ef5632fc600e8669a344ffd1b2bd2129f1989a9287",
+      "reason": "Cierre documental tras ejecuciÃ³n: estado, interpretaciÃ³n y salida del documento de conclusiones; las celdas experimentales y sus salidas numÃ©ricas se conservan. Sin reentrenamiento ni nuevos resultados."
+    }
+  ]
+}

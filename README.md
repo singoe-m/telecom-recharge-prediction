@@ -125,7 +125,9 @@ Las [conclusiones de diseño](10_Feature_engineering/02_conclusiones_diseno.md) 
 
 F04/F06 mejoraron consistentemente los tres boosters; en la red destacan F07 adición y F06. El mayor AUC CV del screening es **0.919823116**, obtenido por **85 % CAT_07 con F06 + 15 % MLP_S original**, frente al baseline global histórico **0.918987914**, con mejora en los cinco folds. Los modelos recargados reprodujeron las predicciones con diferencia máxima 0.0. Las [conclusiones del screening](10_Feature_engineering/03_conclusiones_screening.md) distinguen mejora individual, aporte al ensemble y cambios por población. El resultado es exploratorio y el baseline histórico continúa como referencia.
 
-El [notebook 03 de blending FE](10_Feature_engineering/notebooks/03_blending_componentes_fe.ipynb) completó 18 mezclas con ambos componentes mejorados, pesos 85/15 y cero entrenamientos. El máximo numérico es CAT_07 F06 + MLP_S F07 sustitución, AUC CV **0.919920824**. Se recomienda provisionalmente **CAT_07 F06 + MLP_S F07 adición**, AUC CV **0.919920717**, por su empate práctico, menores pérdidas y mejora sobre el screening en los cinco folds. La [interpretación](10_Feature_engineering/04_conclusiones_blending_componentes.md) conserva el ranking numérico, los contrastes poblacionales y la naturaleza exploratoria de la recomendación. La combinación de familias corresponde al notebook 04 y sigue pendiente de autorización; el baseline operativo permanece intacto.
+El [notebook 03 de blending FE](10_Feature_engineering/notebooks/03_blending_componentes_fe.ipynb) completó 18 mezclas con ambos componentes mejorados, pesos 85/15 y cero entrenamientos. El máximo numérico es CAT_07 F06 + MLP_S F07 sustitución, AUC CV **0.919920824**. Se recomienda provisionalmente **CAT_07 F06 + MLP_S F07 adición**, AUC CV **0.919920717**, por su empate práctico, menores pérdidas y mejora sobre el screening en los cinco folds. La [interpretación](10_Feature_engineering/04_conclusiones_blending_componentes.md) conserva el ranking numérico, los contrastes poblacionales y la naturaleza exploratoria de la recomendación. La combinación de familias se evaluó después en el notebook 04; el baseline operativo permanece intacto.
+
+El [notebook 04 de combinación](10_Feature_engineering/notebooks/04_combinacion_features.ipynb) completó seis configuraciones, 45 ajustes y 33 ensembles 85/15. CAT F04+F06 lidera individualmente (**0.919797243**); su mezcla con MLP F03+F07 alcanza **0.919998464**, apenas +0.000077747 y tres folds frente al provisional. Se conserva la referencia experimental anterior y se retienen dos candidatas con F03+F07. Las [conclusiones](10_Feature_engineering/05_conclusiones_combinacion_features.md) recomiendan omitir por ahora la ablación y discutir una reoptimización acotada. No se inició otra etapa.
 
 ## Estructura del proyecto
 
@@ -170,12 +172,13 @@ desafio-kaggle/
 │   ├── 00_resultados/                 # Boosters, offsets internos, redes y OOF
 │   └── 02_conclusiones.md
 ├── 10_Feature_engineering/
-│   ├── notebooks/                     # 01 diseño; 02 screening; 03 blending FE completado
+│   ├── notebooks/                     # 01 diseño; 02 screening; 03 blending; 04 combinaciones
 │   ├── soporte/                       # Transformaciones, entrenamiento y análisis
 │   ├── 00_resultados/                 # Diseño, modelos, OOF, métricas y gráficos
 │   ├── 02_conclusiones_diseno.md
 │   ├── 03_conclusiones_screening.md
-│   └── 04_conclusiones_blending_componentes.md
+│   ├── 04_conclusiones_blending_componentes.md
+│   └── 05_conclusiones_combinacion_features.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -249,11 +252,11 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 - **Modelamiento básico:** referencia constante, regresión logística y árbol pequeño, con evaluación comparable y revisión de estabilidad. [Notebook y resultados](04_Modelamiento_basico/01_modelamiento_basico.ipynb).
 - **Diagnóstico OOF:** discriminación por segmento, pérdidas probabilísticas y comparación dentro y entre grupos. [Índice](05_Evaluacion_errores_SUB_001/README.md).
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
-- **Feature engineering, screening completado:** siete familias independientes, dos modalidades neuronales de F07 y 29 configuraciones sobre desarrollo; combinaciones todavía pendientes. [Diseño](10_Feature_engineering/02_conclusiones_diseno.md) y [screening](10_Feature_engineering/03_conclusiones_screening.md).
+- **Feature engineering, combinación completada:** diseño, screening de 29 configuraciones, blending de 18 mezclas y seis combinaciones con 33 ensembles adicionales. [Conclusiones de combinaciones](10_Feature_engineering/05_conclusiones_combinacion_features.md).
 
 ## Continuidad de la próxima sesión
 
-La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening y blending de componentes FE. La siguiente sesión decidirá las combinaciones de familias del notebook 04, usando provisionalmente **CAT_07 F06 + MLP_S F07 adición, 85/15** como referencia de comparación. No se combinaron familias ni se reoptimizaron parámetros o pesos. El baseline **85 % XGBP_06 + 15 % MLP_S original** se mantiene como referencia histórica y operativa; SUB_003 permanece intacta y sus datos de test no se incorporaron a estos experimentos.
+La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening, blending de componentes FE y combinación de familias. El máximo nuevo, **CAT F04+F06 + MLP F03+F07, 85/15**, obtiene AUC CV **0.919998464**, con mejora pequeña y tres folds frente a **CAT F06 + MLP F07 adición (0.919920717)**, que se conserva como referencia experimental. Se recomienda omitir por ahora la ablación y discutir reoptimización selectiva; no se ha iniciado. El baseline operativo **85 % XGBP_06 + 15 % MLP_S original** y SUB_003 permanecen intactos.
 
 El notebook 04 de la fase 08 confirmó la continuidad de **XGBoost 85/15** tras comparar los tres boosters con los mismos pesos neuronales. Se cerró el blending acotado sin sustituir el baseline ni abrir más rejillas. El aprendizaje residual posterior se evaluó en la fase 09 y tampoco justificó sustituirlo.
 

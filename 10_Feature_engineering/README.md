@@ -1,6 +1,6 @@
 # Fase 10 — Feature engineering
 
-**Estado: diseño, screening y blending FE completados y revisados.** El notebook 01 utiliza exclusivamente desarrollo para diagnóstico; el 02 evaluó familias por separado y el 03 combinó componentes FE mediante OOF congeladas, sin entrenamientos adicionales. No se consultaron conjuntos reservados. La combinación de familias corresponde al notebook 04 y continúa pendiente de autorización.
+**Estado: diseño, screening, blending FE y combinación de familias completados y revisados.** El notebook 01 utiliza exclusivamente desarrollo para diagnóstico; el 02 evaluó familias por separado y el 03 combinó componentes FE mediante OOF congeladas. El notebook 04 completó seis configuraciones cerradas y 33 ensembles; se recomienda omitir por ahora la ablación. No se consultaron conjuntos reservados. El notebook 05 de ablación sigue pendiente de autorización.
 
 El [notebook 01 ejecutado](notebooks/01_diseno_features.ipynb) presenta catálogo, controles, distribuciones completas, asociación descriptiva con RECARGA y comportamiento por las poblaciones históricas. Las [conclusiones únicas del diseño](02_conclusiones_diseno.md) distinguen observaciones, inferencias e hipótesis. La ejecución fijada es [FE_DISENO_20261130_182802_035968](00_resultados/FE_DISENO_20261130_182802_035968/), del 30/11/2026 a las 13:28, hora de Lima.
 
@@ -115,8 +115,8 @@ Se utilizó el entorno existente, sin instalaciones ni cambios en requirements. 
 
 1. **Notebook 02, completado:** screening incremental de F01–F07 sobre XGBP_06, CAT_07, LGB_06 y MLP_S, conservando sus hiperparámetros. Las 28 combinaciones iniciales se ampliaron, con autorización, a 29 al incluir F07 sustitución únicamente en la red.
 2. **Notebook 03, completado y revisado:** blending de seis boosters FE con tres variantes neuronales; 18 candidatas con pesos 85/15 y cero entrenamientos.
-3. **Notebook 04, pendiente de autorización:** combinación de familias prometedoras para cada modelo.
-4. **Notebook 05, pendiente:** ablación y eliminación de redundancias que hayan resultado perjudiciales.
+3. **Notebook 04, completado y revisado:** seis combinaciones autorizadas, 45 ajustes y 33 ensembles OOF con pesos fijos.
+4. **Notebook 05, no iniciado:** se recomienda omitir por ahora la ablación por bajo valor incremental esperado; requiere una decisión posterior.
 5. **Notebook 06, pendiente:** comparación de finalistas y aporte individual y al ensemble.
 6. **Fase 11:** reoptimización selectiva de hiperparámetros y ponderaciones.
 
@@ -200,4 +200,37 @@ Además de las candidatas, se utilizan las cuatro esquinas por pareja para medir
 
 Se persisten métricas por fold y agregadas, deltas frente a las tres referencias, interacciones, OOF, diagnósticos de finalistas y cinco gráficos: AUC, delta local e interacción en heatmaps, deltas por fold y comparación de AUC/pérdidas. Los finalistas descriptivos son los tres primeros y el mejor por algoritmo original, sin duplicados. Sus correlaciones de probabilidades/residuos no se interpretan automáticamente como complementariedad útil. La tolerancia ±0.00001 de interacción es descriptiva, no una prueba de significación ni causalidad.
 
-Para revisar: abrir el notebook 03 con la venv existente. Por defecto recupera la ejecución íntegra y verifica sus resultados; no recalcula las mezclas en otra carpeta. Se conservan `configuraciones.json`, `comparacion_general.csv`, `metricas_*.csv`, `predicciones_oof.csv`, cinco gráficos y `manifiesto.json`. Las OOF permanecen excluidas de Git. El notebook 04 no se creó ni ejecutó y el baseline operativo no se modificó.
+Para revisar: abrir el notebook 03 con la venv existente. Por defecto recupera la ejecución íntegra y verifica sus resultados; no recalcula las mezclas en otra carpeta. Se conservan `configuraciones.json`, `comparacion_general.csv`, `metricas_*.csv`, `predicciones_oof.csv`, cinco gráficos y `manifiesto.json`. Las OOF permanecen excluidas de Git. Esa intervención terminó antes de preparar el notebook 04 y no modificó el baseline operativo.
+
+## Notebook 04 — combinación de familias, ejecutado y revisado
+
+El [notebook 04 ejecutado](notebooks/04_combinacion_features.ipynb) y sus [conclusiones revisadas](05_conclusiones_combinacion_features.md) corresponden a `FE_COMBINACION_20261130_215335_671010`, iniciada el 30/11/2026 a las 16:53, hora de Lima. Se completaron 45 ajustes y 33 mezclas; la invocación de entrenamiento registró 546.6 segundos. `soporte/combinacion_features.py` reutiliza el ajuste histórico; `soporte/analisis_combinacion_features.py` calcula comparaciones, interacciones y recargas. Los 30 modelos externos reprodujeron exactamente sus OOF. La revisión confirmó hashes y métricas desde las predicciones persistidas, sin repetir ajustes.
+
+CAT F04+F06 lidera individualmente (AUC CV **0.919797243**), con mejora de solo +0.000047632 y tres folds frente a CAT F06. Las tres redes nuevas mejoran F07 individual en los cinco folds. El triple neuronal apenas supera a F06+F07 por 0.000001861; F03+F07 produce el mejor ensemble pese a su menor AUC individual.
+
+El máximo nuevo **CAT F04+F06 + MLP F03+F07** alcanza **0.919998464**, Log Loss **0.258074779** y Brier **0.074071390**. Mejora +0.000077747 y tres folds frente al provisional. La alternativa **CAT F06 + MLP F03+F07** alcanza 0.919962760, con menores pérdidas y mejora en cuatro folds. Se conserva **CAT F06 + MLP F07 adición** como referencia experimental, reteniendo esas dos candidatas. Se recomienda omitir por ahora la ablación y discutir reoptimización selectiva; ninguna etapa posterior se inicia. La selección sigue siendo exploratoria sobre desarrollo reutilizado.
+
+| Configuración | Familias | Predictores |
+|---|---|---:|
+| XGBP_F04_F06 | F04 + F06 | 23 |
+| CAT_F04_F06 | F04 + F06 | 23 |
+| LGB_F04_F06 | F04 + F06 | 23 |
+| MLPS_F06_F07 | F06 + F07 adición | 25 |
+| MLPS_F03_F07 | F03 + F07 adición | 28 |
+| MLPS_F03_F06_F07 | F03 + F06 + F07 adición | 33 |
+
+Se mantienen las 14 originales, fórmulas aprobadas, parámetros, semillas, cinco folds y subdivisiones internas. Las características se construyen antes de float32. Los índices, etiquetas e ID se verifican contra las OOF históricas; el metadato fold queda excluido de los predictores. Solo se usa `00_data/split_80_20/train.csv` como fuente de observaciones. Las redes seleccionan nuevas épocas mediante BCE interna, reinician pesos y reajustan el preprocesador sobre todo el entrenamiento externo. No se usan las OOF para early stopping.
+
+Presupuesto cerrado: **15 ajustes externos de boosters, 15 selectores neuronales y 15 reajustes neuronales**, en total 45 ajustes. CUDA existente para XGBoost/MLP y CPU para CatBoost/LightGBM. Sin instalaciones, compilaciones, benchmarks, hiperparámetros nuevos o entrenamientos de referencias. Los comprobantes por fold y selector permiten recuperar resultados verificados y completar trabajos pendientes.
+
+Las **33 mezclas** conservan 85/15: grupo A, tres boosters nuevos con F07 adición/sustitución históricas (6); grupo B, tres redes nuevas con los seis boosters FE históricos (18); grupo C, tres boosters nuevos con tres redes nuevas (9). No hay mezclas de múltiples boosters. Se comparan con el global original, el provisional **0.919920716528**, el máximo numérico anterior y referencias equivalentes que mantienen un componente fijo. Los contrastes locales de C reutilizan las mezclas A/B; no agregan otras candidatas.
+
+Cada modelo se compara con su versión original, todas sus familias individuales y la mejor representación histórica del mismo modelo. Los rankings individual/ensemble se mantienen separados. Los cinco contrastes de dos familias usan la diferencia de diferencias en AUC, con tolerancia descriptiva ±0.00001. Para el triple se calculan tres incrementos solicitados: **no se entrena F03+F06 ni se identifica interacción de tercer orden**. Los términos no son causales ni pruebas estadísticas.
+
+La ejecución guardó `00_resultados/FE_COMBINACION_20261130_215335_671010/` con configuración y esquemas, parámetros históricos, índices, modelos y transformadores, comprobantes, historiales, OOF individuales y de ensembles, métricas/contrastes por fold, interacciones, diagnósticos, seis gráficos y manifiestos. Los modelos, OOF y arrays permanecen locales; se versionan tablas agregadas y procedencia. El costo cero de una referencia reutilizada no implica costo histórico nulo.
+
+Los diagnósticos cubren las poblaciones históricas, sus seis intersecciones, pico/no pico, descomposición del AUC y convergencia. Se seleccionan para diagnóstico los máximos nuevos por modelo, tres ensembles líderes y el mejor por algoritmo, sin duplicados. Una mejora local no prueba ganancia global o utilidad incremental. Posibles ablaciones solo se propondrán tras revisar resultados, sin ejecutarlas.
+
+Para revisar: abrir el notebook 04 con la venv existente. Las salidas guardadas incluyen la interpretación; la ejecución existente se recupera y verifica por defecto. `RUN_ID=None` y `CREAR_NUEVA_EJECUCION=False` crean la primera ejecución o recuperan/reanudan la más reciente. Un RUN_ID fija una ejecución específica; cambiar fuentes o método provoca un error de integridad. Si el entrenamiento terminó pero falta el análisis o la auditoría, se completan esas etapas sin repetir ajustes. La primera ejecución verifica recarga de los 30 modelos externos, scalers, muestras elegibles, épocas y fórmulas de las 33 mezclas; las siguientes recuperan los resultados íntegros.
+
+La revisión completó el documento de conclusiones 05 y la sección 8 del notebook. Las modificaciones editoriales están registradas en el manifiesto de análisis, sin alterar las métricas ni los artefactos experimentales. **No se ejecuta el notebook 05, no se optimizan pesos, no hay submissions ni commit/push automáticos.**
