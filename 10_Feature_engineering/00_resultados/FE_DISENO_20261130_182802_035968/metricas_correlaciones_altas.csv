@@ -1,0 +1,13 @@
+variable_a,variable_b,spearman,lectura
+RECARGA_ANTERIOR,LOG1P_RECARGA_ANTERIOR,1,Asociación marginal alta; no implica exclusión automática
+ANTIG,LOG1P_ANTIG,1,Asociación marginal alta; no implica exclusión automática
+SEGUNDOS_TRAFICO_ACTUAL,LOG1P_SEGUNDOS_TRAFICO_ACTUAL,1,Asociación marginal alta; no implica exclusión automática
+SEGUNDOS_TRAFICO_ANTERIOR,LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,1,Asociación marginal alta; no implica exclusión automática
+MB_TRAFICO_ACTUAL,LOG1P_MB_TRAFICO_ACTUAL,1,Asociación marginal alta; no implica exclusión automática
+MB_TRAFICO_ANTERIOR,LOG1P_MB_TRAFICO_ANTERIOR,1,Asociación marginal alta; no implica exclusión automática
+ES_PICO_LLAMADAS_ANTERIORES,MB_ACTIVACION,0.97108347781349647,Asociación marginal alta; no implica exclusión automática
+ES_PICO_LLAMADAS_ANTERIORES,NUEVO_X_RECARGA_ANTERIOR_CERO,0.96755040602274911,Asociación marginal alta; no implica exclusión automática
+ES_PICO_LLAMADAS_ANTERIORES,NUEVO_X_MB_TRAFICO_ANTERIOR_CERO,0.9948809661046164,Asociación marginal alta; no implica exclusión automática
+MB_ACTIVACION,NUEVO_X_MB_TRAFICO_ANTERIOR_CERO,0.96964966279003106,Asociación marginal alta; no implica exclusión automática
+ES_NUEVO,NUEVO_X_RECARGA_ANTERIOR_CERO,0.97460083926422403,Asociación marginal alta; no implica exclusión automática
+NUEVO_X_RECARGA_ANTERIOR_CERO,NUEVO_X_MB_TRAFICO_ANTERIOR_CERO,0.96803089919869811,Asociación marginal alta; no implica exclusión automática

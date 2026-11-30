@@ -1,6 +1,8 @@
 # 99 — Submissions y evidencia operativa
 
-Existen dos envíos verificados: [SUB_001](SUB_001/) con puntaje público **0.884** (identificador **58791609**) y [SUB_002](SUB_002/README.md) con **0.919** (identificador **58858044**). Ambos tienen estado **COMPLETE**.
+Existen tres envíos verificados: [SUB_001](SUB_001/) con puntaje público **0.884** (identificador **58791609**), [SUB_002](SUB_002/README.md) con **0.919** (identificador **58858044**) y [SUB_003](SUB_003/README.md) con **0.919** (identificador **59169638**). Los tres tienen estado **COMPLETE**.
+
+[SUB_003](SUB_003/README.md) utiliza el ensemble horizontal **85 % XGBP_06 + 15 % MLP_S** para la tercera entrega. En test local obtuvo AUC **0.924152712**, frente a **0.923900695** de SUB_002, con menores log loss y Brier. Su CSV de 62 702 filas se envió una sola vez el 30/11/2026 a las 13:04, hora de Lima, y obtuvo **0.919** público: igual al valor mostrado para SUB_002, sin establecer igualdad antes del redondeo. La evaluación local reutiliza el test y no constituye validación independiente.
 
 [SUB_002](SUB_002/README.md) se envió una sola vez y obtuvo una mejora de **0.035** frente al puntaje público de SUB_001. Se evaluaron una vez los tres finalistas sobre el test local: XGBP_06 obtuvo AUC **0.923901**, LGB_06 **0.923564** y CAT_07 **0.923276**. Se seleccionó XGBP_06 por mayor AUC, se reentrenó con las 146 304 filas etiquetadas y se preparó un [CSV de 62 702 probabilidades](SUB_002/SUB_002.csv), reproducido desde el modelo persistido con diferencia máxima 0.0.
 

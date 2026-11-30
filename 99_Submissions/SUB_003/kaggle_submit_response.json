@@ -1,0 +1,17 @@
+{
+  "arguments": [
+    "competitions",
+    "submit",
+    "desafio-de-programacion-2026-2",
+    "-f",
+    "C:\\Proyectos\\diplomado\\desafio-kaggle\\99_Submissions\\SUB_003\\SUB_003.csv",
+    "-m",
+    "SUB_003 - XGBP_06 85% + MLP_S 15% - horizontal blending",
+    "--wait",
+    "20"
+  ],
+  "returncode": 0,
+  "stdout": "Submission ref: 59169638\n9 submissions remaining today.\nSubmission status: PENDING...\nSubmission status: PENDING...\nSubmission scored. Public score: 0.919\nSuccessfully submitted to Desaf�o de Programaci�n 2026-2",
+  "stderr": "\n  0%|          | 0.00/1.64M [00:00<?, ?B/s]\n  1%|          | 16.0k/1.64M [00:00<00:29, 57.5kB/s]\n 11%|#1        | 192k/1.64M [00:00<00:02, 616kB/s]  \n 32%|###2      | 544k/1.64M [00:00<00:01, 814kB/s]\n 38%|###8      | 640k/1.64M [00:01<00:01, 551kB/s]\n 46%|####5     | 768k/1.64M [00:01<00:01, 661kB/s]\n 51%|#####1    | 864k/1.64M [00:01<00:01, 599kB/s]\n100%|##########| 1.64M/1.64M [00:02<00:00, 766kB/s]\n",
+  "checked_at_utc": "2026-11-30T18:04:45.335439+00:00"
+}

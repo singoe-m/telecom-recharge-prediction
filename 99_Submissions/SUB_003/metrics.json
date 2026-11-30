@@ -1,0 +1,26 @@
+{
+  "test_rows": 29261,
+  "positive_count": 22879,
+  "negative_count": 6382,
+  "results": {
+    "SUB_002_XGBP_06": {
+      "auc": 0.9239006951796015,
+      "log_loss": 0.2529156264924771,
+      "brier": 0.07274386123975186
+    },
+    "MLP_S": {
+      "auc": 0.9193659279194871,
+      "log_loss": 0.26373369034548594,
+      "brier": 0.07554425106483152
+    },
+    "SUB_003_85_15": {
+      "auc": 0.9241527124926527,
+      "log_loss": 0.2528798403672685,
+      "brier": 0.07264907166791286
+    }
+  },
+  "delta_auc_vs_SUB_002": 0.00025201731305124486,
+  "accepted_for_SUB_003": true,
+  "independent_final_evaluation": false,
+  "test_evaluation_count": 1
+}

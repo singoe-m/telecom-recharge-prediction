@@ -1,0 +1,6 @@
+modelo,auc_cv_media,origen
+XGBP_06,0.9187227412638761,fases 07 y 08; coincidencia verificada
+CAT_07,0.91855948550962707,fases 07 y 08; coincidencia verificada
+LGB_06,0.91836144350953464,fases 07 y 08; coincidencia verificada
+MLP_S,0.91331511706406343,"fase 08, benchmark congelado"
+HORIZONTAL_85_15,0.91898791368632815,"fase 08, ponderaciones congeladas"

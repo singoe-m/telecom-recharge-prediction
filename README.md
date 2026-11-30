@@ -16,7 +16,9 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación y optimización de modelos, benchmark MLP, blending y una evaluación anidada de boosting neuronal residual.
 3. **Competir por el mejor resultado:** optimización inicial completada y SUB_002 enviada y verificada con XGBP_06, seleccionado entre los tres finalistas.
 
-Hay dos submissions verificadas. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
+Hay tres submissions verificadas. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
+
+Se envió [SUB_003](99_Submissions/SUB_003/README.md), ensemble horizontal **85 % XGBP_06 + 15 % MLP_S**, para la tercera entrega: AUC local **0.924152712**, frente a **0.923900695** de SUB_002, con menores log loss y Brier. Kaggle confirmó **COMPLETE**, referencia **59169638** y puntaje público **0.919**, igual al valor mostrado para SUB_002. Se realizó un único envío el 30/11/2026 a las 13:04, hora de Lima. El test se reutilizó para esta decisión; no se establece una mejora pública a partir del puntaje redondeado.
 
 ## Resultados del baseline
 
@@ -115,6 +117,12 @@ El mejor residual, RES_MLP_M con eta de inferencia 0.25, obtuvo AUC CV **0.91873
 
 Se conserva **XGBP_06 + MLP_S horizontal 85/15 como baseline para feature engineering** y se cierra la exploración arquitectónica sin abrir variantes nuevas. El [notebook ejecutado](09_Boosting_neuronal/notebooks/01_benchmark_boosting_residual.ipynb) y las [conclusiones](09_Boosting_neuronal/02_conclusiones.md) documentan el resultado negativo, las intensidades de corrección, las poblaciones y sus límites. No se usó el holdout local ni el test de Kaggle, ni se realizó otra submission.
 
+## Feature engineering: diseño y diagnóstico
+
+La [fase 10](10_Feature_engineering/README.md) implementó siete familias de representaciones e interacciones de los 14 predictores: **38 características nuevas**, para un total de **52** en adición o **46** con sustitución de las seis originales por log1p. El [notebook ejecutado](10_Feature_engineering/notebooks/01_diseno_features.ipynb) diagnosticó exclusivamente las 117 043 filas de desarrollo; pasaron 19 controles agrupados, incluidas las frecuencias históricas de edad 80 y llamadas anteriores. No se entrenaron modelos ni se accedió al holdout o al test de Kaggle.
+
+Las [conclusiones de diseño](10_Feature_engineering/02_conclusiones_diseno.md) documentan heterogeneidad por antigüedad, colas, redundancias y limitaciones de las anomalías. Las asociaciones no demuestran utilidad incremental. El baseline experimental sigue siendo el horizontal **85/15**, AUC CV **0.918987914**. Se detuvo el trabajo antes del screening: el notebook 02 y la reoptimización posterior requieren una nueva autorización.
+
 ## Estructura del proyecto
 
 ```text
@@ -157,9 +165,15 @@ desafio-kaggle/
 │   ├── soporte/                       # Entrenamiento, inferencia y análisis anidado
 │   ├── 00_resultados/                 # Boosters, offsets internos, redes y OOF
 │   └── 02_conclusiones.md
+├── 10_Feature_engineering/
+│   ├── notebooks/01_diseno_features.ipynb
+│   ├── soporte/                       # Transformaciones, controles y diagnóstico
+│   ├── 00_resultados/                 # Catálogo, esquemas, tablas y gráficos
+│   └── 02_conclusiones_diseno.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
-│   └── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
+│   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
+│   └── SUB_003/                       # Horizontal 85/15 enviado: puntaje público 0.919
 ├── scripts/                          # Preparación de Git y verificación sin entrenar
 ├── .gitignore
 ├── .gitattributes
@@ -169,7 +183,7 @@ desafio-kaggle/
 
 ## Convención de nombres y referencias
 
-Las carpetas de fases conservan su secuencia (`01_` a `09_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 09 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
+Las carpetas de fases conservan su secuencia (`01_` a `10_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 10 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
 
 Las submissions se organizan en `99_Submissions/SUB_XXX`; modelos, CSV y metadatos conservan sus nombres de función para mantener estables los identificadores de artefactos. Los registros originales de SUB_001 y las versiones anteriores a la reparación de referencias se conservan en `99_Submissions/SUB_001/00_historial/20261124_nomenclatura`. Los manifiestos actuales registran la migración y las huellas vigentes sin cambiar modelos, datos ni resultados.
 
@@ -229,12 +243,13 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 - **Modelamiento básico:** referencia constante, regresión logística y árbol pequeño, con evaluación comparable y revisión de estabilidad. [Notebook y resultados](04_Modelamiento_basico/01_modelamiento_basico.ipynb).
 - **Diagnóstico OOF:** discriminación por segmento, pérdidas probabilísticas y comparación dentro y entre grupos. [Índice](05_Evaluacion_errores_SUB_001/README.md).
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
+- **Feature engineering, diseño completado:** siete familias independientes, dos modalidades de F07 y diagnóstico sobre desarrollo; screening todavía pendiente. [Conclusiones](10_Feature_engineering/02_conclusiones_diseno.md).
 
 ## Continuidad de la próxima sesión
 
-La fase 09 cierra la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La siguiente fase será **feature engineering**, conservando el baseline **XGBoost 85/15** y sus referencias originales. No se ejecutaron nuevas variantes para intentar mejorar el resultado negativo ni se preparó otra submission.
+La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó el diseño y diagnóstico de características. La próxima sesión revisará esos resultados antes de autorizar el **screening incremental**, conservando el baseline **85 % XGBP_06 + 15 % MLP_S** y sus referencias originales. No se inició el notebook 02. La operación posterior SUB_003 se documenta por separado, sin incorporar sus datos de test al diseño de características.
 
-El notebook 04 confirma la continuidad de **XGBoost 85/15** tras comparar los tres boosters con los mismos pesos neuronales. Se cierra el blending acotado sin sustituir el baseline ni abrir más rejillas. El aprendizaje residual neuronal requiere otra fase con objetivos y validación propios; todavía no se implementó.
+El notebook 04 de la fase 08 confirmó la continuidad de **XGBoost 85/15** tras comparar los tres boosters con los mismos pesos neuronales. Se cerró el blending acotado sin sustituir el baseline ni abrir más rejillas. El aprendizaje residual posterior se evaluó en la fase 09 y tampoco justificó sustituirlo.
 
 La búsqueda de ponderaciones del notebook 03 propone **85 % XGBP_06 + 15 % MLP_S** como candidata al siguiente baseline experimental, dentro de una meseta competitiva de 15–21 %. El máximo del 17 % apenas mejora su AUC y tiene pérdidas mayores. Se recomienda congelar la candidata y detener el refinamiento sobre estas OOF; 90/10 conserva menores pérdidas y sirve de referencia para una validación posterior. Ninguna ponderación se validó de forma independiente ni se envió a Kaggle en esta fase.
 

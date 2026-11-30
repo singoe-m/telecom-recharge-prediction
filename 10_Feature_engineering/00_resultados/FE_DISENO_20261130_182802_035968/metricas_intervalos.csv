@@ -1,0 +1,307 @@
+nombre,familia,orden,intervalo,metodo,n,positivos,negativos,tasa_recarga,minimo,maximo,media
+EDAD,F00,0,"positivo: (17.999, 33.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",12539,9755,2784,0.77797272509769522,18,33,31.390063003429301
+EDAD,F00,1,"positivo: (33.0, 37.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11863,9229,2634,0.77796510157632981,34,37,35.444659866812778
+EDAD,F00,2,"positivo: (37.0, 41.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10862,8413,2449,0.77453507641318353,38,41,39.496961885472288
+EDAD,F00,3,"positivo: (41.0, 46.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",12500,9823,2677,0.78583999999999998,42,46,43.972479999999997
+EDAD,F00,4,"positivo: (46.0, 51.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10966,8845,2121,0.80658398686850263,47,51,48.886284880539847
+EDAD,F00,5,"positivo: (51.0, 59.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",12474,10051,2423,0.80575597242263908,52,59,55.2312810646144
+EDAD,F00,6,"positivo: (59.0, 80.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",45839,35397,10442,0.77220270948319114,60,80,76.837605532406897
+LINEAS_POST,F00,0,valor=1,valor discreto,58871,46008,12863,0.78150532520256155,1,1,1
+LINEAS_POST,F00,1,valor=2,valor discreto,29043,22665,6378,0.78039458733601896,2,2,2
+LINEAS_POST,F00,2,valor=3,valor discreto,29129,22840,6289,0.78409832126059942,3,3,3
+LINEAS_PRE,F00,0,valor=1,valor discreto,39115,30534,8581,0.78062124504665731,1,1,1
+LINEAS_PRE,F00,1,valor=2,valor discreto,39078,30521,8557,0.78102768821331692,2,2,2
+LINEAS_PRE,F00,2,valor=3,valor discreto,38850,30458,8392,0.78398970398970402,3,3,3
+RECARGA_ANTERIOR,F00,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",73065,62242,10823,0.85187162115924175,0,0,0
+RECARGA_ANTERIOR,F00,1,"positivo: (0.589, 7.37]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",15545,9660,5885,0.62142167899646183,0.58999999999999997,7.3700000000000001,6.5129128337085875
+RECARGA_ANTERIOR,F00,2,"positivo: (7.37, 18.39]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5576,3860,1716,0.69225251076040173,10.76,18.390000000000001,18.079840387374464
+RECARGA_ANTERIOR,F00,3,"positivo: (18.39, 19.24]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",14888,9754,5134,0.65515851692638372,19.239999999999998,19.239999999999998,19.239999999999998
+RECARGA_ANTERIOR,F00,4,"positivo: (19.24, 23.47]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3577,2611,966,0.72994129158512722,23.469999999999999,23.469999999999999,23.470000000000002
+RECARGA_ANTERIOR,F00,5,"positivo: (23.47, 129.41]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",4392,3386,1006,0.77094717668488155,26.859999999999999,129.41,42.343989071038251
+ANTIG,F00,0,"positivo: (1.999, 3.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",52602,49526,3076,0.94152313600243331,2,3,2.3603285046195963
+ANTIG,F00,1,"positivo: (3.0, 5.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",9491,4209,5282,0.44347276367084604,4,5,4.4347276367084607
+ANTIG,F00,2,"positivo: (5.0, 8.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10339,5276,5063,0.51030080278556922,6,8,6.8988296740497148
+ANTIG,F00,3,"positivo: (8.0, 13.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10393,6307,4086,0.60685076493793899,9,13,10.834022900028865
+ANTIG,F00,4,"positivo: (13.0, 22.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11398,7672,3726,0.67310054395507979,14,22,17.468503246183541
+ANTIG,F00,5,"positivo: (22.0, 42.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11522,8859,2663,0.76887693108835276,23,42,31.071254990453046
+ANTIG,F00,6,"positivo: (42.0, 129.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11298,9664,1634,0.85537263232430516,43,129,62.93928128872367
+SEGUNDOS_TRAFICO_ACTUAL,F00,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",9103,822,8281,0.090299901131495108,0,0,0
+SEGUNDOS_TRAFICO_ACTUAL,F00,1,"positivo: (0.999, 308.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10804,8545,2259,0.79091077378748609,1,308,107.40049981488337
+SEGUNDOS_TRAFICO_ACTUAL,F00,2,"positivo: (308.0, 1522.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10786,8947,1839,0.82950120526608562,309,1522,811.15826070832566
+SEGUNDOS_TRAFICO_ACTUAL,F00,3,"positivo: (1522.0, 3962.7]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10792,8724,2068,0.80837657524091922,1523,3962,2657.3727761304672
+SEGUNDOS_TRAFICO_ACTUAL,F00,4,"positivo: (3962.7, 7501.2]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,8664,2130,0.80266814897165095,3963,7500,5648.0392810820822
+SEGUNDOS_TRAFICO_ACTUAL,F00,5,"positivo: (7501.2, 12044.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10798,8819,1979,0.81672531950361182,7502,12044,9683.3923874791635
+SEGUNDOS_TRAFICO_ACTUAL,F00,6,"positivo: (12044.0, 17990.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10792,8987,1805,0.83274647887323938,12045,17990,14858.1283358043
+SEGUNDOS_TRAFICO_ACTUAL,F00,7,"positivo: (17990.0, 26163.3]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10792,9180,1612,0.85063009636767972,17992,26163,21836.346460340992
+SEGUNDOS_TRAFICO_ACTUAL,F00,8,"positivo: (26163.3, 38337.6]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9371,1423,0.86816750046322033,26164,38337,31790.135538261999
+SEGUNDOS_TRAFICO_ACTUAL,F00,9,"positivo: (38337.6, 61957.1]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9603,1191,0.88966092273485264,38340,61957,48494.925143598295
+SEGUNDOS_TRAFICO_ACTUAL,F00,10,"positivo: (61957.1, 1937478.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9851,943,0.91263664999073557,61958,1937478,111719.4903650176
+SEGUNDOS_TRAFICO_ANTERIOR,F00,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",6498,517,5981,0.079562942443828874,0,0,0
+SEGUNDOS_TRAFICO_ANTERIOR,F00,1,"positivo: (0.999, 3144.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11057,6253,4804,0.56552410237858375,1,3144,935.00126616622958
+SEGUNDOS_TRAFICO_ANTERIOR,F00,2,"positivo: (3144.0, 11011.6]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11052,7759,3293,0.70204487875497645,3145,11010,6860.3203944987335
+SEGUNDOS_TRAFICO_ANTERIOR,F00,3,"positivo: (11011.6, 21600.4]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11055,8109,2946,0.73351424694708278,11012,21600,15989.683401175938
+SEGUNDOS_TRAFICO_ANTERIOR,F00,4,"positivo: (21600.4, 28938.673]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",54923,51822,3101,0.943539136609435,21602,28938.672875417313,28543.774070834028
+SEGUNDOS_TRAFICO_ANTERIOR,F00,5,"positivo: (28938.673, 29435.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",349,251,98,0.71919770773638969,28939,29434,29194.22636103152
+SEGUNDOS_TRAFICO_ANTERIOR,F00,6,"positivo: (29435.0, 53205.2]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11054,8308,2746,0.75158313732585491,29439,53204,39775.994481635607
+SEGUNDOS_TRAFICO_ANTERIOR,F00,7,"positivo: (53205.2, 2040208.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11055,8494,2561,0.7683401175938489,53206,2040208,101159.06603346902
+MB_TRAFICO_ACTUAL,F00,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",13078,2144,10934,0.1639394402813886,0,0,0
+MB_TRAFICO_ACTUAL,F00,1,"positivo: (-4.300000000000007e-05, 1035.748]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,7750,2647,0.74540732903722229,0.00095703100000000001,1035.5839840000001,378.36174130604235
+MB_TRAFICO_ACTUAL,F00,2,"positivo: (1035.748, 2888.042]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,8558,1838,0.82320123124278566,1035.9951169999999,2887.805664,1917.8672537158523
+MB_TRAFICO_ACTUAL,F00,3,"positivo: (2888.042, 5208.36]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,8789,1608,0.84534000192363179,2888.100586,5208.2802730000003,4017.0901926727902
+MB_TRAFICO_ACTUAL,F00,4,"positivo: (5208.36, 8106.402]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,8857,1539,0.8519622931896883,5208.6806640000004,8106.3636619999997,6597.8269721693923
+MB_TRAFICO_ACTUAL,F00,5,"positivo: (8106.402, 11880.052]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,8962,1435,0.8619794171395595,8106.4267579999996,11880.05176,9910.2933654387816
+MB_TRAFICO_ACTUAL,F00,6,"positivo: (11880.052, 16698.108]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,8993,1403,0.86504424778761058,11880.992190000001,16697.465820000001,14193.952095592536
+MB_TRAFICO_ACTUAL,F00,7,"positivo: (16698.108, 23282.086]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,9134,1262,0.87860715659869182,16699.070309999999,23280.706050000001,19805.673082983842
+MB_TRAFICO_ACTUAL,F00,8,"positivo: (23282.086, 32902.485]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,9258,1139,0.89044916802923924,23282.430660000002,32902.164060000003,27735.882017005868
+MB_TRAFICO_ACTUAL,F00,9,"positivo: (32902.485, 50111.002]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,9424,972,0.90650250096190843,32903.76758,50110.784180000002,40414.375248260869
+MB_TRAFICO_ACTUAL,F00,10,"positivo: (50111.002, 496896.562]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,9644,753,0.9275752620948351,50111.146480000003,496896.5625,76106.509452955652
+MB_TRAFICO_ANTERIOR,F00,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",59245,48719,10526,0.82233099839648915,0,0,0
+MB_TRAFICO_ANTERIOR,F00,1,"positivo: (-0.000668, 1825.186]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4028,1752,0.69688581314878895,0.00033203099999999999,1825.1689449999999,685.71604223427698
+MB_TRAFICO_ANTERIOR,F00,2,"positivo: (1825.186, 4673.933]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4391,1389,0.75968858131487893,1825.1933590000001,4672.8525390000004,3218.3288331254325
+MB_TRAFICO_ANTERIOR,F00,3,"positivo: (4673.933, 7821.692]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4405,1375,0.76211072664359858,4675.5546880000002,7821.5810549999997,6170.4731596005186
+MB_TRAFICO_ANTERIOR,F00,4,"positivo: (7821.692, 11849.248]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5779,4321,1458,0.74770721578127708,7822.6943359999996,11848.570309999999,9774.7241666530535
+MB_TRAFICO_ANTERIOR,F00,5,"positivo: (11849.248, 16510.665]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4212,1568,0.72871972318339095,11849.41699,16510.391599999999,14074.092539920415
+MB_TRAFICO_ANTERIOR,F00,6,"positivo: (16510.665, 21990.842]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4308,1472,0.74532871972318337,16510.938480000001,21990.811519999999,19151.925900603805
+MB_TRAFICO_ANTERIOR,F00,7,"positivo: (21990.842, 28805.475]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5779,4308,1471,0.74545769164215259,21990.962889999999,28801.124019999999,25251.772596248487
+MB_TRAFICO_ANTERIOR,F00,8,"positivo: (28805.475, 37707.262]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4315,1465,0.7465397923875432,28805.958009999998,37706.322269999997,33013.343238422145
+MB_TRAFICO_ANTERIOR,F00,9,"positivo: (37707.262, 51770.815]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4267,1513,0.7382352941176471,37707.887699999999,51770.268550000001,44004.689040377161
+MB_TRAFICO_ANTERIOR,F00,10,"positivo: (51770.815, 559181.88]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4239,1541,0.73339100346020758,51772.090819999998,559181.87990000006,74684.995819499993
+SEXO_M,F00,0,valor=0,valor discreto,68698,53406,15292,0.77740254446999912,0,0,0
+SEXO_M,F00,1,valor=1,valor discreto,48345,38107,10238,0.78823042713827696,1,1,1
+SEXO_ND,F00,0,valor=0,valor discreto,86308,68235,18073,0.79059878574407938,0,0,0
+SEXO_ND,F00,1,valor=1,valor discreto,30735,23278,7457,0.75737758256059862,1,1,1
+TECNOLOGIA_TRAFICO_3G,F00,0,valor=0,valor discreto,114063,89352,24711,0.78335656610820337,0,0,0
+TECNOLOGIA_TRAFICO_3G,F00,1,valor=1,valor discreto,2980,2161,819,0.72516778523489933,1,1,1
+TECNOLOGIA_TRAFICO_4G,F00,0,valor=0,valor discreto,3366,2405,961,0.71449792038027338,0,0,0
+TECNOLOGIA_TRAFICO_4G,F00,1,valor=1,valor discreto,113677,89108,24569,0.78387008805651104,1,1,1
+CANAL_VENTA_AG_LOW,F00,0,valor=0,valor discreto,64415,46587,17828,0.72323216642086474,0,0,0
+CANAL_VENTA_AG_LOW,F00,1,valor=1,valor discreto,52628,44926,7702,0.8536520483392871,1,1,1
+ES_EDAD_80,F01,0,valor=0,valor discreto,81747,64769,16978,0.79231042117753558,0,0,0
+ES_EDAD_80,F01,1,valor=1,valor discreto,35296,26744,8552,0.75770625566636451,1,1,1
+ES_PICO_LLAMADAS_ANTERIORES,F02,0,valor=0,valor discreto,67818,43981,23837,0.64851514347223449,0,0,0
+ES_PICO_LLAMADAS_ANTERIORES,F02,1,valor=1,valor discreto,49225,47532,1693,0.96560690705942098,1,1,1
+LLAMADAS_INACTIVIDAD_PERSISTENTE,F03,0,valor=0,valor discreto,111105,91243,19862,0.82123216776922736,0,0,0
+LLAMADAS_INACTIVIDAD_PERSISTENTE,F03,1,valor=1,valor discreto,5938,270,5668,0.045469855170090938,1,1,1
+LLAMADAS_ACTIVACION,F03,0,valor=0,valor discreto,116483,91266,25217,0.78351347406917748,0,0,0
+LLAMADAS_ACTIVACION,F03,1,valor=1,valor discreto,560,247,313,0.44107142857142856,1,1,1
+LLAMADAS_DESACTIVACION,F03,0,valor=0,valor discreto,113878,90961,22917,0.79875832030769767,0,0,0
+LLAMADAS_DESACTIVACION,F03,1,valor=1,valor discreto,3165,552,2613,0.17440758293838862,1,1,1
+LLAMADAS_ACTIVIDAD_PERSISTENTE,F03,0,valor=0,valor discreto,9663,1069,8594,0.11062816930559867,0,0,0
+LLAMADAS_ACTIVIDAD_PERSISTENTE,F03,1,valor=1,valor discreto,107380,90444,16936,0.8422797541441609,1,1,1
+MB_INACTIVIDAD_PERSISTENTE,F03,0,valor=0,valor discreto,106397,89629,16768,0.84240157147287986,0,0,0
+MB_INACTIVIDAD_PERSISTENTE,F03,1,valor=1,valor discreto,10646,1884,8762,0.17696787525831298,1,1,1
+MB_ACTIVACION,F03,0,valor=0,valor discreto,68444,44678,23766,0.65276722576120627,0,0,0
+MB_ACTIVACION,F03,1,valor=1,valor discreto,48599,46835,1764,0.96370295685096397,1,1,1
+MB_DESACTIVACION,F03,0,valor=0,valor discreto,114611,91253,23358,0.79619757265881985,0,0,0
+MB_DESACTIVACION,F03,1,valor=1,valor discreto,2432,260,2172,0.1069078947368421,1,1,1
+MB_ACTIVIDAD_PERSISTENTE,F03,0,valor=0,valor discreto,61677,48979,12698,0.79412098513222107,0,0,0
+MB_ACTIVIDAD_PERSISTENTE,F03,1,valor=1,valor discreto,55366,42534,12832,0.7682332117183831,1,1,1
+DELTA_SEGUNDOS,F04,0,"negativo: (-883415.001, -28901.673]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7535,4665,2870,0.61911081619110819,-883415,-28901.672875417313,-50601.030586631372
+DELTA_SEGUNDOS,F04,1,"negativo: (-28901.673, -28442.273]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7501,7217,284,0.96213838154912679,-28900.672875417313,-28442.672875417313,-28723.230311686468
+DELTA_SEGUNDOS,F04,2,"negativo: (-28442.273, -26914.673]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7520,7116,404,0.94627659574468082,-28441.672875417313,-26914.672875417313,-27809.472628037678
+DELTA_SEGUNDOS,F04,3,"negativo: (-26914.673, -23836.873]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7515,6947,568,0.92441783100465735,-26914,-23837.672875417313,-25485.981179726732
+DELTA_SEGUNDOS,F04,4,"negativo: (-23836.873, -19324.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7519,6596,923,0.87724431440351114,-23836.672875417313,-19324,-21674.558253418512
+DELTA_SEGUNDOS,F04,5,"negativo: (-19324.0, -13995.138]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7517,6265,1252,0.83344419316216578,-19323.672875417313,-13995.672875417313,-16691.532122055531
+DELTA_SEGUNDOS,F04,6,"negativo: (-13995.138, -8772.1]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7517,5880,1637,0.78222695224158578,-13993,-8773,-11322.040424931598
+DELTA_SEGUNDOS,F04,7,"negativo: (-8772.1, -4545.804]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,5688,1830,0.75658419792498,-8772,-4546,-6539.0174288678381
+DELTA_SEGUNDOS,F04,8,"negativo: (-4545.804, -1536.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7520,5579,1941,0.74188829787234045,-4545.6728754173128,-1536,-2944.7533359207036
+DELTA_SEGUNDOS,F04,9,"negativo: (-1536.0, -1.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7516,4373,3143,0.58182543906333151,-1535.6728754173128,-1,-551.77242294304358
+DELTA_SEGUNDOS,F04,10,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5945,275,5670,0.046257359125315388,0,0,0
+DELTA_SEGUNDOS,F04,11,"positivo: (0.999, 722.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3596,2475,1121,0.68826473859844273,1,722,288.64356431598162
+DELTA_SEGUNDOS,F04,12,"positivo: (722.0, 1996.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3591,2925,666,0.81453634085213034,722.32712458268725,1996,1322.9454839421924
+DELTA_SEGUNDOS,F04,13,"positivo: (1996.0, 3723.798]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3589,3090,499,0.86096405684034549,1996.3271245826872,3723.3271245826872,2823.2118940613918
+DELTA_SEGUNDOS,F04,14,"positivo: (3723.798, 5948.731]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3114,478,0.86692650334075727,3724,5948.3271245826872,4797.4274357613085
+DELTA_SEGUNDOS,F04,15,"positivo: (5948.731, 8832.5]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3128,464,0.87082405345211578,5949,8831,7312.8593929501885
+DELTA_SEGUNDOS,F04,16,"positivo: (8832.5, 12764.531]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3190,402,0.88808463251670378,8834,12764,10695.0378434464
+DELTA_SEGUNDOS,F04,17,"positivo: (12764.531, 18534.398]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3178,414,0.88474387527839649,12765.327124582687,18534,15432.413018133195
+DELTA_SEGUNDOS,F04,18,"positivo: (18534.398, 28063.2]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3197,395,0.89003340757238303,18535.327124582687,28063,22792.324424220991
+DELTA_SEGUNDOS,F04,19,"positivo: (28063.2, 48346.533]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3263,329,0.90840757238307346,28064,48345,36613.459666229239
+DELTA_SEGUNDOS,F04,20,"positivo: (48346.533, 890704.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3352,240,0.93318485523385297,48360.327124582691,890704,98420.958031826915
+DELTA_LOG_SEGUNDOS,F04,0,"negativo: (-13.184999999999999, -5.261]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,5368,2150,0.71401968608672517,-13.183624032203014,-5.2623334024806656,-7.2531791468768709
+DELTA_LOG_SEGUNDOS,F04,1,"negativo: (-5.261, -3.683]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7520,6283,1237,0.83550531914893622,-5.2604922892113519,-3.6826676483802352,-4.4101598933176174
+DELTA_LOG_SEGUNDOS,F04,2,"negativo: (-3.683, -2.538]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7516,6256,1260,0.8323576370409792,-3.6824901252871198,-2.5379725025541404,-3.0737052267764642
+DELTA_LOG_SEGUNDOS,F04,3,"negativo: (-2.538, -1.765]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,6037,1481,0.80300611864857674,-2.5377652030357982,-1.7648162498128332,-2.125470164750221
+DELTA_LOG_SEGUNDOS,F04,4,"negativo: (-1.765, -1.216]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7517,5739,1778,0.76346946920313952,-1.7647522678167444,-1.2158836964063564,-1.4747006364759412
+DELTA_LOG_SEGUNDOS,F04,5,"negativo: (-1.216, -0.827]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,5715,1803,0.76017557861133278,-1.2157795040949129,-0.82708200656948527,-1.0118300797401234
+DELTA_LOG_SEGUNDOS,F04,6,"negativo: (-0.827, -0.541]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7517,5841,1676,0.77703871225222831,-0.82700299578447201,-0.54143784196966216,-0.67561199255459725
+DELTA_LOG_SEGUNDOS,F04,7,"negativo: (-0.541, -0.324]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,6149,1369,0.81790369779196592,-0.54142074434419296,-0.32406562203001776,-0.42835993998148708
+DELTA_LOG_SEGUNDOS,F04,8,"negativo: (-0.324, -0.153]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,6371,1147,0.84743282787975527,-0.3240497166226568,-0.15334924459889088,-0.23610878999785967
+DELTA_LOG_SEGUNDOS,F04,9,"negativo: (-0.153, -0.000105]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7518,6567,951,0.87350359138068634,-0.15334274405908488,-0.00010539567302103592,-0.076653747267426728
+DELTA_LOG_SEGUNDOS,F04,10,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5945,275,5670,0.046257359125315388,0,0,0
+DELTA_LOG_SEGUNDOS,F04,11,"positivo: (-0.0009057000000000001, 0.0742]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3179,413,0.88502227171492209,9.4304036281300796e-05,0.074150791889158185,0.037139039127838232
+DELTA_LOG_SEGUNDOS,F04,12,"positivo: (0.0742, 0.154]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3183,409,0.88613585746102452,0.074178509865340914,0.153688360070106,0.11320318778907282
+DELTA_LOG_SEGUNDOS,F04,13,"positivo: (0.154, 0.239]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3216,376,0.89532293986636968,0.15369148601458171,0.23857100398618059,0.19533471151888035
+DELTA_LOG_SEGUNDOS,F04,14,"positivo: (0.239, 0.336]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3196,396,0.88975501113585742,0.23859419222711153,0.33631342225070959,0.28642046514716268
+DELTA_LOG_SEGUNDOS,F04,15,"positivo: (0.336, 0.462]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3204,388,0.89198218262806239,0.3364019265930196,0.46180891828178261,0.39737460000569186
+DELTA_LOG_SEGUNDOS,F04,16,"positivo: (0.462, 0.619]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3159,433,0.87945434298440983,0.46181286446053171,0.61942787953535294,0.53622322342819484
+DELTA_LOG_SEGUNDOS,F04,17,"positivo: (0.619, 0.844]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3161,431,0.88001113585746105,0.61944647847707479,0.84378335844582608,0.72417792495620004
+DELTA_LOG_SEGUNDOS,F04,18,"positivo: (0.844, 1.206]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,3135,457,0.87277282850779514,0.84394681905589763,1.2054791887764171,1.009877473617931
+DELTA_LOG_SEGUNDOS,F04,19,"positivo: (1.206, 2.221]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,2975,617,0.82822939866369716,1.2056721588727601,2.2210872260383638,1.5936621965805922
+DELTA_LOG_SEGUNDOS,F04,20,"positivo: (2.221, 11.937]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3592,2504,1088,0.69710467706013368,2.2212550747568303,11.936639706746256,4.6632467072276578
+DELTA_MB,F04,0,"negativo: (-336073.446, -25994.181]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,719,2364,0.23321440155692508,-336073.44530000002,-25994.214840000004,-44893.691782348244
+DELTA_MB,F04,1,"negativo: (-25994.181, -15494.707]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,1141,1941,0.37021414665801428,-25994.102215999999,-15494.773430000001,-19910.012043677587
+DELTA_MB,F04,2,"negativo: (-15494.707, -10264.612]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,1534,1548,0.49772874756651525,-15494.663085999999,-10265.08301,-12642.260440492406
+DELTA_MB,F04,3,"negativo: (-10264.612, -7064.039]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,1766,1317,0.5728186831008758,-10264.559569999998,-7064.250970000001,-8540.0355843982306
+DELTA_MB,F04,4,"negativo: (-7064.039, -4823.771]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,1997,1085,0.64795587280986378,-7063.1933559999998,-4823.8086000000003,-5862.7508053571146
+DELTA_MB,F04,5,"negativo: (-4823.771, -3273.461]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2136,946,0.69305645684620376,-4823.734375,-3273.7900399999999,-4011.5066466352423
+DELTA_MB,F04,6,"negativo: (-3273.461, -2101.411]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,2268,815,0.73564709698345765,-3273.3789060000004,-2101.423828,-2675.3539840389903
+DELTA_MB,F04,7,"negativo: (-2101.411, -1148.188]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2327,755,0.75502920181700195,-2101.296875,-1148.397461,-1602.2710876351057
+DELTA_MB,F04,8,"negativo: (-1148.188, -398.812]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2410,672,0.78195976638546394,-1147.8740237000002,-398.9101499999997,-760.09748650412075
+DELTA_MB,F04,9,"negativo: (-398.812, -0.000332]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,2137,946,0.69315601686668826,-398.76952999999776,-0.00033203099999999999,-145.68013770300257
+DELTA_MB,F04,10,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10653,1889,8764,0.17732094245752369,0,0,0
+DELTA_MB,F04,11,"positivo: (-4.300000000000007e-05, 622.68]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,6893,664,0.91213444488553663,0.00095703100000000001,622.57519000000138,246.02963231908652
+DELTA_MB,F04,12,"positivo: (622.68, 1693.293]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7063,494,0.93463014423713109,622.78417999999965,1693.2929689999996,1129.1758309497789
+DELTA_MB,F04,13,"positivo: (1693.293, 3147.451]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7084,472,0.93753308628904186,1693.3652399999992,3147.4345699999976,2387.632174632422
+DELTA_MB,F04,14,"positivo: (3147.451, 5030.867]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7081,476,0.93701204181553521,3147.4677729999999,5030.8671880000002,4040.6333598262863
+DELTA_MB,F04,15,"positivo: (5030.867, 7565.255]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7112,444,0.9412387506617258,5030.8964839999999,7565.1093699999983,6233.9033384349123
+DELTA_MB,F04,16,"positivo: (7565.255, 10972.731]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7145,412,0.94548101098319437,7565.4003910000001,10972.731449999999,9170.3550301181294
+DELTA_MB,F04,17,"positivo: (10972.731, 15795.253]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7154,402,0.94679724722075176,10973.04297,15794.58203,13224.471958285792
+DELTA_MB,F04,18,"positivo: (15795.253, 23073.339]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7173,384,0.94918618499404528,15795.92383,23073.33887,19162.832076661329
+DELTA_MB,F04,19,"positivo: (23073.339, 36020.37]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7219,337,0.9553996823716252,23075.450199999999,36020.10254,28740.847404657925
+DELTA_MB,F04,20,"positivo: (36020.37, 423185.359]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7265,292,0.96136032817255523,36020.637699999999,423185.35940000002,57586.569545350969
+DELTA_LOG_MB,F04,0,"negativo: (-12.725999999999999, -3.905]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,349,2734,0.1132014271813169,-12.725087977796655,-3.9056698611144922,-7.9277996071977324
+DELTA_LOG_MB,F04,1,"negativo: (-3.905, -1.66]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,659,2423,0.21382219338092148,-3.901801007036469,-1.6601253819993733,-2.467640628475674
+DELTA_LOG_MB,F04,2,"negativo: (-1.66, -1.016]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,1166,1916,0.37832576249188837,-1.6601181489129289,-1.0166556278347016,-1.2875043120611456
+DELTA_LOG_MB,F04,3,"negativo: (-1.016, -0.685]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,1697,1386,0.55043788517677583,-1.0163096559964142,-0.68531325746931238,-0.83629736096373919
+DELTA_LOG_MB,F04,4,"negativo: (-0.685, -0.478]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2043,1039,0.66288124594419207,-0.68522792273789257,-0.47811508910489664,-0.57543186596826212
+DELTA_LOG_MB,F04,5,"negativo: (-0.478, -0.338]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2269,813,0.73621025308241406,-0.47809164288473038,-0.33753785513341228,-0.40558889227502437
+DELTA_LOG_MB,F04,6,"negativo: (-0.338, -0.229]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,2445,638,0.79305870904962694,-0.33753635350436362,-0.22883781206127018,-0.28112424133897945
+DELTA_LOG_MB,F04,7,"negativo: (-0.229, -0.139]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2569,513,0.83354964308890334,-0.22882378264464087,-0.13937789017382407,-0.18250521991387317
+DELTA_LOG_MB,F04,8,"negativo: (-0.139, -0.0642]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3082,2659,423,0.86275146009085013,-0.1393683569789399,-0.064246033711880202,-0.10075972932665131
+DELTA_LOG_MB,F04,9,"negativo: (-0.0642, -2.35e-06]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3083,2579,504,0.83652286733700942,-0.064244114557286736,-2.3531267618892571e-06,-0.029624768060589945
+DELTA_LOG_MB,F04,10,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10653,1889,8764,0.17732094245752369,0,0,0
+DELTA_LOG_MB,F04,11,"positivo: (-0.0009885, 0.155]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,6823,734,0.90287150985840947,1.1476293538592586e-05,0.15490333414779833,0.072519268935147277
+DELTA_LOG_MB,F04,12,"positivo: (0.155, 0.358]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,6969,588,0.9221913457721318,0.15492860759886895,0.35792859274650013,0.25001593383733961
+DELTA_LOG_MB,F04,13,"positivo: (0.358, 0.786]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,6886,670,0.91132874536791952,0.35793429931449516,0.78599149647464017,0.53002980681820788
+DELTA_LOG_MB,F04,14,"positivo: (0.786, 6.119]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,6740,817,0.89188831546910152,0.78599644145270098,6.1194422501015771,2.7219748093599803
+DELTA_LOG_MB,F04,15,"positivo: (6.119, 7.873]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7300,256,0.96611964002117523,6.1199990399348643,7.8730549011986488,7.1685877010132364
+DELTA_LOG_MB,F04,16,"positivo: (7.873, 8.684]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7286,271,0.96413920868069336,7.8733654246627101,8.6842457736321208,8.3034378287051958
+DELTA_LOG_MB,F04,17,"positivo: (8.684, 9.274]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7269,287,0.9620169401799894,8.6843092332523266,9.2735475018931695,8.9895089044734746
+DELTA_LOG_MB,F04,18,"positivo: (9.274, 9.808]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7286,271,0.96413920868069336,9.2736623634415078,9.8083068177534347,9.5457924059374033
+DELTA_LOG_MB,F04,19,"positivo: (9.808, 10.36]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7556,7292,264,0.96506087877183699,9.8083456986142075,10.360160936917906,10.080133076410869
+DELTA_LOG_MB,F04,20,"positivo: (10.36, 12.956]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",7557,7338,219,0.9710202461294164,10.360347564452765,12.955567926965175,10.806179530300536
+ES_NUEVO,F05,0,valor=0,valor discreto,64441,41987,22454,0.65155723840412161,0,0,0
+ES_NUEVO,F05,1,valor=1,valor discreto,52602,49526,3076,0.94152313600243331,1,1,1
+ES_MEDIO,F05,0,valor=0,valor discreto,88573,76823,11750,0.86734106330371563,0,0,0
+ES_MEDIO,F05,1,valor=1,valor discreto,28470,14690,13780,0.51598173515981738,1,1,1
+ES_ANTIGUO,F05,0,valor=0,valor discreto,81072,64216,16856,0.79208604697059404,0,0,0
+ES_ANTIGUO,F05,1,valor=1,valor discreto,35971,27297,8674,0.75886130494009063,1,1,1
+NUEVO_X_RECARGA_ANTERIOR_CERO,F05,0,valor=0,valor discreto,65927,42893,23034,0.65061355741957017,0,0,0
+NUEVO_X_RECARGA_ANTERIOR_CERO,F05,1,valor=1,valor discreto,51116,48620,2496,0.95116988809766023,1,1,1
+NUEVO_X_MB_TRAFICO_ANTERIOR_CERO,F05,0,valor=0,valor discreto,67525,43836,23689,0.64918178452425024,0,0,0
+NUEVO_X_MB_TRAFICO_ANTERIOR_CERO,F05,1,valor=1,valor discreto,49518,47677,1841,0.96282160022618035,1,1,1
+NUEVO_X_SEGUNDOS_TRAFICO_ANTERIOR_CERO,F05,0,valor=0,valor discreto,116809,91403,25406,0.78249963615817275,0,0,0
+NUEVO_X_SEGUNDOS_TRAFICO_ANTERIOR_CERO,F05,1,valor=1,valor discreto,234,110,124,0.47008547008547008,1,1,1
+NUEVO_X_MB_TRAFICO_ACTUAL_CERO,F05,0,valor=0,valor discreto,115499,90390,25109,0.78260417839115493,0,0,0
+NUEVO_X_MB_TRAFICO_ACTUAL_CERO,F05,1,valor=1,valor discreto,1544,1123,421,0.72733160621761661,1,1,1
+NUEVO_X_SEGUNDOS_TRAFICO_ACTUAL_CERO,F05,0,valor=0,valor discreto,116469,91131,25338,0.78244854854081347,0,0,0
+NUEVO_X_SEGUNDOS_TRAFICO_ACTUAL_CERO,F05,1,valor=1,valor discreto,574,382,192,0.66550522648083621,1,1,1
+NUEVO_X_CANAL_AGENTES,F05,0,valor=0,valor discreto,84948,60869,24079,0.71654423882845975,0,0,0
+NUEVO_X_CANAL_AGENTES,F05,1,valor=1,valor discreto,32095,30644,1451,0.95479046580464244,1,1,1
+MEDIO_X_CANAL_AGENTES,F05,0,valor=0,valor discreto,109614,87354,22260,0.79692375061579723,0,0,0
+MEDIO_X_CANAL_AGENTES,F05,1,valor=1,valor discreto,7429,4159,3270,0.55983308655269892,1,1,1
+EDAD_80_X_NUEVO,F05,0,valor=0,valor discreto,100751,76314,24437,0.75745153894254147,0,0,0
+EDAD_80_X_NUEVO,F05,1,valor=1,valor discreto,16292,15199,1093,0.93291185858089865,1,1,1
+EDAD_80_X_MB_TRAFICO_ANTERIOR_CERO,F05,0,valor=0,valor discreto,98523,76683,21840,0.77832587314637192,0,0,0
+EDAD_80_X_MB_TRAFICO_ANTERIOR_CERO,F05,1,valor=1,valor discreto,18520,14830,3690,0.80075593952483803,1,1,1
+EDAD_80_X_RECARGA_ANTERIOR_CERO,F05,0,valor=0,valor discreto,95162,73231,21931,0.76954036274983717,0,0,0
+EDAD_80_X_RECARGA_ANTERIOR_CERO,F05,1,valor=1,valor discreto,21881,18282,3599,0.83551940039303507,1,1,1
+TOTAL_SEGUNDOS,F06,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5938,270,5668,0.045469855170090938,0,0,0
+TOTAL_SEGUNDOS,F06,1,"positivo: (0.999, 8547.4]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11111,5512,5599,0.49608496084960851,1,8545,2933.2590225902259
+TOTAL_SEGUNDOS,F06,2,"positivo: (8547.4, 23628.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11111,7364,3747,0.6627666276662767,8551,23628,15833.231932319322
+TOTAL_SEGUNDOS,F06,3,"positivo: (23628.0, 29223.673]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11113,9802,1311,0.88203005489066855,23633,29223.672875417313,28201.502916318757
+TOTAL_SEGUNDOS,F06,4,"positivo: (29223.673, 31173.404]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11107,10484,623,0.9439092464211758,29224,31173,29982.766065557436
+TOTAL_SEGUNDOS,F06,5,"positivo: (31173.404, 35763.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11111,10101,1010,0.90909909099090991,31173.672875417313,35763,33251.450272078167
+TOTAL_SEGUNDOS,F06,6,"positivo: (35763.0, 42871.673]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11111,9818,1293,0.88362883628836286,35765,42871.672875417309,39098.662312209839
+TOTAL_SEGUNDOS,F06,7,"positivo: (42871.673, 53905.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11110,9671,1439,0.87047704770477052,42877.672875417309,53905,48003.010864568096
+TOTAL_SEGUNDOS,F06,8,"positivo: (53905.0, 72285.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11111,9538,1573,0.8584285842858429,53907.672875417309,72285,62177.810368514227
+TOTAL_SEGUNDOS,F06,9,"positivo: (72285.0, 111845.6]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11109,9403,1706,0.8464308218561527,72291.672875417309,111845,89031.882468466778
+TOTAL_SEGUNDOS,F06,10,"positivo: (111845.6, 3977686.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11111,9550,1561,0.8595085950859509,111846,3977686,197947.39930853082
+PROP_SEGUNDOS_ACTUALES,F06,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",9103,822,8281,0.090299901131495108,0,0,0
+PROP_SEGUNDOS_ACTUALES,F06,1,"positivo: (-0.000983, 0.0184]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10795,9732,1063,0.90152848540991204,1.6973317944191731e-05,0.018351628333404348,0.0063202839387164044
+PROP_SEGUNDOS_ACTUALES,F06,2,"positivo: (0.0184, 0.0905]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9267,1527,0.85853251806559194,0.018370445344129554,0.090455718335767432,0.048902029999540873
+PROP_SEGUNDOS_ACTUALES,F06,3,"positivo: (0.0905, 0.205]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10793,8525,2268,0.78986380061150741,0.090484304470436219,0.20530415430267063,0.14658524459643796
+PROP_SEGUNDOS_ACTUALES,F06,4,"positivo: (0.205, 0.315]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,8249,2545,0.76422086344265328,0.20534550274766988,0.31542028529885646,0.26210326570814579
+PROP_SEGUNDOS_ACTUALES,F06,5,"positivo: (0.315, 0.4]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,8558,2236,0.79284787845099125,0.31542961331003572,0.40024312303091325,0.36009821502477934
+PROP_SEGUNDOS_ACTUALES,F06,6,"positivo: (0.4, 0.463]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9105,1689,0.84352418010005559,0.40024507926782571,0.46322977523531322,0.43308293525767633
+PROP_SEGUNDOS_ACTUALES,F06,7,"positivo: (0.463, 0.518]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9473,1321,0.8776171947378173,0.46323720092265275,0.51829631712275204,0.4905967212298985
+PROP_SEGUNDOS_ACTUALES,F06,8,"positivo: (0.518, 0.583]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9614,1180,0.89068000741152498,0.51830045852890905,0.58308636463268171,0.54909455861180889
+PROP_SEGUNDOS_ACTUALES,F06,9,"positivo: (0.583, 0.699]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9551,1243,0.8848434315360385,0.58309728067335709,0.69942840686412611,0.63391650586045456
+PROP_SEGUNDOS_ACTUALES,F06,10,"positivo: (0.699, 1.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,8617,2177,0.7983138780804151,0.69944534003661307,1,0.84598156758655219
+TOTAL_MB,F06,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10646,1884,8762,0.17696787525831298,0,0,0
+TOTAL_MB,F06,1,"positivo: (-0.000668, 1568.913]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,9003,1637,0.84614661654135337,0.00033203099999999999,1568.8632809999999,593.82699241966861
+TOTAL_MB,F06,2,"positivo: (1568.913, 4321.795]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,9392,1248,0.88270676691729322,1568.9453128999999,4321.7880860000005,2884.3342505759897
+TOTAL_MB,F06,3,"positivo: (4321.795, 7961.676]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10639,9250,1389,0.86944261678729207,4321.8232420000004,7961.3546980000001,6071.296309437862
+TOTAL_MB,F06,4,"positivo: (7961.676, 12395.951]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,9122,1518,0.85733082706766917,7961.7568360000005,12395.678711,10082.57144881913
+TOTAL_MB,F06,5,"positivo: (12395.951, 18220.288]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,8931,1709,0.83937969924812028,12396.360352,18220.288086,15178.241226194514
+TOTAL_MB,F06,6,"positivo: (18220.288, 25937.149]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10639,8777,1862,0.82498355108562837,18220.670900000001,25936.596680000002,21925.222254607947
+TOTAL_MB,F06,7,"positivo: (25937.149, 36338.419]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,8766,1874,0.82387218045112787,25937.51758,36338.316409999999,30843.734587671126
+TOTAL_MB,F06,8,"positivo: (36338.419, 52049.558]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10639,8640,1999,0.8121064009775355,36338.83008,52048.515620000006,43564.09220941559
+TOTAL_MB,F06,9,"positivo: (52049.558, 81287.215]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,8603,2037,0.80855263157894741,52049.818354700001,81285.715819999998,64902.70328770941
+TOTAL_MB,F06,10,"positivo: (81287.215, 845072.73]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10640,9145,1495,0.85949248120300747,81289.462899999999,845072.72950000013,125395.10264376807
+PROP_MB_ACTUALES,F06,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",13078,2144,10934,0.1639394402813886,0,0,0
+PROP_MB_ACTUALES,F06,1,"positivo: (-0.0009999778, 0.339]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,3841,6556,0.36943349042993173,2.223205671137862e-08,0.33937764306417395,0.18707395703537316
+PROP_MB_ACTUALES,F06,2,"positivo: (0.339, 0.454]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,7769,2627,0.74730665640631011,0.33938168276692232,0.45370294380568987,0.40500232749397908
+PROP_MB_ACTUALES,F06,3,"positivo: (0.454, 0.515]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,9115,1282,0.87669520053861694,0.45371074354781643,0.51500463975916666,0.48587517778638678
+PROP_MB_ACTUALES,F06,4,"positivo: (0.515, 0.578]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,9509,887,0.91467872258560989,0.51500843831150189,0.57804163355171456,0.54470620892591615
+PROP_MB_ACTUALES,F06,5,"positivo: (0.578, 0.733]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,9459,938,0.90978166778878522,0.57805334101100836,0.73318695136223344,0.63452946644213915
+PROP_MB_ACTUALES,F06,6,"positivo: (0.733, 1.0]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",51982,49676,2306,0.95563849024662384,0.73321457175396421,1,0.9897771752384491
+N_ACTIVIDADES_POSITIVAS,F06,0,valor=0,valor discreto,5730,185,5545,0.032286212914485163,0,0,0
+N_ACTIVIDADES_POSITIVAS,F06,1,valor=1,valor discreto,1835,301,1534,0.16403269754768393,1,1,1
+N_ACTIVIDADES_POSITIVAS,F06,2,valor=2,valor discreto,4871,1814,3057,0.37240812974748511,2,2,2
+N_ACTIVIDADES_POSITIVAS,F06,3,valor=3,valor discreto,49757,46931,2826,0.94320397130052058,3,3,3
+N_ACTIVIDADES_POSITIVAS,F06,4,valor=4,valor discreto,54850,42282,12568,0.77086599817684598,4,4,4
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",9103,822,8281,0.090299901131495108,0,0,0
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,1,"positivo: (0.692, 5.733]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10804,8545,2259,0.79091077378748609,0.69314718055994529,5.7333412768977459,4.1257698763129929
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,2,"positivo: (5.733, 7.328]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10786,8947,1839,0.82950120526608562,5.7365722974791922,7.3284373528951621,6.6007482204011678
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,3,"positivo: (7.328, 8.285]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10792,8724,2068,0.80837657524091922,7.329093736246592,8.2847565931904352,7.8488390763447855
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,4,"positivo: (8.285, 8.923]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,8664,2130,0.80266814897165095,8.2850088954498791,8.922791623969637,8.622638018315893
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,5,"positivo: (8.923, 9.396]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10798,8819,1979,0.81672531950361182,8.9230582195457284,9.3964049150489721,9.1689202424017271
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,6,"positivo: (9.396, 9.798]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10792,8987,1805,0.83274647887323938,9.396487933603666,9.7976269118366197,9.5997557470268973
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,7,"positivo: (9.798, 10.172]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10792,9180,1612,0.85063009636767972,9.7977380723525194,10.172139699081104,9.9855928463795305
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,8,"positivo: (10.172, 10.554]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9371,1423,0.86816750046322033,10.172177918806309,10.554196850398105,10.360833892920365
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,9,"positivo: (10.554, 11.034]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9603,1191,0.88966092273485264,10.554275098679943,11.034212015120223,10.77971206998577
+LOG1P_SEGUNDOS_TRAFICO_ACTUAL,F07,10,"positivo: (11.034, 14.477]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10794,9851,943,0.91263664999073557,11.034228154955759,14.476898201441223,11.511361437351432
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",6498,517,5981,0.079562942443828874,0,0,0
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,1,"positivo: (0.692, 8.054]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11057,6253,4804,0.56552410237858375,0.69314718055994529,8.0535691691345406,5.828292849554022
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,2,"positivo: (8.054, 9.307]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11052,7759,3293,0.70204487875497645,8.053887083618223,9.3066500521135911,8.7732930934684479
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,3,"positivo: (9.307, 9.981]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11055,8109,2946,0.73351424694708278,9.3068316721649431,9.9804948888969118,9.6616134346675828
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,4,"positivo: (9.981, 10.273]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",54923,51822,3101,0.943539136609435,9.9805874729169766,10.272968696576921,10.257967168723624
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,5,"positivo: (10.273, 10.29]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",349,251,98,0.71919770773638969,10.272980000185475,10.289939721462362,10.281749539928629
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,6,"positivo: (10.29, 10.882]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11054,8308,2746,0.75158313732585491,10.290109572842812,10.881907655875832,10.576402943137085
+LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,F07,7,"positivo: (10.882, 14.529]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11055,8494,2561,0.7683401175938489,10.881945245621354,14.528562811553048,11.40122955967635
+LOG1P_MB_TRAFICO_ACTUAL,F07,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",13078,2144,10934,0.1639394402813886,0,0,0
+LOG1P_MB_TRAFICO_ACTUAL,F07,1,"positivo: (-4.300000000000007e-05, 6.944]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,7750,2647,0.74540732903722229,0.00095657333780718116,6.943685955124959,4.8668829963536862
+LOG1P_MB_TRAFICO_ACTUAL,F07,2,"positivo: (6.944, 7.969]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,8558,1838,0.82320123124278566,6.9440824994431276,7.968598430637039,7.5183286126491211
+LOG1P_MB_TRAFICO_ACTUAL,F07,3,"positivo: (7.969, 8.558]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,8789,1608,0.84534000192363179,7.9687005167517997,8.5581969818266188,8.2842636839633297
+LOG1P_MB_TRAFICO_ACTUAL,F07,4,"positivo: (8.558, 9.001]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,8857,1539,0.8519622931896883,8.5582738399706528,9.000528021758857,8.7865984959230818
+LOG1P_MB_TRAFICO_ACTUAL,F07,5,"positivo: (9.001, 9.383]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,8962,1435,0.8619794171395595,9.0005358042831283,9.3827001209844436,9.195384043903406
+LOG1P_MB_TRAFICO_ACTUAL,F07,6,"positivo: (9.383, 9.723]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,8993,1403,0.86504424778761058,9.3827792716187197,9.7230721271189413,9.5557800196940654
+LOG1P_MB_TRAFICO_ACTUAL,F07,7,"positivo: (9.723, 10.055]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,9134,1262,0.87860715659869182,9.7231682085756237,10.055423183094947,9.8890898063604702
+LOG1P_MB_TRAFICO_ACTUAL,F07,8,"positivo: (10.055, 10.401]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,9258,1139,0.89044916802923924,10.055497256108476,10.401324104165704,10.225563963602207
+LOG1P_MB_TRAFICO_ACTUAL,F07,9,"positivo: (10.401, 10.822]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10396,9424,972,0.90650250096190843,10.401372837501043,10.822011472588327,10.599753282090525
+LOG1P_MB_TRAFICO_ACTUAL,F07,10,"positivo: (10.822, 13.116]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10397,9644,753,0.9275752620948351,10.822018702398566,13.116139172164816,11.188858039427085
+LOG1P_MB_TRAFICO_ANTERIOR,F07,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",59245,48719,10526,0.82233099839648915,0,0,0
+LOG1P_MB_TRAFICO_ANTERIOR,F07,1,"positivo: (-0.000668, 7.51]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4028,1752,0.69688581314878895,0.00033197588990602174,7.5099755787808311,5.4218595705738215
+LOG1P_MB_TRAFICO_ANTERIOR,F07,2,"positivo: (7.51, 8.45]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4391,1389,0.75968858131487893,7.5099889476626496,8.4497389653927293,8.0417547343935762
+LOG1P_MB_TRAFICO_ANTERIOR,F07,3,"positivo: (8.45, 8.965]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4405,1375,0.76211072664359858,8.4503169400219882,8.9647698372662799,8.7168885393117801
+LOG1P_MB_TRAFICO_ANTERIOR,F07,4,"positivo: (8.965, 9.38]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5779,4321,1458,0.74770721578127708,8.9649121434668366,9.3800468851463457,9.1804890721724188
+LOG1P_MB_TRAFICO_ANTERIOR,F07,5,"positivo: (9.38, 9.712]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4212,1568,0.72871972318339095,9.3801183349736945,9.7118058216722289,9.5476889297570544
+LOG1P_MB_TRAFICO_ANTERIOR,F07,6,"positivo: (9.712, 9.998]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4308,1472,0.74532871972318337,9.7118389424991545,9.9984254594191224,9.8567836047161155
+LOG1P_MB_TRAFICO_ANTERIOR,F07,7,"positivo: (9.998, 10.268]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5779,4308,1471,0.74545769164215259,9.9984323424118653,10.268204414099033,10.133640164136684
+LOG1P_MB_TRAFICO_ANTERIOR,F07,8,"positivo: (10.268, 10.538]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4315,1465,0.7465397923875432,10.268372234513489,10.537609579245368,10.401719282384892
+LOG1P_MB_TRAFICO_ANTERIOR,F07,9,"positivo: (10.538, 10.855]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4267,1513,0.7382352941176471,10.537651093662516,10.854590613169238,10.687893067761912
+LOG1P_MB_TRAFICO_ANTERIOR,F07,10,"positivo: (10.855, 13.234]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5780,4239,1541,0.73339100346020758,10.854625811030546,13.234231854089732,11.17429975475156
+LOG1P_RECARGA_ANTERIOR,F07,0,cero,"cuantiles por signo; cero separado; bordes descriptivos, no predictivos",73065,62242,10823,0.85187162115924175,0,0,0
+LOG1P_RECARGA_ANTERIOR,F07,1,"positivo: (0.463, 2.125]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",15545,9660,5885,0.62142167899646183,0.46373401623214011,2.124653884501384,1.9455826777804186
+LOG1P_RECARGA_ANTERIOR,F07,2,"positivo: (2.125, 2.965]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",5576,3860,1716,0.69225251076040173,2.4647039424704809,2.9647574692545606,2.94577319347216
+LOG1P_RECARGA_ANTERIOR,F07,3,"positivo: (2.965, 3.008]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",14888,9754,5134,0.65515851692638372,3.0076608444192647,3.0076608444192647,3.0076608444192647
+LOG1P_RECARGA_ANTERIOR,F07,4,"positivo: (3.008, 3.197]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",3577,2611,966,0.72994129158512722,3.19744787745458,3.19744787745458,3.19744787745458
+LOG1P_RECARGA_ANTERIOR,F07,5,"positivo: (3.197, 4.871]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",4392,3386,1006,0.77094717668488155,3.3271919683516598,4.8706833336688105,3.7352690631608514
+LOG1P_ANTIG,F07,0,"positivo: (1.098, 1.386]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",52602,49526,3076,0.94152313600243331,1.0986122886681098,1.3862943611198906,1.2022723396405264
+LOG1P_ANTIG,F07,1,"positivo: (1.386, 1.792]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",9491,4209,5282,0.44347276367084604,1.6094379124341003,1.791759469228055,1.6886981319401435
+LOG1P_ANTIG,F07,2,"positivo: (1.792, 2.197]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10339,5276,5063,0.51030080278556922,1.9459101490553132,2.1972245773362196,2.0614310734018493
+LOG1P_ANTIG,F07,3,"positivo: (2.197, 2.639]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",10393,6307,4086,0.60685076493793899,2.3025850929940459,2.6390573296152584,2.463774500428781
+LOG1P_ANTIG,F07,4,"positivo: (2.639, 3.135]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11398,7672,3726,0.67310054395507979,2.7080502011022101,3.1354942159291497,2.9067458683057019
+LOG1P_ANTIG,F07,5,"positivo: (3.135, 3.761]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11522,8859,2663,0.76887693108835276,3.1780538303479458,3.7612001156935624,3.4496106685386789
+LOG1P_ANTIG,F07,6,"positivo: (3.761, 4.868]","cuantiles por signo; cero separado; bordes descriptivos, no predictivos",11298,9664,1634,0.85537263232430516,3.784189633918261,4.8675344504555822,4.1270437047162769

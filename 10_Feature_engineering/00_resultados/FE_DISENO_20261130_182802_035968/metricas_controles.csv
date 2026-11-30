@@ -1,0 +1,20 @@
+control,estado,detalle,muestra
+"No mutación, índice duplicado y orden",PASS,Entrada intacta; originales conservadas exactamente; 52 salidas,sintético
+Dirección anterior → actual,PASS,Cuatro transiciones comprobadas en llamadas y MB; suma exacta 1,sintético
+Umbrales de anomalía y antigüedad,PASS,Cercanía atol=1e-6 y rtol=0; límites 3 y 12 incluidos correctamente,sintético
+"Ceros, signo y extremos",PASS,Denominador 0 → proporción 0; signos conservados; 1e200 finito,sintético
+Independencia de familias y modalidades,PASS,128 subconjuntos × 2 modos; igualdad con columnas del diseño completo,sintético
+"Sin ID, objetivo o estado aprendido",PASS,Etiquetas alteradas no cambian resultados; inferencia por fila y orden arbitrario,sintético
+Entrada NaN,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+Entrada infinito,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+Entrada negativo,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+Indicador inválido,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+Desbordamiento de suma,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+Columna requerida ausente,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+Nombres duplicados,PASS,Rechazo explícito; no se imputan o recortan observaciones,sintético
+"Configuración inválida (('F08',), 'add')",PASS,Rechazo explícito,sintético
+"Configuración inválida (('F01', 'F01'), 'add')",PASS,Rechazo explícito,sintético
+"Configuración inválida ((), 'invalid')",PASS,Rechazo explícito,sintético
+Calidad integral de desarrollo,PASS,"117043 filas; 52 columnas; dominios, exclusividad, originales, orden y finitud",desarrollo completo
+Frecuencias históricas,PASS,"EDAD=80: 35296; pico: 49225, todos nuevos; sin cambiar tolerancia",desarrollo completo
+Esquemas y procesamiento por lotes,PASS,11 configuraciones reproducibles; particionar las filas no altera transformaciones,desarrollo completo / 1001 filas

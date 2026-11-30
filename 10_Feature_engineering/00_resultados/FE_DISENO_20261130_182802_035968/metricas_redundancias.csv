@@ -1,0 +1,9 @@
+relacion,tipo,error_maximo
+LLAMADAS_INACTIVIDAD_PERSISTENTE + LLAMADAS_ACTIVACION + LLAMADAS_DESACTIVACION + LLAMADAS_ACTIVIDAD_PERSISTENTE = 1,identidad algebraica; simplex,0
+MB_INACTIVIDAD_PERSISTENTE + MB_ACTIVACION + MB_DESACTIVACION + MB_ACTIVIDAD_PERSISTENTE = 1,identidad algebraica; simplex,0
+ES_NUEVO + ES_MEDIO + ES_ANTIGUO = 1,identidad algebraica; simplex,0
+N_ACTIVIDADES_POSITIVAS = activacion_L + desactivacion_L + 2*persistente_L + activacion_MB + desactivacion_MB + 2*persistente_MB,identidad algebraica entre familias,0
+DELTA_LOG_SEGUNDOS = LOG1P_SEGUNDOS_TRAFICO_ACTUAL - LOG1P_SEGUNDOS_TRAFICO_ANTERIOR,identidad algebraica; error de punto flotante posible,0
+2*SEGUNDOS_TRAFICO_ACTUAL = TOTAL_SEGUNDOS + DELTA_SEGUNDOS,identidad algebraica; error de punto flotante posible,3.637978807091713e-12
+DELTA_LOG_MB = LOG1P_MB_TRAFICO_ACTUAL - LOG1P_MB_TRAFICO_ANTERIOR,identidad algebraica; error de punto flotante posible,0
+2*MB_TRAFICO_ACTUAL = TOTAL_MB + DELTA_MB,identidad algebraica; error de punto flotante posible,1.1641532182693481e-10
