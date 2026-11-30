@@ -1,0 +1,30 @@
+{
+  "parent_run": "FE_SCREEN_20261130_185545_376826",
+  "boosters": [
+    "XGBP_06_F04",
+    "XGBP_06_F06",
+    "CAT_07_F04",
+    "CAT_07_F06",
+    "LGB_06_F04",
+    "LGB_06_F06"
+  ],
+  "neurons": [
+    "MLP_S_F06",
+    "MLP_S_F07",
+    "MLP_S_F07_replace"
+  ],
+  "weights": {
+    "booster": 0.85,
+    "MLP": 0.15
+  },
+  "candidate_count": 18,
+  "primary_reference": "ENS_CAT_07_F06",
+  "global_reference": "ENS_ORIGINAL_XGBP_06",
+  "interaction_practical_tolerance": 1e-05,
+  "interaction_metric": "mean fold AUC; four corners, same original booster and fixed weights",
+  "featured_rule": "top 3 candidate AUC CV + best candidate for each original booster algorithm",
+  "ranking_rule": "max AUC CV; exact ties: min OOF log loss, min Brier, ID",
+  "new_model_fit_count": 0,
+  "weight_optimization": false,
+  "new_feature_combinations": false
+}

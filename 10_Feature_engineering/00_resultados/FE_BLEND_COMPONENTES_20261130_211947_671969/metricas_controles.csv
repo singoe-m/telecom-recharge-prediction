@@ -1,0 +1,8 @@
+control,estado
+Hashes de fuentes,PASS
+Alineación ID/RECARGA/fold,PASS
+117043 filas y cinco folds,PASS
+18 candidatas; seis referencias FE,PASS
+Pesos fijos y float64,PASS
+Referencias AUC verificadas,PASS
+Cero entrenamientos; solo OOF,PASS

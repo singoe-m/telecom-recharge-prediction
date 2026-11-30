@@ -1,6 +1,6 @@
 # Fase 10 — Feature engineering
 
-**Estado: diseño y screening incremental completados; combinaciones pendientes de revisión y autorización.** El notebook 01 utiliza exclusivamente las 117 043 filas de `00_data/split_80_20/train.csv` para diagnóstico, sin entrenar modelos. El notebook 02 evaluó las familias por separado sobre ese mismo desarrollo, sin modificar folds ni abrir holdout, test de Kaggle o train original completo.
+**Estado: diseño, screening y blending FE completados y revisados.** El notebook 01 utiliza exclusivamente desarrollo para diagnóstico; el 02 evaluó familias por separado y el 03 combinó componentes FE mediante OOF congeladas, sin entrenamientos adicionales. No se consultaron conjuntos reservados. La combinación de familias corresponde al notebook 04 y continúa pendiente de autorización.
 
 El [notebook 01 ejecutado](notebooks/01_diseno_features.ipynb) presenta catálogo, controles, distribuciones completas, asociación descriptiva con RECARGA y comportamiento por las poblaciones históricas. Las [conclusiones únicas del diseño](02_conclusiones_diseno.md) distinguen observaciones, inferencias e hipótesis. La ejecución fijada es [FE_DISENO_20261130_182802_035968](00_resultados/FE_DISENO_20261130_182802_035968/), del 30/11/2026 a las 13:28, hora de Lima.
 
@@ -15,13 +15,13 @@ El [notebook 02 ejecutado](notebooks/02_screening_features.ipynb) completa las 2
 | LGB_06 | F06 | 0.919377090 | 0.919618239 |
 | MLP_S | F07 adición | 0.916857804 | 0.919095236 |
 
-El mejor ensemble observado mezcla **85 % CAT_07 + F06 y 15 % MLP_S original**. Supera al baseline global en **0.000835202** y en los cinco folds, con log loss **0.258537368** y Brier **0.074175162**. XGBoost + F06 tiene pérdidas ligeramente menores, con menor AUC; el criterio principal sigue siendo AUC. El máximo es una candidata exploratoria, no una sustitución operativa ni una evaluación independiente.
+El mejor ensemble observado en el screening mezcla **85 % CAT_07 + F06 y 15 % MLP_S original**. Supera al baseline global en **0.000835202** y en los cinco folds, con log loss **0.258537368** y Brier **0.074175162**. XGBoost + F06 tiene pérdidas ligeramente menores, con menor AUC; el criterio principal sigue siendo AUC. El máximo es una candidata exploratoria, no una sustitución operativa ni una evaluación independiente.
 
 Se proponen **F04/F06 para los tres boosters** y **F07 adición/F06 para MLP_S** como candidatas principales. F03 mejora la red individual pero no su mezcla en la media, por lo que queda como reserva para discusión. Adición supera a sustitución de F07 en AUC individual por 0.000349989 y en cuatro folds; su ventaja en mezcla es menor, aproximadamente 0.000027745.
 
 Las poblaciones matizan la decisión: CAT_07 + F06 mejora los cinco agregados históricos frente al global, pero pierde en edad 80 × nuevos. XGBoost + F04/F06 pierde en nuevos mientras mejora medios/antiguos. No se ajustan especialistas ni se convierten esos diagnósticos en reglas de entrenamiento.
 
-Se recargaron los **145 modelos externos**, con diferencia máxima **0.0**, comprobando además muestras elegibles, escaladores, índices y épocas. Las referencias originales no se reentrenaron. No se modificaron las fórmulas aprobadas ni hubo instalaciones, búsquedas de pesos, submissions, commit o push. **El notebook 03 no se creó ni ejecutó.**
+Se recargaron los **145 modelos externos**, con diferencia máxima **0.0**, comprobando además muestras elegibles, escaladores, índices y épocas. Las referencias originales no se reentrenaron. No se modificaron las fórmulas aprobadas ni hubo instalaciones, búsquedas de pesos o submissions durante el screening. El blending posterior del notebook 03 se documenta más abajo como intervención separada.
 
 ## Baseline vigente y contexto
 
@@ -114,10 +114,11 @@ Se utilizó el entorno existente, sin instalaciones ni cambios en requirements. 
 ## Roadmap y estado de ejecución
 
 1. **Notebook 02, completado:** screening incremental de F01–F07 sobre XGBP_06, CAT_07, LGB_06 y MLP_S, conservando sus hiperparámetros. Las 28 combinaciones iniciales se ampliaron, con autorización, a 29 al incluir F07 sustitución únicamente en la red.
-2. **Notebook 03:** combinación de familias prometedoras para cada modelo.
-3. **Notebook 04:** ablación y eliminación de redundancias que hayan resultado perjudiciales.
-4. **Notebook 05:** comparación de finalistas y aporte individual y al ensemble.
-5. **Fase 11:** reoptimización selectiva de hiperparámetros y ponderaciones.
+2. **Notebook 03, completado y revisado:** blending de seis boosters FE con tres variantes neuronales; 18 candidatas con pesos 85/15 y cero entrenamientos.
+3. **Notebook 04, pendiente de autorización:** combinación de familias prometedoras para cada modelo.
+4. **Notebook 05, pendiente:** ablación y eliminación de redundancias que hayan resultado perjudiciales.
+5. **Notebook 06, pendiente:** comparación de finalistas y aporte individual y al ensemble.
+6. **Fase 11:** reoptimización selectiva de hiperparámetros y ponderaciones.
 
 Los modelos podrán conservar conjuntos diferentes de características. El screening deberá valorar tanto el modelo individual como su aporte al blending con otros componentes congelados y OOF alineadas, usando los cinco folds históricos. Deberán separarse la selección interna de épocas neuronales y la validación externa, y mantener el preprocesamiento aprendido aislado.
 
@@ -143,7 +144,7 @@ Para reanudar esta misma ejecución desde la raíz, únicamente si fuera necesar
 .\.venv\Scripts\python.exe -B 10_Feature_engineering/soporte/screening_features.py --resume 10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826
 ```
 
-Los resultados completos se interpretan en [03_conclusiones_screening.md](03_conclusiones_screening.md). El notebook 03 de combinaciones sigue pendiente de revisión y autorización; no forma parte de esta ejecución.
+Los resultados completos se interpretan en [03_conclusiones_screening.md](03_conclusiones_screening.md). El blending del notebook 03 se completó posteriormente; las combinaciones de familias quedan para el notebook 04. Ninguna de esas etapas forma parte del screening histórico.
 
 ## Artefactos del screening y comprobación
 
@@ -180,3 +181,23 @@ La recarga completa y auditoría ya se ejecutaron. Para comprobar huellas, aline
 ```
 
 La opción adicional `--reload-models` repite únicamente inferencia y las comprobaciones de escaladores, sin entrenar. El notebook carga por defecto los artefactos terminados, con `REANUDAR_ENTRENAMIENTO=False`. Los tiempos de inferencia incluyen las predicciones de ajuste y validación necesarias para las métricas, según la convención histórica; las mezclas no implican un nuevo entrenamiento. Los tres selectores que llegaron a 150 épocas se documentan sin extender el límite.
+
+## Notebook 03 — blending de componentes FE completado
+
+El [notebook 03](notebooks/03_blending_componentes_fe.ipynb) fue ejecutado y sus resultados verificados. El [documento de conclusiones 04](04_conclusiones_blending_componentes.md) responde las seis preguntas y distingue máximo numérico de referencia recomendada. La ejecución es [FE_BLEND_COMPONENTES_20261130_211947_671969](00_resultados/FE_BLEND_COMPONENTES_20261130_211947_671969/), del 30/11/2026 a las 16:19, hora de Lima.
+
+El máximo numérico es CAT_07 F06 + MLP_S F07 sustitución, AUC CV **0.919920824148**. Se recomienda provisionalmente **CAT_07 F06 + MLP_S F07 adición, 85/15**, con AUC CV **0.919920716528**, log loss **0.258171207** y Brier **0.074097457**. La diferencia de AUC entre ambas es aproximadamente 1.08e-7; adición mejora al screening en cinco folds frente a tres de sustitución y tiene menores pérdidas. La recomendación no altera el ranking numérico guardado ni el baseline operativo.
+
+F07 añade valor local a los seis boosters FE en ambas modalidades. MLP_S F06, en cambio, empeora cuatro mezclas locales. Las interacciones son subaditivas para F06/F07 adición; F07 sustitución es superaditiva en cinco casos y aproximadamente aditiva en uno, según la tolerancia descriptiva. Esos signos no son efectos causales ni prueban qué ocurrirá al combinar familias dentro de un modelo.
+
+En nuevos, adición prácticamente mantiene el AUC del screening y mejora edad 80 × nuevos; sustitución deteriora ambos. Ninguna variante domina todas las poblaciones. El efecto global es pequeño y seleccionado sobre desarrollo reutilizado, sin evaluación independiente. La auditoría de hashes, alineación, fórmulas y métricas pasó con cero modelos cargados y cero entrenamientos nuevos.
+
+Se combinan XGBP_06/CAT_07/LGB_06 con F04 o F06, cada uno con MLP_S F06, F07 adición y F07 sustitución: **18 candidatas**, todas con `p = 0.85*p_booster_FE + 0.15*p_MLP_FE`. La referencia principal es **CAT_07 F06 + MLP_S original, AUC CV 0.919823116**; la global histórica conserva 0.918987914. Los seis boosters con la red original se recuperan del screening, con sus métricas y OOF verificadas.
+
+La primera celda calcula y guarda los resultados cuando no existe una ejecución previa. Si ya existe una íntegra, la recupera; `RUN_ID` permite fijarla y `CREAR_NUEVA_EJECUCION=True` solicita otra carpeta sin sobrescribir anteriores. No se abre train.csv, test.csv o val.csv ni se carga ningún modelo; no se requieren instalaciones o benchmarks. El módulo reutiliza poblaciones y funciones métricas existentes sin importar la infraestructura de entrenamiento.
+
+Además de las candidatas, se utilizan las cuatro esquinas por pareja para medir interacción descriptiva. Doce columnas de probabilidad ya existen —seis referencias FE, tres originales y tres esquinas XGBoost original + MLP FE— y se reutilizan. Se calculan seis esquinas auxiliares CatBoost/LightGBM originales + MLP FE solo para completar el contraste, **sin tratarlas como candidatas nuevas o ampliar la búsqueda**. El resumen tendrá 36 configuraciones únicas y 18 filas de ranking candidato.
+
+Se persisten métricas por fold y agregadas, deltas frente a las tres referencias, interacciones, OOF, diagnósticos de finalistas y cinco gráficos: AUC, delta local e interacción en heatmaps, deltas por fold y comparación de AUC/pérdidas. Los finalistas descriptivos son los tres primeros y el mejor por algoritmo original, sin duplicados. Sus correlaciones de probabilidades/residuos no se interpretan automáticamente como complementariedad útil. La tolerancia ±0.00001 de interacción es descriptiva, no una prueba de significación ni causalidad.
+
+Para revisar: abrir el notebook 03 con la venv existente. Por defecto recupera la ejecución íntegra y verifica sus resultados; no recalcula las mezclas en otra carpeta. Se conservan `configuraciones.json`, `comparacion_general.csv`, `metricas_*.csv`, `predicciones_oof.csv`, cinco gráficos y `manifiesto.json`. Las OOF permanecen excluidas de Git. El notebook 04 no se creó ni ejecutó y el baseline operativo no se modificó.

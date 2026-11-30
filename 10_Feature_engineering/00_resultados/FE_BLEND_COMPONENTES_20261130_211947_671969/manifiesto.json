@@ -1,0 +1,73 @@
+{
+  "status": "complete",
+  "run_id": "FE_BLEND_COMPONENTES_20261130_211947_671969",
+  "created_at_utc": "2026-11-30T21:20:04.000596+00:00",
+  "rows": 117043,
+  "new_candidates": 18,
+  "reused_probability_columns": 12,
+  "auxiliary_new_corner_combinations": 6,
+  "score_rows": 36,
+  "featured": [
+    "BLEND_CAT_07_F06__MLP_S_F07_replace",
+    "BLEND_CAT_07_F06__MLP_S_F07",
+    "BLEND_XGBP_06_F04__MLP_S_F07_replace",
+    "BLEND_LGB_06_F06__MLP_S_F07"
+  ],
+  "primary_reference": "ENS_CAT_07_F06",
+  "provisional_best_candidate": "BLEND_CAT_07_F06__MLP_S_F07_replace",
+  "sources": {
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/manifiesto_entrenamiento.json": "78fcc979269372aea08d219549db38563975f7b773d77c63a75930c8286c7fad",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/manifiesto_analisis.json": "d77b951e6ba93aaaaeb347175872fc37053777b22a23fd99c247ecff3add90bc",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/predicciones_oof.csv": "64b4aaaf2ab7646c746cdc1afb29f4a33fa2eb7d95dd0824dce7b992cdf57a17",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/predicciones_ensembles.csv": "c08ac27efac26e50b09a2fd9f8a019a7c7ea0ed99eea518cbe3a3113030aa26c",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/comparacion_general.csv": "823e4d8ae0e9d26b84a3467f1b6b2818066c944bf5d98974c453db8f0dfa56ba",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/metricas_por_fold.csv": "d5775458e907d69d8d12ed2bbc529938d6f73bb61a0365de91d7ee58e10c779c",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/configuraciones.json": "f7255f7b2f10ed398048b9d47691af979f3d99925066575d6ece16b0a173daca",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b"
+  },
+  "code_hashes": {
+    "10_Feature_engineering/soporte/blending_componentes.py": "df7d307fafad5577d62ca74e1b553c9d9d0b2fc77433b7047b25d451764b7284",
+    "10_Feature_engineering/soporte/diagnostico_features.py": "d3105aaf99227b6e9151cf1db39156a453c5ad6700116d6e9de8a3d9a0dd9d70",
+    "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22"
+  },
+  "notebook_source_sha256": "20310f0711cf7e49323dcab1b07984676946ecdb893b0a5afb86ecffc1c1aee9",
+  "new_model_fit_count": 0,
+  "models_loaded": false,
+  "holdout_used": false,
+  "kaggle_test_used": false,
+  "weight_optimization": false,
+  "family_combinations": false,
+  "independent_generalization_evaluation": false,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2"
+  },
+  "artifact_hashes": {
+    "comparacion_general.csv": "732c1d3244abd1016df176b7f16918e46bf6d17bb54d9977b063cecd28084803",
+    "configuraciones.json": "fb0eb1fdefc8ae4ae30ca9b913fb7677737961e58114b4df508cfb0a0df4e050",
+    "graficos/01_auc_mezclas.png": "c01aae7f9df646f265f903e6d48a998e4c72a4a9e077d9719d88c12ba1628734",
+    "graficos/02_delta_booster.png": "d0d1dfa7aa0e689947077feee60843c100d1a6c5438d035c64ae6cfa12ea1ecf",
+    "graficos/03_interaccion.png": "5845a0942be90407807098fab8aa5a074ae12ac2b269e403b2db0a6d6182826f",
+    "graficos/04_folds_finalistas.png": "87f21e2b3a0122e749af7477c504fdc6cb4c71f097af1105438caf0fb63a5945",
+    "graficos/05_metricas_finalistas.png": "a8991f3e060756aa98fff878a2131f402b46ce6c9ccbdc3ebffe221930e6618f",
+    "metricas_controles.csv": "cfd1bd0feb15af85150f863f3b8b747859719ad262a30400c159a9ee14b72e57",
+    "metricas_correlaciones.csv": "f429a9dd2264cde99d9cfcc6bb49adcdeed89cee609c44a5bc783ba6114651dc",
+    "metricas_descomposicion_auc.csv": "642f9c9292da344aeb8550e6af7bc36ad3423e2ce61eace1fae0c994107601b8",
+    "metricas_interacciones.csv": "4f398996b8c8c6f45c28e32443dae643889dc60d811888f2b17f38996ac31522",
+    "metricas_interacciones_por_fold.csv": "4d5f7300b674a50efc2bd7a26c3df0f0e67f4a7a9a1eb141d9262cf84abe42b7",
+    "metricas_pares_auc.csv": "3184fe7a8e839ab29a7c6b16fe2d2d9bda3dd13309116ba2a70e194fd5236441",
+    "metricas_por_fold.csv": "867b4564e6dcba09865052f6400787ceb853f2c13626e31a422cc7eb5a388e5e",
+    "metricas_por_segmento.csv": "1796f6f0d682c724d0fa7ac9cd0abcf92755b7db747e92f18c5038f8d4b908c3",
+    "metricas_rankings.csv": "289c20f1dfc66bea8a5af7cb1cdf4ee40c5975b02621d73d6d345700bb76ae1c",
+    "predicciones_oof.csv": "23ad19c67c7bc3494207cb2d473ffc2f5d6c9d4ee25c1e69f17bf09cf4d41dc4"
+  },
+  "notebook_editorial_history": [
+    {
+      "source_sha256_before": "295d1ce893f7bf880b718e3ad7eed0509f486c50c955a11464d90eb38a2b7282",
+      "source_sha256_after": "20310f0711cf7e49323dcab1b07984676946ecdb893b0a5afb86ecffc1c1aee9",
+      "reason": "Cierre editorial de estado, interpretación y mensaje final; lógica experimental y métricas intactas."
+    }
+  ]
+}
