@@ -13,7 +13,7 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 ## Prioridades y estado
 
 1. **ROC AUC > 0.80:** alcanzado; SUB_002 obtuvo **0.919** de puntaje público en Kaggle, frente a 0.884 de SUB_001.
-2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación de modelos, una primera optimización de hiperparámetros y un benchmark de tres redes MLP.
+2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación y optimización de modelos, benchmark MLP, blending y una evaluación anidada de boosting neuronal residual.
 3. **Competir por el mejor resultado:** optimización inicial completada y SUB_002 enviada y verificada con XGBP_06, seleccionado entre los tres finalistas.
 
 Hay dos submissions verificadas. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
@@ -107,6 +107,14 @@ El [notebook 04: blending comparativo](08_Benchmark_MLP/notebooks/04_blending_co
 
 La fase conserva cuatro notebooks, cinco módulos funcionales y una configuración por ejecución. Los notebooks 03 y 04 utilizan además manifiestos para recuperar selección e integridad. Método y entorno se reúnen en su README; los modelos, transformadores y predicciones por observación permanecen locales. Los notebooks se ejecutan por defecto sobre resultados guardados, con entrenamiento y repetición de búsquedas desactivados.
 
+## Boosting neuronal residual y cierre arquitectónico
+
+La [fase 09](09_Boosting_neuronal/README.md) evaluó tres redes que corrigen el logit de XGBP_06. Se anidaron los nuevos ajustes y la selección de épocas: 40 boosters con offsets cross-fitted compartidos, 15 selectores neuronales y 15 modelos externos. La configuración del booster proviene de la investigación anterior; la anidación no elimina esa selección histórica.
+
+El mejor residual, RES_MLP_M con eta de inferencia 0.25, obtuvo AUC CV **0.918733108**, frente a **0.918722741** de XGBP_06 y **0.918987914** del horizontal 85/15. Ninguna configuración residual supera al horizontal en la media ni en alguno de los cinco folds. Los modelos recargados reprodujeron sus probabilidades con diferencia máxima 0.0.
+
+Se conserva **XGBP_06 + MLP_S horizontal 85/15 como baseline para feature engineering** y se cierra la exploración arquitectónica sin abrir variantes nuevas. El [notebook ejecutado](09_Boosting_neuronal/notebooks/01_benchmark_boosting_residual.ipynb) y las [conclusiones](09_Boosting_neuronal/02_conclusiones.md) documentan el resultado negativo, las intensidades de corrección, las poblaciones y sus límites. No se usó el holdout local ni el test de Kaggle, ni se realizó otra submission.
+
 ## Estructura del proyecto
 
 ```text
@@ -144,6 +152,11 @@ desafio-kaggle/
 │   ├── soporte/                       # Cinco módulos utilizados por los notebooks
 │   ├── 00_resultados/                 # Modelos, transformadores, OOF y gráficos
 │   └── 02_conclusiones.md             # Conclusiones de los cuatro experimentos
+├── 09_Boosting_neuronal/
+│   ├── notebooks/01_benchmark_boosting_residual.ipynb
+│   ├── soporte/                       # Entrenamiento, inferencia y análisis anidado
+│   ├── 00_resultados/                 # Boosters, offsets internos, redes y OOF
+│   └── 02_conclusiones.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   └── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -156,7 +169,7 @@ desafio-kaggle/
 
 ## Convención de nombres y referencias
 
-Las carpetas de fases conservan su secuencia (`01_` a `08_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 08 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
+Las carpetas de fases conservan su secuencia (`01_` a `09_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 09 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
 
 Las submissions se organizan en `99_Submissions/SUB_XXX`; modelos, CSV y metadatos conservan sus nombres de función para mantener estables los identificadores de artefactos. Los registros originales de SUB_001 y las versiones anteriores a la reparación de referencias se conservan en `99_Submissions/SUB_001/00_historial/20261124_nomenclatura`. Los manifiestos actuales registran la migración y las huellas vigentes sin cambiar modelos, datos ni resultados.
 
@@ -218,6 +231,8 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
 
 ## Continuidad de la próxima sesión
+
+La fase 09 cierra la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La siguiente fase será **feature engineering**, conservando el baseline **XGBoost 85/15** y sus referencias originales. No se ejecutaron nuevas variantes para intentar mejorar el resultado negativo ni se preparó otra submission.
 
 El notebook 04 confirma la continuidad de **XGBoost 85/15** tras comparar los tres boosters con los mismos pesos neuronales. Se cierra el blending acotado sin sustituir el baseline ni abrir más rejillas. El aprendizaje residual neuronal requiere otra fase con objetivos y validación propios; todavía no se implementó.
 
