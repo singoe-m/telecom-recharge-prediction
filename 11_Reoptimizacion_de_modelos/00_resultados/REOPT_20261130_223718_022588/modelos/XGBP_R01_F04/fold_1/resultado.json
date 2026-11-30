@@ -1,0 +1,36 @@
+{
+  "context_token": "cc3b68e8cb24af34d47a7ad3a2f85308826f3e937ea4516b51a75b7449d7b34c",
+  "fit_index_sha256": "05b5398d1f0b7b2188d87abb4a606599a2bc03557b983936a9f19887b114e189",
+  "valid_index_sha256": "0fd7bb64db3f972d3e9159852fa9fd609f8acfd797e8d15fc4194b45dc6b03e9",
+  "metrics": {
+    "id": "XGBP_R01_F04",
+    "modelo_base": "XGBP_06",
+    "referencia": "XGBP_06_F04",
+    "fold": 1,
+    "n_ajuste": 93634,
+    "n_validacion": 23409,
+    "n_predictores": 18,
+    "auc_validacion": 0.9197274995682954,
+    "log_loss": 0.2590442751576394,
+    "brier_score": 0.0743076341479349,
+    "auc_ajuste": 0.9296665165102743,
+    "segundos_ajuste": 6.118884099996649,
+    "segundos_prediccion": 0.14296370001102332,
+    "segundos_totales": 6.435971499988227,
+    "dispositivo": "cuda:0",
+    "recarga_modelo_max_diferencia": 0.0,
+    "warnings": [
+      {
+        "tipo": "UserWarning",
+        "mensaje": "[17:43:15] WARNING: C:\\actions-runner\\_work\\xgboost\\xgboost\\src\\common\\error_msg.cc:62: Falling back to prediction using DMatrix due to mismatched devices. This might lead to higher memory usage and slower performance. XGBoost is running on: cuda:0, while the input data is on: cpu.\nPotential solutions:\n- Use a data structure that matches the device ordinal in the booster.\n- Set the device for booster before call to inplace_predict.\n\nThis warning will only be shown once.\n"
+      }
+    ],
+    "brecha_auc": 0.009939016941978962
+  },
+  "artifact_hashes": {
+    "modelo.joblib": "4e9687dd7a26c1ea5e7b2769d2fe1bb4911aaa21d06de8d7e454b523100a3dc7",
+    "parametros_efectivos.json": "87e999b0561c43d11af80459e4e218f0ef1c1934ad26f1588228381cb1a2a181",
+    "parametros_solicitados.json": "835ab047a4e5683bff59b6c85b95b556a61f4deec9e85346a70c625557c7316a",
+    "predicciones.npz": "2f47406fb10cf37fb9a8303dbe192dc9a0ddc7c2c99f903dd1ca2b7eab214c40"
+  }
+}

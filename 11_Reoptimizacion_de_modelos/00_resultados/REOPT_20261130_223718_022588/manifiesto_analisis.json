@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "training_manifest_sha256": "14b00cf4761755de1860b87ba0a9e96cdb70d74897443f20195ebfad2093c493",
+  "notebook_source_sha256": "d4a38e96af3ef0f9aa2f96ce9977c3355bcc29d94dbf40efe20094c99d62cc09",
+  "new_configurations": 23,
+  "new_ensembles": 46,
+  "featured": [
+    "CAT_R05_F04_F06",
+    "CAT_R04_F06",
+    "XGBP_R01_F04",
+    "LGB_R01_F06",
+    "MLPS_R02_F06_F07",
+    "MLPS_R02_F03_F07",
+    "ENS__CAT_F04_F06__MLPS_R02_F03_F07",
+    "ENS__CAT_F04_F06__MLPS_R01_F03_F07",
+    "ENS__CAT_R05_F04_F06__MLPS_F03_F07",
+    "ENS__XGBP_R03_F04__MLPS_F03_F07",
+    "ENS__LGB_R01_F06__MLPS_F03_F07",
+    "CAT_07_F06",
+    "CAT_F04_F06",
+    "XGBP_06_F04",
+    "LGB_06_F06",
+    "MLPS_F03_F07",
+    "MLPS_F06_F07",
+    "BLEND_CAT_07_F06__MLP_S_F07",
+    "E_C_CAT_F04_F06__MLPS_F03_F07",
+    "ENS_ORIGINAL_XGBP_06"
+  ],
+  "best_individual_observed": "CAT_R05_F04_F06",
+  "best_ensemble_observed": "ENS__CAT_F04_F06__MLPS_R02_F03_F07",
+  "independent_generalization_evaluation": false,
+  "simultaneous_retuned_components": false,
+  "weights_optimized": false,
+  "artifact_hashes": {
+    "comparacion_general.csv": "00a06b22988ec7bfbe4902e76c26a166e4830f3f3e96474fa000c32b989fb437",
+    "historiales_neuronales.csv": "a55943250053fa7887c1b9ca7fd4d5312f1ab3230edc78300719f193f3d6836e",
+    "metricas_advertencias.csv": "369fa33fb3c7bdaeae97509ba2efeb6b32e72ac63288d6d1c90112cc8b4b76f0",
+    "metricas_deltas_por_fold.csv": "8998a5e8576073c5cf2681cf2c26471049251bdcb0dd6811b66a53529464df8c",
+    "metricas_descomposicion_auc.csv": "be27f817f3b34580f4e8d4840930e20dbca7b846ad4f647914e3e23ce7f535bf",
+    "metricas_ensembles.csv": "8b9828b2a9c3e888491ec1d265f86491a6e7893fb71e2afb1cc475881d06d1d3",
+    "metricas_entrenamiento.csv": "73118f3473ecdc2463887a7e3e84caa84455f8df83075a538415a16c63f53d5d",
+    "metricas_pares_auc.csv": "1a7417275b3de5bdb29b5b5e70059695179b6c89fbf7ac546585e8381e0f19df",
+    "metricas_por_fold.csv": "b86c287097106d6425dabdb7beeb1fcd46ffcf4b227f5c6146d6b8e764bb8e00",
+    "metricas_por_segmento.csv": "33879ee6ce0d432888365a75096cf5931e287c27763b5b954d77cb6d48577a77",
+    "metricas_referencias.csv": "7f5c12dcc66665a6c5adcb7784e908fa894d2d45162f9c98f25d8936afa59c70",
+    "predicciones_ensembles.csv": "0395bb6bae377036a6c3ae22a92631f23360f9037c7eaaa382b918e9d0b8ce67",
+    "predicciones_referencias.csv": "12dafa21e2aebb81cf8c29ecac98933cb8815508335f8240b8d92932f776cbe5",
+    "graficos/01_individuales.png": "3f343cc09b9fefec265e88ed87e9226a0e91c0162d652beaa3258be586bf243d",
+    "graficos/02_deltas_folds.png": "fd96c8cc2a97a5c2119b123be4ae0b12d53c617e071bad7a893c1d11bf09e458",
+    "graficos/03_aporte_ensemble.png": "0db92907607c0b4d2e037057cea826ae1b1b39ba97f281bb1f6568b3c02ff2d6",
+    "graficos/04_convergencia.png": "68cf4e080d56a08186ee013f3b30dd0a58aa56d95b0917559bc0a285873a9e09",
+    "graficos/05_poblaciones.png": "6b693c609fc8e2f8c6b276da9ca82776d2a673496820336eb98b867d673b1f7c",
+    "metricas_reproduccion.csv": "45e316b4cf40a101758281591856d5d242cea8b1d2f96378006dbd6ee43111a3"
+  },
+  "notebook_editorial_history": [
+    {
+      "reviewed_at_utc": "2026-11-30T23:12:32.011981+00:00",
+      "previous_source_sha256": "009dc653988b2b37848408cf81a6501ce89c5ebeae87872d11dc2d793f94074c",
+      "new_source_sha256": "d4a38e96af3ef0f9aa2f96ce9977c3355bcc29d94dbf40efe20094c99d62cc09",
+      "reason": "Cierre documental: estado, interpretación y salida del documento de conclusiones. Se conservan celdas experimentales y salidas numéricas; sin reentrenamiento ni nuevas configuraciones."
+    }
+  ]
+}

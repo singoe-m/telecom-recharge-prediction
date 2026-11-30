@@ -1,0 +1,101 @@
+{
+  "learner": {
+    "generic_param": {
+      "device": "cuda:0",
+      "fail_on_invalid_gpu_id": "0",
+      "n_jobs": "4",
+      "nthread": "4",
+      "random_state": "42",
+      "rng_state": "cb3df0be 5a4ec739 1012cbd6 3fc1f8e0 861c6429 c1223e43 4f302ee2 91faedf1 e0cfc9e8 2aaaf2c5 638e1e3b 42e40765 717ca220 7c8c034c 99241d9a 2887d83d 68446d51 8b104a79 dc434876 e604c4a5 dc11e7cd 4f8596c d725ce91 4f31b686 570a24b3 36838921 49f7b766 aa349aa5 86ded3fb 11f0595 f00d56cb a703ff42 3ee3075b 908215a2 e1988845 69bb3a45 233baa6d 65e245f2 a9382cf8 6f77a9e5 7d855bc6 397c7019 eacbb59b ad1a25a4 7dad9acb db44b5c 6c90385a 68280449 29de553a 97943e99 e15e3bc 351157b8 4e4974f b34ba8e 5a76426b 126e8a7c 725ded08 ac90b e8a1399a bc321457 751b5cdd f5ef74c4 e022817a 9c3889fa d6d45b38 c861a11e 29b94ff 491c8db bf68bb56 f78381d0 8b14840f 4c78fada 4e98a045 d9d34b75 28facebb 63bf2b1 f36cbf09 15fec5c6 55983545 3dd2ab52 3bc241b2 4f36eec1 29c1c586 20c40e4f 2fbb2d8a 92534f5a d495c8e6 da3a0d93 a5e30a2a 8f8c0860 fc338ed2 535e9381 b19341c1 6db5fc65 c2beefe3 711f0a33 bdf533bf 42e40c74 55dacf5c 84efde30 d64b250e b5f5324a 4613ba8d 1d78c97d 6b70184a d0c40d4f 1b35a172 886ad6fb 9a34634e a3c11684 a7ec21ff df8bdcf3 a2e8c257 8a135f2 fc3b14cd d58ce3ca dd5f8c2e a4ef0a66 d2fe2d39 cd841313 f134795b 4f5744cb 9148f966 e0b1b3b9 660d405d 7b149aa2 93dd9cd1 8be4a5f5 2f453e9c 2c874582 af81bb47 f019d915 4edec59b 4206e139 4cbab45 34e4ee21 dd550e77 b14275c6 d94a7992 81d80842 1cfacdb 22be1f34 7600f2fd d04e5889 2c6b99ad c5613a67 59c70349 eff18f21 5d7df434 81e8bad 4b0681ef 51b85c28 6bf810e7 dc400e10 5dd8f8d3 95de484b e156863b 755aa2b4 451895ac f815ccac 8379de4f 3768c43b 560ba248 489aceca 19901df6 13037a41 5b8de079 9bd4cebf a5b8e80e cbb99a33 172370a0 dd5b55c9 b5d33281 9a89331 8748fb0e dbd8e1eb 79000a0b 2983b151 54a0df74 10ed6b9e 9593d86a d5d0fae1 6064adb5 466951b1 5c0b02 96a2431e 8e49f08e e2187b14 1ee0e989 83e6017b b66c5d16 468420f3 e8a0a344 82cfa994 67871fa5 b415568a 87d5543b bd6834f2 62b0849c 237615c5 15ff1b36 b9833297 ba12bfd9 f9a6fab6 211956d8 f3200a03 838b4027 7bae364e 9eb709df 175de498 6d5ecd91 e68d1fa6 75743602 9807bc42 1a27a87a 1a020b58 5704611 a581f6c 21390d32 943cb908 9323749 281869c4 722eae18 5478d105 207abef6 bc1c4f5b dbfcb50c dc69da23 dcfb7673 530b38f1 a40aec4e ece0086b f9607db2 7c3f50f3 4a3b5b7d ddbfafab 9743f8f8 8746c57c f0221ef 756a2a04 c35fc610 2529e882 f2761a07 8275960e b883c1a2 6e294fc 24add550 e80c7d49 794b2917 1cc04f11 c004d0e0 ab1855d e2ea31ba 9f3e2126 aed31c86 7300a948 3f40d2bb 876a3b86 662aeb38 e0fc5c0b f3021d24 c4965a4c 37addb67 61447db4 69247711 c1a8eea3 93a06e87 e8b2cfa6 7871f020 bfc93fec b19edb49 69d1b19 6f3462a5 332b182 d7fdcc68 66b9bca3 3d073a24 56cb942c bf986b16 50fa24b0 bf38704e 2e8c96c4 9dca9ce4 690eae72 8baa596a eaf00daa 436b8af6 2f1eb38b b4377488 b1762a04 20b92329 b8312aa1 5197a21 da7d10f4 5585b3ed d09a3ec2 d20bf404 edbe1dca d405513a 10931fb5 57057d19 df49d788 aa39f2a9 6a20aa25 9569aee7 27e488a0 6e29933b 62a4ec63 51bfed50 b7b0e8c6 39565879 47d90e62 be163e4a a5416066 1ff4eb61 4e801c9c b76354ba 12df5ec7 ab9ea9ac 9f97197d 494c990b a4e26d71 2b35205d 3a42a7aa 1f21ca43 31957a46 3112ba4a aafec540 c8873c8f 6bb05887 131449a0 6af8643a d01a806c 18f272c6 ae12f56b f63b4ab 8e197efd ef798b3f 71e882d0 a88df263 8a21755d 2cafa7b5 4fed023d 388b8036 77fbdfdd fe481686 428f1f4d 5346cb97 e0b46499 9eefd4c3 34fc0f61 6252e56b f7c39e0 975f3612 5aff85ba d0839537 2db4f76f 56307ca2 b1d097d0 c45bbd59 8857f7fa 76c5ed4a 4e8257ba 3d52be38 fdda1bbd 92a1bbc b80d8fe0 e897d448 b7e13477 a6b6436e ec4e3b35 e028b619 b744cd56 26d1d0f0 d993f335 532efb77 b02dd6e debd2015 c7339bd6 b001a4b6 9ceb52e2 180a28b7 bde1ad42 7d08a61 f5b7121d f4f23a59 9e129be5 6057b7a1 a9931b72 8ba5496f 28654432 25d22b21 cb1273ca 9ddc2636 b249ecff 1e7ee3a7 e9045805 226e057b 15f615a1 735f1fb0 b9c00406 efea0cde 87cd0512 6a853480 88e47827 165ddcd5 905a845f 6ab7aff2 f0fb0bd9 81a58c3a 17483a57 f10330bc 38c4f9cc b3dbb49 f45ec973 18ca3bf 9e3163e4 b1a675ea d0033648 575f030b 3f1b5156 aabd35c1 37c34ac3 766b8863 31a254be 1134d64c c16153a4 5dfb0815 9bbbbf1c 38fe5cd9 683dabaf c3bcccb8 c3475e2b 593b1eb0 56983edb 69be44ac 4121220b d880f00e f6384db9 9f56c588 de7babed ab115cf0 f2b4f7e d7d5f36c 39753b16 f01773f8 150ca08d d2bf579e e4a2e078 92a51cd4 e73cb039 ea4bfbdd 240dfba7 c1805873 28117b1d ee4aab27 a22eefba 5f645b4a be49cbb7 ceb88acd ba31533 41bc17a3 bc06e060 1ba3f177 23166284 7e986de4 70463fef 5c87fc5 f194b266 afb6a2f7 a9facd1c 34c08891 a6a602cb 1af6e645 47e53932 f92cc5ca 38b9bf2c 3f89db23 a8dd8a1 84143a76 6f1d05e2 abc8d44b acf0391c c3d52eb9 e950a241 47d614e1 97e6de7 d5a37714 1f4cfa70 a8ae567e dd967592 8fb95411 ac3539dc 5955e459 384e938e 8c5272d8 830b88e2 d95f6a74 cc705890 da36ad93 d38ee961 cb1c1159 2631b12 3b2331b5 2b52a974 69a5ff69 d3f20c79 2d364901 2568136b b3037c48 950a8b69 bf6d314 822ce781 68c0c168 b3387492 76f40e4d 7f08c4f3 57f309c6 f837a43b 1f95a6ac 331b8967 acc5640b f49e80b2 2379bb11 c0c695ab a6f81d7f ce672fc1 80959cf5 6b7ddc9e df7e5e6 9014b9f0 d801f7d4 7e428651 6edd555c 3ec51b14 61b5c016 9d9c7d03 5ae687db 8cd38df6 55095710 66c50628 790d8b48 ac00b44d 8eafeb0d 4e314d9e 866d6ce4 47640ccc 83f71ffe 4000000 d199e8c cea6c95b aa71a3e7 4c2d9546 66793d1d d69b0d6a 906594ec 768167db bd93834b 23f61bb3 82dc07d2 b87c774e 99cd5215 2a17e5a8 4ab7ec23 a374e168 634fd91a 1ae672d6 6cc458a1 b4c09e45 461ffbc7 722efe62 a2c20e1a f0bd83cb b56452e1 1c1a370 80f8c9ad 50b91a62 fac66984 7b4656b5 14118f9c 3ce8dd25 29e5c210 80dfa321 515a2927 1060ee35 c028326c 70cf1cc1 ca1a007 522d399b edd64ba1 f73a54c 3c5e4568 5f9ebf1b be486898 69c7a07a c302bdae 81e30bee c888d7b5 99f1d101 26a52a78 6cc42309 af1334cd 825949e0 3baad9cd c9e38c0f 8120504 c14aaaca b24604d3 9ee35524 da276839 9e5e9a88 3a5bf50e 3bbdd3da cdba9e18 d64ffdd5 a047bf35 73eb9cd2 522bdf26 d1993477 205d9352 82b92fa 57d59e5 6e519ede cc9aa05a",
+      "seed": "42",
+      "seed_per_iteration": "0",
+      "validate_parameters": "1"
+    },
+    "gradient_booster": {
+      "dart_train_param": {
+        "normalize_type": "tree",
+        "one_drop": "0",
+        "rate_drop": "0",
+        "sample_type": "uniform",
+        "skip_drop": "0"
+      },
+      "gbtree_model_param": {
+        "num_parallel_tree": "5",
+        "num_trees": "1500"
+      },
+      "gbtree_train_param": {
+        "process_type": "default",
+        "tree_method": "hist",
+        "updater": "grow_gpu_hist",
+        "updater_seq": "grow_gpu_hist"
+      },
+      "name": "gbtree",
+      "specified_updater": false,
+      "tree_train_param": {
+        "alpha": "0",
+        "colsample_bylevel": "1",
+        "colsample_bynode": "0.800000012",
+        "colsample_bytree": "1",
+        "eta": "0.0500000007",
+        "gamma": "0",
+        "grow_policy": "depthwise",
+        "interaction_constraints": "",
+        "lambda": "10",
+        "learning_rate": "0.0500000007",
+        "max_bin": "256",
+        "max_cat_threshold": "64",
+        "max_cat_to_onehot": "4",
+        "max_delta_step": "0",
+        "max_depth": "7",
+        "max_leaves": "0",
+        "min_child_weight": "1",
+        "min_split_loss": "0",
+        "monotone_constraints": "()",
+        "refresh_leaf": "1",
+        "reg_alpha": "0",
+        "reg_lambda": "10",
+        "sampling_method": "uniform",
+        "sparse_threshold": "0.20000000000000001",
+        "subsample": "0.800000012"
+      },
+      "updater": [
+        {
+          "hist_train_param": {
+            "debug_synchronize": "0",
+            "max_cached_hist_node": "18446744073709551615"
+          },
+          "name": "grow_gpu_hist"
+        }
+      ]
+    },
+    "learner_model_param": {
+      "base_score": "[7.818741E-1]",
+      "boost_from_average": "1",
+      "num_class": "0",
+      "num_feature": "18",
+      "num_target": "1"
+    },
+    "learner_train_param": {
+      "booster": "gbtree",
+      "disable_default_eval_metric": "0",
+      "multi_strategy": "one_output_per_tree",
+      "objective": "binary:logistic"
+    },
+    "metrics": [
+      {
+        "name": "logloss"
+      }
+    ],
+    "objective": {
+      "name": "binary:logistic",
+      "reg_loss_param": {
+        "scale_pos_weight": "1"
+      }
+    }
+  },
+  "version": [
+    3,
+    4,
+    1
+  ]
+}

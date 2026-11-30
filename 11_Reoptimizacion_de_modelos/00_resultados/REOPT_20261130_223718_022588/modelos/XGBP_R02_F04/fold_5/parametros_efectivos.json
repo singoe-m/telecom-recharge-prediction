@@ -1,0 +1,101 @@
+{
+  "learner": {
+    "generic_param": {
+      "device": "cuda:0",
+      "fail_on_invalid_gpu_id": "0",
+      "n_jobs": "4",
+      "nthread": "4",
+      "random_state": "42",
+      "rng_state": "bef30784 ea00e96e 5ab862f8 795a0cd0 45418aca 5dde8105 14b32ad1 8bc19a16 c3cfa9a9 3b9601a9 170954bc de4ca638 a3854e27 9245096 a1640a2b f39fa0d2 ee47a395 ad446e7f d4e7da6c 9bfb1750 ae9405d0 f98e5ce6 887b3df9 6855023c 770fb6bf 21765a02 1b256182 36d7a1d6 50a21aa1 cd616526 f17380ae c9ad794a 16048da6 6015ffda f9366f60 a30bbdd3 531e890a 5dea2cad 1254490c 23b9f7cc 9c1ecb25 aae7905e b823460a f9fe3a11 a3a88794 888ebe07 abc8a9c1 d1f6af60 3f48cb5a 45d44d51 15762734 1be209f 3df934e0 362c773f f5c8c5f5 bf52ca3f 83f1c47d f3339d31 4b2f4eb7 5c5de85a 8a776301 48862d3 1d52d1cf daa8737f 997568a6 d26676b9 185c5b62 c2b33440 c6290675 7c6db715 22d165dc ea016f9d 40c5bcd0 357df6b9 6c6a7f05 dd1a92bc 2214379 40411388 7ffcb014 d0c4ebf4 f50a262b 936ad95c 91613525 f93850d8 e83055e4 a07cf7a9 cc0ec310 4441d0bc b9e1673d 90c54e7 2e69f02f c3b194dd 8e15e0f4 65c4e569 ae8ff057 92b05504 a38a0c9a 19a46b5 32a7f0f b275c8c9 99a1b9cc e01ea6e4 d6a409c8 990ae5e3 415e0f26 ca99a7ad a5c64ab7 1d0905a9 57458b4c 587f41a8 7029cd99 6335b492 9d0e40c7 681bd252 2e7548dd 58d2f989 1c3bd727 e1a13dc0 4598a2ac ea2b438f ca3418b6 96c61ab4 c5669505 6c1669d7 77347439 fee97e8 cdd7c83f 80d652bb 91bdadf0 d4eadb24 e12d4eb 29421575 53983a2c c97959c5 bfcfa008 8e872969 c9e88056 74101823 10a3175 d432cc07 a294efab b51b7c4b 8811c14 bd30d802 3061ef27 941a4b64 e2f6acc2 af4d787f b2946059 3178b921 ed4e8397 baacdc6f 83a2659 ea23bb83 7bc9f646 f5a1e529 2c0caba6 536499aa 1149263c 88432c5f 2cafab0f 245b9761 9291b8e6 484dd623 d020a796 b2babfc8 2783d2ac 8edfac16 a01aa48a 78995798 14d6e4cc 479ef93 517cb7a9 f94cbf73 ba0c0913 55142503 32ee3e3d 31414438 9cda1133 fbcc7bc3 8ddc6de9 7a944af4 f20c19e 7fb66335 7329d9ab a79fbae5 902ae832 26379b18 17976975 e2cb61ac d30b9ad1 4d1f1a4c 55e6cce5 7025a7a9 6550dc07 b0c524b5 36ef6972 72fde03 518b5145 f9244f8f f5a12c18 7d152fab d549fe38 d50fc06c f539fa89 14e763d8 1b814a44 1c3d9766 f74047eb e2cc4738 3acad510 3ef6c684 77db27d4 2497b598 9106b8b2 c00d4b4a a11a4883 9c47780f ae1cb46b fa3638c d46cb2b1 a689a583 bf678165 a8f735b0 db499d53 b9ad9af9 c5dc71a0 b6cbfa52 62e181d b66dffb9 5310fd9f 276dc3ee 17b6b6ab 8dfe6e35 f910bf39 c258f150 8aa9286f d525dcfa d37a8c8a 1b29c8aa 27da94d8 3e7389af 3dabe8df 6344a501 5c211900 8a025851 15bd6894 74b2cd07 9fd982aa c74e5f3c a1e248c2 473ce6b8 cff3e793 4466b484 173388de bd8c28cc e62d2dfc 9bb74b2c 3dd6ceb0 9b81150b 2a25870 a7c3eb34 4450419c 95035327 990a5299 42b5fa32 60dac1be 25d5f702 8dec451f a1d8e49c dc7be443 e1bd5c06 7844f31f 276dbc9f 7c0771fe bf313c4f feb38bf3 c1a0f09c 815ac539 d6d2fb1e 713bfdd7 e1fd1425 53fc005b 637956b9 a1b0d023 551df06e 68c49262 7384774 447b0de9 4a97db47 88300757 d24036dd d0f99e88 8af61e4c 20bfa3f5 7ef3edee ca71ed8b 6917cdb6 aef8da16 8c3ab866 40e582d4 6e710c70 d0c3b382 2807ee83 acb742c0 cd2c6513 48716734 e36b6b8b 5c2af6f3 10535a45 cf36a385 f47e1d15 3352dc24 177aed83 52b0dbf2 a9c218b7 151a04fe b3f33e40 17f94665 85c0a942 50d42fe8 75fbf2c8 a5f8a8bf bd76f8f8 4a00f2c6 1308399c 5b67db7a 241dc28f c8576f5a 25f0844b fc45ea25 1541281d d5e6f087 93243bd3 29c6afeb ac12f93 2a567de2 47266189 1908ef 9354f05f 41770511 32c211f9 66d1fd25 b1c058cb 88403458 5d970c8a 1868b05d 7e9351c8 cea65908 204e02d8 110b8288 fb4fa40e 66b1d6f4 e8c175ef ca3e4bbe 170afefe 3cf25f90 a2480e1e 1b12d4b4 11038b1b e9388075 f3b658f0 74413e68 f8bcda54 1ce77445 2e3e7920 5c38c25c 850898ae cb37f5cd f662c9f1 e6b80666 b9571094 c3057342 d6e6ec82 15ef97be 5df4e659 84daaa12 1cd677bb 667c0b1f 249f5230 4a6f8bc7 4ddd943b 3eddd98f 81907934 b66c3546 719bdc56 bdb5229f a92ad4a0 7f8e1446 ebdb6741 49d76bbb dba26ff6 1b1f5d4 96132148 bb420cf3 74e92a14 19676d3f eb582979 c74d5c1a 3ae05cd4 4147b96e 2804e943 d964bb5d 33ed1a87 1a6adc8e 65f0b0ba f7ce550b 64ff7056 80e1dcd7 580b6a88 b246b96e 349629f0 22065a1 3b0ceed8 88445014 b46488e 281d0703 60fd7bc 42160438 45a532ef 7cd3c6a8 1bb10bd2 aa86d845 765a6f20 7b666d2e f75f89ad f4c0b0f1 ad7ff8b7 49573a97 93f0b8ff 94eb45c4 15314f6b 4e243d1 4f696539 55d2fd44 6f699894 d7c9a021 279df0d0 7c98ac19 3d0c4dce c9302ee3 58baec12 1da5ccfa 806bba42 eb9716ab 2521a506 882d9d32 f8811ee8 128729f7 a24305bb b4c499ac 358573e0 aec53d96 62f08cbb 8d6ebd80 98d5e2ae 4b3392c4 f98e3e46 dd5791d1 5684cb2a e5ca1d32 29bfc0c8 5bc4654f 98b9431d 5b7de3bc f7c0f60 619865c5 5a17f759 ce1ed04a 981c8193 28ccb4e5 3427837d b7127ead f7463a53 d88b35f8 4406beb5 451948ad 64d706bb 3de3860 d018f551 3956ae00 5d029f9b c9f36c7 f50fc97e 773aa84 489f0ef7 5f297788 a994d11c fd23a838 73b345f9 66bddfca e7ad1222 873bf983 fec9d91a d85e4da3 384afb1d e6ca7365 8c761772 b8d67ef5 acf298d4 fd4e0e50 a4627ada ce1363b9 ab225049 43edecfc 6a51431 6a10959d 380447fa 2c7d4d0a b20d9f49 f9530530 a8a84234 92ce1289 ad89b9cf 2ced0cbc f9d08dc9 321033e4 457f45ce 669ac6be d0f2fe6f 714c81f5 1a8ce61b f3dcacf8 4d7ef31a f2d26da4 ed302d47 368bfcfa d6389954 d086bf40 10d5e47b 371b0816 f9c5ddf7 e07bcd9f fd38133f 1b71f730 3eff4029 a77aeba7 f4d13b7 864bbd49 e1c6e62e 874c3a7e dfc12c65 1f0219ab 4deead70 56001a6b 3ff9917 fa317b0d d457b0b3 15758987 c51cf690 bb7ae89b 3565fb12 17ff7c31 bbd14e89 9f9647c4 2b204635 ecdbb1ab a8cb514f a3267f39 a4c95180 b0a4423b e2428593 82518f21 128b1c66 3880c51c 1fa9e4a2 63b41a92 5c097d09 da2bff3 7d592bc8 2829e8bc 1bdb766b 770a1d55 830734aa 57a215a2 aeb889e9 d76ae36c 14c10fbd 3569540e 8a6beed7 f0ce5dcc 75b6b4f7 844596ce c12a9eb7 42022ccc ac897e4 13974147 e6d50d57 58c955af c70783b4 9a3b50d3 19da16ab 15a6fd39 c738ca9f 57647ccd 5963dd6d 70d9dcbf bd5f3217 a7511f6b 24b6f345 6d8072cc b0e6a834 696c8e4d 5ac645db 1a37bc6c 66e6d9f4 5b04c87 db7d0638 44875619 5cd210c0 2416a3f0 2b81bd9b e7181c85 84923479 9aa5de27 c64037bc 9a86be77 6a83c1d8 a88cbe4d b8bdaa9 d48e0b00 1b7f96ad 711e1963 461eeefd",
+      "seed": "42",
+      "seed_per_iteration": "0",
+      "validate_parameters": "1"
+    },
+    "gradient_booster": {
+      "dart_train_param": {
+        "normalize_type": "tree",
+        "one_drop": "0",
+        "rate_drop": "0",
+        "sample_type": "uniform",
+        "skip_drop": "0"
+      },
+      "gbtree_model_param": {
+        "num_parallel_tree": "5",
+        "num_trees": "1500"
+      },
+      "gbtree_train_param": {
+        "process_type": "default",
+        "tree_method": "hist",
+        "updater": "grow_gpu_hist",
+        "updater_seq": "grow_gpu_hist"
+      },
+      "name": "gbtree",
+      "specified_updater": false,
+      "tree_train_param": {
+        "alpha": "0",
+        "colsample_bylevel": "1",
+        "colsample_bynode": "0.800000012",
+        "colsample_bytree": "1",
+        "eta": "0.0500000007",
+        "gamma": "0",
+        "grow_policy": "depthwise",
+        "interaction_constraints": "",
+        "lambda": "10",
+        "learning_rate": "0.0500000007",
+        "max_bin": "256",
+        "max_cat_threshold": "64",
+        "max_cat_to_onehot": "4",
+        "max_delta_step": "0",
+        "max_depth": "7",
+        "max_leaves": "0",
+        "min_child_weight": "1",
+        "min_split_loss": "0",
+        "monotone_constraints": "()",
+        "refresh_leaf": "1",
+        "reg_alpha": "0",
+        "reg_lambda": "10",
+        "sampling_method": "uniform",
+        "sparse_threshold": "0.20000000000000001",
+        "subsample": "0.800000012"
+      },
+      "updater": [
+        {
+          "hist_train_param": {
+            "debug_synchronize": "0",
+            "max_cached_hist_node": "18446744073709551615"
+          },
+          "name": "grow_gpu_hist"
+        }
+      ]
+    },
+    "learner_model_param": {
+      "base_score": "[7.8187644E-1]",
+      "boost_from_average": "1",
+      "num_class": "0",
+      "num_feature": "18",
+      "num_target": "1"
+    },
+    "learner_train_param": {
+      "booster": "gbtree",
+      "disable_default_eval_metric": "0",
+      "multi_strategy": "one_output_per_tree",
+      "objective": "binary:logistic"
+    },
+    "metrics": [
+      {
+        "name": "logloss"
+      }
+    ],
+    "objective": {
+      "name": "binary:logistic",
+      "reg_loss_param": {
+        "scale_pos_weight": "1"
+      }
+    }
+  },
+  "version": [
+    3,
+    4,
+    1
+  ]
+}

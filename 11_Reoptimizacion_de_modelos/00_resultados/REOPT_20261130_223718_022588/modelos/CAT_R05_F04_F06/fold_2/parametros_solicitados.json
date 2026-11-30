@@ -1,0 +1,17 @@
+{
+  "iterations": 600,
+  "learning_rate": 0.05,
+  "depth": 6,
+  "l2_leaf_reg": 3,
+  "loss_function": "Logloss",
+  "thread_count": 4,
+  "random_seed": 42,
+  "use_best_model": false,
+  "verbose": false,
+  "eval_metric": "AUC",
+  "allow_writing_files": false,
+  "boosting_type": "Plain",
+  "task_type": "CPU",
+  "grow_policy": "SymmetricTree",
+  "rsm": 0.8
+}

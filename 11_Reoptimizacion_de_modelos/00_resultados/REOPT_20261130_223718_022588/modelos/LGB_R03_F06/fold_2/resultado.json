@@ -1,0 +1,31 @@
+{
+  "context_token": "cc3b68e8cb24af34d47a7ad3a2f85308826f3e937ea4516b51a75b7449d7b34c",
+  "fit_index_sha256": "50a80f88d1237c4f00c8ebda96e286ced618aebf916cf76db37b4b3ab86e98ea",
+  "valid_index_sha256": "7701affd513e63803c2bc1ee291a7642b470cd71dc5086dc0c9a2d8d45a68675",
+  "metrics": {
+    "id": "LGB_R03_F06",
+    "modelo_base": "LGB_06",
+    "referencia": "LGB_06_F06",
+    "fold": 2,
+    "n_ajuste": 93634,
+    "n_validacion": 23409,
+    "n_predictores": 19,
+    "auc_validacion": 0.9161109988647171,
+    "log_loss": 0.26341267873888763,
+    "brier_score": 0.07560706878661153,
+    "auc_ajuste": 0.9345619125060933,
+    "segundos_ajuste": 0.8995690000010654,
+    "segundos_prediccion": 0.4532701999996789,
+    "segundos_totales": 1.5027639000036288,
+    "dispositivo": "cpu",
+    "recarga_modelo_max_diferencia": 0.0,
+    "warnings": [],
+    "brecha_auc": 0.018450913641376188
+  },
+  "artifact_hashes": {
+    "modelo.joblib": "b3c13eafcd00a3c4206b505c680e9ab68bf7667ca49002d75360fd96c21cdd05",
+    "parametros_efectivos.json": "e5b07f3c7256e7d6827d7f0ac5e9ae6d1105aea4f23c27cf6420739803a8aab1",
+    "parametros_solicitados.json": "1926a067fe873bd5a3517025fc22852bd1421ba5bc699bba33af7436f9313caf",
+    "predicciones.npz": "039adac9a08d60a566524540c3993e02384deffcdf508f446f7d90cfc3798354"
+  }
+}

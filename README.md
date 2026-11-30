@@ -129,6 +129,8 @@ El [notebook 03 de blending FE](10_Feature_engineering/notebooks/03_blending_com
 
 El [notebook 04 de combinación](10_Feature_engineering/notebooks/04_combinacion_features.ipynb) completó seis configuraciones, 45 ajustes y 33 ensembles 85/15. CAT F04+F06 lidera individualmente (**0.919797243**); su mezcla con MLP F03+F07 alcanza **0.919998464**, apenas +0.000077747 y tres folds frente al provisional. Se conserva la referencia experimental anterior y se retienen dos candidatas con F03+F07. Las [conclusiones](10_Feature_engineering/05_conclusiones_combinacion_features.md) recomiendan omitir por ahora la ablación y discutir una reoptimización acotada. No se inició otra etapa.
 
+La fase de feature engineering queda **cerrada para el concurso, sin ablación**. La [fase 11](11_Reoptimizacion_de_modelos/README.md) completó 23 configuraciones, 145 ajustes y 46 mezclas 85/15. El máximo es **CAT F04+F06 histórico + MLP F03+F07 dropout 0.20**, AUC CV **0.920036873**, Log Loss **0.258013148** y Brier **0.074055014**: mejora +0.000038409 y cuatro folds frente al máximo histórico. Las [conclusiones](11_Reoptimizacion_de_modelos/02_conclusiones_reoptimizacion.md) retienen decay 0.001 como reserva y recomiendan cerrar esta ronda sin ampliar el tuning. Los 115 modelos externos reprodujeron exactamente sus OOF. La selección es exploratoria; el baseline operativo y SUB_003 permanecen intactos.
+
 ## Estructura del proyecto
 
 ```text
@@ -179,6 +181,11 @@ desafio-kaggle/
 │   ├── 03_conclusiones_screening.md
 │   ├── 04_conclusiones_blending_componentes.md
 │   └── 05_conclusiones_combinacion_features.md
+├── 11_Reoptimizacion_de_modelos/
+│   ├── notebooks/01_reoptimizacion_finalistas.ipynb
+│   ├── soporte/                       # Ajuste selectivo, análisis y recuperación
+│   ├── README.md
+│   └── 02_conclusiones_reoptimizacion.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -256,7 +263,10 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 
 ## Continuidad de la próxima sesión
 
-La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening, blending de componentes FE y combinación de familias. El máximo nuevo, **CAT F04+F06 + MLP F03+F07, 85/15**, obtiene AUC CV **0.919998464**, con mejora pequeña y tres folds frente a **CAT F06 + MLP F07 adición (0.919920717)**, que se conserva como referencia experimental. Se recomienda omitir por ahora la ablación y discutir reoptimización selectiva; no se ha iniciado. El baseline operativo **85 % XGBP_06 + 15 % MLP_S original** y SUB_003 permanecen intactos.
+La fase 11 está ejecutada y revisada. La candidata principal combina CAT F04+F06 histórico y MLP F03+F07 dropout 0.20 (85/15); decay 0.001 queda como reserva cercana. Se recomienda cerrar la búsqueda local y discutir una comparación reducida de componentes, sin asumir que las ganancias de dos modelos reoptimizados se suman. Esa comparación, nuevos pesos y cualquier submission requieren una decisión posterior.
+
+
+La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening, blending de componentes FE y combinación de familias. El máximo nuevo, **CAT F04+F06 + MLP F03+F07, 85/15**, obtiene AUC CV **0.919998464**, con mejora pequeña y tres folds frente a **CAT F06 + MLP F07 adición (0.919920717)**, que se conserva como referencia experimental. Se decidió cerrar feature engineering sin ablación e iniciar la preparación de la fase 11; sus experimentos ya se completaron y revisaron por separado. El baseline operativo **85 % XGBP_06 + 15 % MLP_S original** y SUB_003 permanecen intactos.
 
 El notebook 04 de la fase 08 confirmó la continuidad de **XGBoost 85/15** tras comparar los tres boosters con los mismos pesos neuronales. Se cerró el blending acotado sin sustituir el baseline ni abrir más rejillas. El aprendizaje residual posterior se evaluó en la fase 09 y tampoco justificó sustituirlo.
 

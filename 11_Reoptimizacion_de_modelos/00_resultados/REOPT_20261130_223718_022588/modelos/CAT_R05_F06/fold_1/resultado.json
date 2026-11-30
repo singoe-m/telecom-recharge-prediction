@@ -1,0 +1,31 @@
+{
+  "context_token": "cc3b68e8cb24af34d47a7ad3a2f85308826f3e937ea4516b51a75b7449d7b34c",
+  "fit_index_sha256": "05b5398d1f0b7b2188d87abb4a606599a2bc03557b983936a9f19887b114e189",
+  "valid_index_sha256": "0fd7bb64db3f972d3e9159852fa9fd609f8acfd797e8d15fc4194b45dc6b03e9",
+  "metrics": {
+    "id": "CAT_R05_F06",
+    "modelo_base": "CAT_07",
+    "referencia": "CAT_07_F06",
+    "fold": 1,
+    "n_ajuste": 93634,
+    "n_validacion": 23409,
+    "n_predictores": 19,
+    "auc_validacion": 0.9202283014612426,
+    "log_loss": 0.25826087660332725,
+    "brier_score": 0.07412492385729896,
+    "auc_ajuste": 0.9300574681925531,
+    "segundos_ajuste": 5.800714199998765,
+    "segundos_prediccion": 0.02174929999455344,
+    "segundos_totales": 5.862401299993508,
+    "dispositivo": "CPU",
+    "recarga_modelo_max_diferencia": 0.0,
+    "warnings": [],
+    "brecha_auc": 0.009829166731310512
+  },
+  "artifact_hashes": {
+    "modelo.joblib": "5131a8ef9c05e4d8e239bdc12f8578cf9497c62a65cae5f3788e403d8088b25f",
+    "parametros_efectivos.json": "ea9b4c94e4a27748891539ea1ab274633eaeb257e049706e61d5a1c1b9ab9e06",
+    "parametros_solicitados.json": "19bd7bd73997cff14e5b6b669c275520bf4d145d8942ad855fc3fb9fee0acc7c",
+    "predicciones.npz": "f5b823803f793aa48fa72883d14935fb7b027e7aefe36c314783e14da02bcb2b"
+  }
+}

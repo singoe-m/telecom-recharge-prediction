@@ -1,6 +1,6 @@
 # Fase 10 — Feature engineering
 
-**Estado: diseño, screening, blending FE y combinación de familias completados y revisados.** El notebook 01 utiliza exclusivamente desarrollo para diagnóstico; el 02 evaluó familias por separado y el 03 combinó componentes FE mediante OOF congeladas. El notebook 04 completó seis configuraciones cerradas y 33 ensembles; se recomienda omitir por ahora la ablación. No se consultaron conjuntos reservados. El notebook 05 de ablación sigue pendiente de autorización.
+**Estado: fase cerrada para el concurso.** Diseño, screening, blending FE y combinación de familias completados y revisados. El notebook 01 utiliza exclusivamente desarrollo para diagnóstico; el 02 evaluó familias por separado y el 03 combinó componentes FE mediante OOF congeladas. El notebook 04 completó seis configuraciones cerradas y 33 ensembles; se recomienda omitir por ahora la ablación. No se consultaron conjuntos reservados. La ablación se omite por bajo retorno esperado. La fase 11 completó y revisó por separado la reoptimización selectiva de las representaciones elegidas.
 
 El [notebook 01 ejecutado](notebooks/01_diseno_features.ipynb) presenta catálogo, controles, distribuciones completas, asociación descriptiva con RECARGA y comportamiento por las poblaciones históricas. Las [conclusiones únicas del diseño](02_conclusiones_diseno.md) distinguen observaciones, inferencias e hipótesis. La ejecución fijada es [FE_DISENO_20261130_182802_035968](00_resultados/FE_DISENO_20261130_182802_035968/), del 30/11/2026 a las 13:28, hora de Lima.
 
@@ -116,9 +116,9 @@ Se utilizó el entorno existente, sin instalaciones ni cambios en requirements. 
 1. **Notebook 02, completado:** screening incremental de F01–F07 sobre XGBP_06, CAT_07, LGB_06 y MLP_S, conservando sus hiperparámetros. Las 28 combinaciones iniciales se ampliaron, con autorización, a 29 al incluir F07 sustitución únicamente en la red.
 2. **Notebook 03, completado y revisado:** blending de seis boosters FE con tres variantes neuronales; 18 candidatas con pesos 85/15 y cero entrenamientos.
 3. **Notebook 04, completado y revisado:** seis combinaciones autorizadas, 45 ajustes y 33 ensembles OOF con pesos fijos.
-4. **Notebook 05, no iniciado:** se recomienda omitir por ahora la ablación por bajo valor incremental esperado; requiere una decisión posterior.
-5. **Notebook 06, pendiente:** comparación de finalistas y aporte individual y al ensemble.
-6. **Fase 11:** reoptimización selectiva de hiperparámetros y ponderaciones.
+4. **Notebook 05, omitido:** se cierra feature engineering sin ablación por bajo retorno esperado.
+5. **Comparación posterior:** se traslada a la fase 11; no se crea otro notebook en fase 10.
+6. **Fase 11, completada y revisada:** reoptimización selectiva de hiperparámetros; las ponderaciones permanecen 85/15 y no se optimizan en su notebook 01.
 
 Los modelos podrán conservar conjuntos diferentes de características. El screening deberá valorar tanto el modelo individual como su aporte al blending con otros componentes congelados y OOF alineadas, usando los cinco folds históricos. Deberán separarse la selección interna de épocas neuronales y la validación externa, y mantener el preprocesamiento aprendido aislado.
 
@@ -234,3 +234,7 @@ Los diagnósticos cubren las poblaciones históricas, sus seis intersecciones, p
 Para revisar: abrir el notebook 04 con la venv existente. Las salidas guardadas incluyen la interpretación; la ejecución existente se recupera y verifica por defecto. `RUN_ID=None` y `CREAR_NUEVA_EJECUCION=False` crean la primera ejecución o recuperan/reanudan la más reciente. Un RUN_ID fija una ejecución específica; cambiar fuentes o método provoca un error de integridad. Si el entrenamiento terminó pero falta el análisis o la auditoría, se completan esas etapas sin repetir ajustes. La primera ejecución verifica recarga de los 30 modelos externos, scalers, muestras elegibles, épocas y fórmulas de las 33 mezclas; las siguientes recuperan los resultados íntegros.
 
 La revisión completó el documento de conclusiones 05 y la sección 8 del notebook. Las modificaciones editoriales están registradas en el manifiesto de análisis, sin alterar las métricas ni los artefactos experimentales. **No se ejecuta el notebook 05, no se optimizan pesos, no hay submissions ni commit/push automáticos.**
+
+## Cierre para el concurso
+
+Se omite la ablación y se conservan fórmulas, módulos y artefactos de fase 10. La [fase 11](../11_Reoptimizacion_de_modelos/README.md) preparó una búsqueda cerrada sobre CAT F06/F04+F06, XGBP F04, LGB F06 y MLP F03+F07/F06+F07. La ejecución de fase 11 se completó y revisó por separado; sus resultados constan en su propio README y documento de conclusiones. Este cierre no modifica las recomendaciones históricas ni el baseline operativo de SUB_003.
