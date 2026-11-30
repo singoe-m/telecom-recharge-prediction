@@ -1,0 +1,31 @@
+{
+  "context_token": "fadc2a139cc1814038552039d88b85d093b978934b99b837df2e31847482da50",
+  "fit_index_sha256": "b5504ab803fe57ee3709f82a12b0adc4fb5d827d7fbfc80dc1050effdd7900c6",
+  "valid_index_sha256": "9ca05f8315e3f935c5777c259983874020c132195cfe806f52f45b7b60f7b86b",
+  "metrics": {
+    "id": "CAT_07_F06",
+    "modelo_base": "CAT_07",
+    "familia": "F06",
+    "modo": "add",
+    "fold": 5,
+    "n_ajuste": 93635,
+    "n_validacion": 23408,
+    "n_predictores": 19,
+    "auc_validacion": 0.9174329908058225,
+    "log_loss": 0.26172006263847186,
+    "brier_score": 0.07530280328495756,
+    "auc_ajuste": 0.930843089326082,
+    "segundos_ajuste": 5.950579000011203,
+    "segundos_prediccion": 0.025306900002760813,
+    "segundos_totales": 6.014142699990771,
+    "dispositivo": "CPU",
+    "recarga_modelo_max_diferencia": 0.0,
+    "warnings": [],
+    "brecha_auc": 0.013410098520259428
+  },
+  "artifact_hashes": {
+    "modelo.joblib": "1e27b68461344109f7b65a4afa4c2ac18ee1222623830eb8f403974507782555",
+    "parametros_efectivos.json": "0bb004822493849d0d47209be01d0c4099130581ae2fa885f41b7d91b6d1f420",
+    "predicciones.npz": "569c6a5655802623bbcd415baf8336647ad040d54c74c14fbdbd1f56473b9bdd"
+  }
+}

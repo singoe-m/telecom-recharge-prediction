@@ -1,0 +1,12 @@
+{
+  "context_token": "fadc2a139cc1814038552039d88b85d093b978934b99b837df2e31847482da50",
+  "epocas_seleccionadas": 45,
+  "epocas_ejecutadas_internas": 60,
+  "mejor_loss_interna": 0.2589120864868164,
+  "segundos_seleccion": 13.305395400006091,
+  "artifact_hashes": {
+    "seleccion_interna.pt": "86d1ab2ce868aaea41d82e61bfbbcfdf571a576381e37f087c2fac021e8aed54",
+    "preprocesador_interno.joblib": "4dd28b8243f6181dde5f1f0e1aedcf471cb27a2a63f3377b7b4b3f1d63f61b9d",
+    "historial_interno.csv": "211b6f8100df0b9276d0dbb0ede839fab1f669a37b12698c1a5d19eab735cc5b"
+  }
+}

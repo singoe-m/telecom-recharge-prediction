@@ -117,11 +117,13 @@ El mejor residual, RES_MLP_M con eta de inferencia 0.25, obtuvo AUC CV **0.91873
 
 Se conserva **XGBP_06 + MLP_S horizontal 85/15 como baseline para feature engineering** y se cierra la exploración arquitectónica sin abrir variantes nuevas. El [notebook ejecutado](09_Boosting_neuronal/notebooks/01_benchmark_boosting_residual.ipynb) y las [conclusiones](09_Boosting_neuronal/02_conclusiones.md) documentan el resultado negativo, las intensidades de corrección, las poblaciones y sus límites. No se usó el holdout local ni el test de Kaggle, ni se realizó otra submission.
 
-## Feature engineering: diseño y diagnóstico
+## Feature engineering: diseño y screening incremental
 
 La [fase 10](10_Feature_engineering/README.md) implementó siete familias de representaciones e interacciones de los 14 predictores: **38 características nuevas**, para un total de **52** en adición o **46** con sustitución de las seis originales por log1p. El [notebook ejecutado](10_Feature_engineering/notebooks/01_diseno_features.ipynb) diagnosticó exclusivamente las 117 043 filas de desarrollo; pasaron 19 controles agrupados, incluidas las frecuencias históricas de edad 80 y llamadas anteriores. No se entrenaron modelos ni se accedió al holdout o al test de Kaggle.
 
-Las [conclusiones de diseño](10_Feature_engineering/02_conclusiones_diseno.md) documentan heterogeneidad por antigüedad, colas, redundancias y limitaciones de las anomalías. Las asociaciones no demuestran utilidad incremental. El baseline experimental sigue siendo el horizontal **85/15**, AUC CV **0.918987914**. Se detuvo el trabajo antes del screening: el notebook 02 y la reoptimización posterior requieren una nueva autorización.
+Las [conclusiones de diseño](10_Feature_engineering/02_conclusiones_diseno.md) documentan heterogeneidad por antigüedad, colas, redundancias y limitaciones de las anomalías. Sus asociaciones no demostraban utilidad incremental. Posteriormente se autorizó y completó el [screening del notebook 02](10_Feature_engineering/notebooks/02_screening_features.ipynb): **29 configuraciones, 145 ajustes externos y 40 selecciones neuronales internas**, con los folds originales y sin acceder a conjuntos reservados.
+
+F04/F06 mejoraron consistentemente los tres boosters; en la red destacan F07 adición y F06. El mayor AUC CV del screening es **0.919823116**, obtenido por **85 % CAT_07 con F06 + 15 % MLP_S original**, frente al baseline global histórico **0.918987914**, con mejora en los cinco folds. Los modelos recargados reprodujeron las predicciones con diferencia máxima 0.0. Las [conclusiones del screening](10_Feature_engineering/03_conclusiones_screening.md) distinguen mejora individual, aporte al ensemble y cambios por población. El resultado es exploratorio: el baseline histórico continúa como referencia y el notebook 03 de combinaciones requiere revisión y autorización.
 
 ## Estructura del proyecto
 
@@ -166,10 +168,11 @@ desafio-kaggle/
 │   ├── 00_resultados/                 # Boosters, offsets internos, redes y OOF
 │   └── 02_conclusiones.md
 ├── 10_Feature_engineering/
-│   ├── notebooks/01_diseno_features.ipynb
-│   ├── soporte/                       # Transformaciones, controles y diagnóstico
-│   ├── 00_resultados/                 # Catálogo, esquemas, tablas y gráficos
-│   └── 02_conclusiones_diseno.md
+│   ├── notebooks/                     # 01 diseño; 02 screening incremental
+│   ├── soporte/                       # Transformaciones, entrenamiento y análisis
+│   ├── 00_resultados/                 # Diseño, modelos, OOF, métricas y gráficos
+│   ├── 02_conclusiones_diseno.md
+│   └── 03_conclusiones_screening.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -243,11 +246,11 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 - **Modelamiento básico:** referencia constante, regresión logística y árbol pequeño, con evaluación comparable y revisión de estabilidad. [Notebook y resultados](04_Modelamiento_basico/01_modelamiento_basico.ipynb).
 - **Diagnóstico OOF:** discriminación por segmento, pérdidas probabilísticas y comparación dentro y entre grupos. [Índice](05_Evaluacion_errores_SUB_001/README.md).
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
-- **Feature engineering, diseño completado:** siete familias independientes, dos modalidades de F07 y diagnóstico sobre desarrollo; screening todavía pendiente. [Conclusiones](10_Feature_engineering/02_conclusiones_diseno.md).
+- **Feature engineering, screening completado:** siete familias independientes, dos modalidades neuronales de F07 y 29 configuraciones sobre desarrollo; combinaciones todavía pendientes. [Diseño](10_Feature_engineering/02_conclusiones_diseno.md) y [screening](10_Feature_engineering/03_conclusiones_screening.md).
 
 ## Continuidad de la próxima sesión
 
-La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó el diseño y diagnóstico de características. La próxima sesión revisará esos resultados antes de autorizar el **screening incremental**, conservando el baseline **85 % XGBP_06 + 15 % MLP_S** y sus referencias originales. No se inició el notebook 02. La operación posterior SUB_003 se documenta por separado, sin incorporar sus datos de test al diseño de características.
+La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó el diseño y el **screening incremental** de características. La próxima sesión revisará las candidatas antes de autorizar el notebook 03: F04/F06 para los boosters y F07 adición/F06 para MLP_S. No se combinaron familias ni se reoptimizaron parámetros o pesos. El baseline **85 % XGBP_06 + 15 % MLP_S original** se mantiene como referencia histórica. SUB_003 se documenta por separado; sus datos de test no se incorporaron a estos experimentos.
 
 El notebook 04 de la fase 08 confirmó la continuidad de **XGBoost 85/15** tras comparar los tres boosters con los mismos pesos neuronales. Se cerró el blending acotado sin sustituir el baseline ni abrir más rejillas. El aprendizaje residual posterior se evaluó en la fase 09 y tampoco justificó sustituirlo.
 

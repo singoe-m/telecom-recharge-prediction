@@ -1,0 +1,30 @@
+id,modelo_base,familia,modo,delta_individual,delta_ensemble_local,delta_ensemble_global,folds_individual,folds_ensemble_local,folds_ensemble_global,clasificacion_individual,clasificacion_ensemble,interpretacion_signo
+XGBP_06_F01,XGBP_06,F01,add,9.3198315560760744e-06,8.3794478104692878e-06,8.3794478104692878e-06,3,2,2,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual y del ensemble
+XGBP_06_F02,XGBP_06,F02,add,3.5812669790491471e-05,1.9498627112635169e-05,1.9498627112635169e-05,3,3,3,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual y del ensemble
+XGBP_06_F03,XGBP_06,F03,add,3.4574366633299822e-05,3.4359429335828473e-05,3.4359429335828473e-05,5,4,4,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual y del ensemble
+XGBP_06_F04,XGBP_06,F04,add,0.00092142202759262217,0.00076063416785707714,0.00076063416785707714,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+XGBP_06_F05,XGBP_06,F05,add,3.098076101526459e-06,1.5722890084113316e-06,1.5722890084113316e-06,2,2,2,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual y del ensemble
+XGBP_06_F06,XGBP_06,F06,add,0.00086319661543667883,0.00072843411128735718,0.00072843411128735718,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+XGBP_06_F07,XGBP_06,F07,add,-5.7879974877184105e-05,-2.5738606325598212e-05,-2.5738606325598212e-05,1,2,2,Perjudicial bajo configuración actual,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+CAT_07_F01,CAT_07,F01,add,-0.00022741537747030804,-0.00018634038023159771,-0.00031252731598663264,0,0,0,Perjudicial bajo configuración actual,Perjudicial bajo configuración actual,Sin mejora en ambos criterios
+CAT_07_F02,CAT_07,F02,add,1.8421740400009767e-05,1.0875512787755781e-05,-0.00011531142296727914,3,3,0,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual y del ensemble
+CAT_07_F03,CAT_07,F03,add,-7.4915795128793763e-05,-4.8271966220192478e-05,-0.00017445890197522739,2,2,1,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+CAT_07_F04,CAT_07,F04,add,0.001005022650411158,0.00078753173808319141,0.00066134480232815651,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+CAT_07_F05,CAT_07,F05,add,3.0140518605747958e-05,2.0077046894129148e-05,-0.00010610988886090577,3,2,1,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual y del ensemble
+CAT_07_F06,CAT_07,F06,add,0.0011901256890646916,0.00096138923697350884,0.00083520230121847394,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+CAT_07_F07,CAT_07,F07,add,5.4369022272071632e-05,5.7397892385235849e-05,-6.878904336979908e-05,4,4,1,Prometedora,Prometedora,Mejora individual y del ensemble
+LGB_06_F01,LGB_06,F01,add,0,0,-0.00022671658857886801,0,0,1,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+LGB_06_F02,LGB_06,F02,add,1.9139778122401196e-05,-2.1676919140567462e-06,-0.00022888428049292476,3,3,2,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Mejora individual sin mejora del ensemble
+LGB_06_F03,LGB_06,F03,add,-2.3917530292827392e-05,-2.504205922841951e-05,-0.00025175864780728751,1,1,1,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+LGB_06_F04,LGB_06,F04,add,0.00076675335817888435,0.00063347930832420292,0.00040676271974533497,5,5,4,Prometedora,Prometedora,Mejora individual y del ensemble
+LGB_06_F05,LGB_06,F05,add,-6.3106929167533471e-05,-6.2556838992544603e-05,-0.00028927342757141262,2,2,1,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+LGB_06_F06,LGB_06,F06,add,0.0010156465133029924,0.00085704145976173152,0.00063032487118286351,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+LGB_06_F07,LGB_06,F07,add,0,0,-0.00022671658857886801,0,0,1,Incierta o prácticamente neutra,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+MLP_S_F01,MLP_S,F01,add,-0.00071258197121031324,-8.0271515845309343e-05,-8.0271515845309343e-05,2,1,1,Incierta o prácticamente neutra,Perjudicial bajo configuración actual,Sin mejora en ambos criterios
+MLP_S_F02,MLP_S,F02,add,-0.004456463459182736,-5.1047949603622021e-05,-5.1047949603622021e-05,0,2,2,Perjudicial bajo configuración actual,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+MLP_S_F03,MLP_S,F03,add,0.0012674700936341932,-8.778745801119036e-06,-8.778745801119036e-06,4,3,3,Prometedora,Incierta o prácticamente neutra,Mejora individual sin mejora del ensemble
+MLP_S_F04,MLP_S,F04,add,-0.0016351455154815398,-5.5879109204060032e-05,-5.5879109204060032e-05,1,3,3,Perjudicial bajo configuración actual,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+MLP_S_F05,MLP_S,F05,add,-0.0050836452671267907,-2.9423395865579848e-05,-2.9423395865579848e-05,0,2,2,Perjudicial bajo configuración actual,Incierta o prácticamente neutra,Sin mejora en ambos criterios
+MLP_S_F06,MLP_S,F06,add,0.0022006008414089174,8.8773472538195014e-05,8.8773472538195014e-05,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+MLP_S_F07,MLP_S,F07,add,0.0035426873286644512,0.00010732181538726237,0.00010732181538726237,5,5,5,Prometedora,Prometedora,Mejora individual y del ensemble
+MLP_S_F07_replace,MLP_S,F07,replace,0.003192698222843049,7.9577083321824565e-05,7.9577083321824565e-05,5,4,4,Prometedora,Prometedora,Mejora individual y del ensemble

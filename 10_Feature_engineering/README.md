@@ -1,8 +1,27 @@
 # Fase 10 — Feature engineering
 
-**Estado: diseño y diagnóstico completados; screening predictivo pendiente de autorización.** Se utilizaron exclusivamente las 117 043 filas de `00_data/split_80_20/train.csv` como datos de observación. No se entrenaron modelos, no se modificaron folds ni se abrieron holdout, test de Kaggle o train original completo.
+**Estado: diseño y screening incremental completados; combinaciones pendientes de revisión y autorización.** El notebook 01 utiliza exclusivamente las 117 043 filas de `00_data/split_80_20/train.csv` para diagnóstico, sin entrenar modelos. El notebook 02 evaluó las familias por separado sobre ese mismo desarrollo, sin modificar folds ni abrir holdout, test de Kaggle o train original completo.
 
 El [notebook 01 ejecutado](notebooks/01_diseno_features.ipynb) presenta catálogo, controles, distribuciones completas, asociación descriptiva con RECARGA y comportamiento por las poblaciones históricas. Las [conclusiones únicas del diseño](02_conclusiones_diseno.md) distinguen observaciones, inferencias e hipótesis. La ejecución fijada es [FE_DISENO_20261130_182802_035968](00_resultados/FE_DISENO_20261130_182802_035968/), del 30/11/2026 a las 13:28, hora de Lima.
+
+El [notebook 02 ejecutado](notebooks/02_screening_features.ipynb) completa las 29 configuraciones autorizadas y sus mezclas con componentes congelados. Las [conclusiones del screening](03_conclusiones_screening.md) responden las ocho preguntas y proponen candidatas para revisión. La ejecución [FE_SCREEN_20261130_185545_376826](00_resultados/FE_SCREEN_20261130_185545_376826/) comenzó a las 13:55, hora de Lima, y completó el entrenamiento en **38.9 minutos**.
+
+## Resultado del screening y continuidad
+
+| Modelo | Mejor familia individual | AUC CV individual | AUC CV de esa variante en ensemble |
+|---|---|---:|---:|
+| XGBP_06 | F04 | 0.919644163 | 0.919748548 |
+| CAT_07 | F06 | **0.919749611** | **0.919823116** |
+| LGB_06 | F06 | 0.919377090 | 0.919618239 |
+| MLP_S | F07 adición | 0.916857804 | 0.919095236 |
+
+El mejor ensemble observado mezcla **85 % CAT_07 + F06 y 15 % MLP_S original**. Supera al baseline global en **0.000835202** y en los cinco folds, con log loss **0.258537368** y Brier **0.074175162**. XGBoost + F06 tiene pérdidas ligeramente menores, con menor AUC; el criterio principal sigue siendo AUC. El máximo es una candidata exploratoria, no una sustitución operativa ni una evaluación independiente.
+
+Se proponen **F04/F06 para los tres boosters** y **F07 adición/F06 para MLP_S** como candidatas principales. F03 mejora la red individual pero no su mezcla en la media, por lo que queda como reserva para discusión. Adición supera a sustitución de F07 en AUC individual por 0.000349989 y en cuatro folds; su ventaja en mezcla es menor, aproximadamente 0.000027745.
+
+Las poblaciones matizan la decisión: CAT_07 + F06 mejora los cinco agregados históricos frente al global, pero pierde en edad 80 × nuevos. XGBoost + F04/F06 pierde en nuevos mientras mejora medios/antiguos. No se ajustan especialistas ni se convierten esos diagnósticos en reglas de entrenamiento.
+
+Se recargaron los **145 modelos externos**, con diferencia máxima **0.0**, comprobando además muestras elegibles, escaladores, índices y épocas. Las referencias originales no se reentrenaron. No se modificaron las fórmulas aprobadas ni hubo instalaciones, búsquedas de pesos, submissions, commit o push. **El notebook 03 no se creó ni ejecutó.**
 
 ## Baseline vigente y contexto
 
@@ -55,7 +74,7 @@ assert list(X_train.columns) == feature_names(config) == list(X_inferencia.colum
 
 Para reproducir una configuración persistida, se toman sus campos `families` y `f07_mode` y se construye el mismo `FeatureConfig`. El módulo no tiene `fit` ni guarda estadísticas poblacionales. El escalado, imputación u otros parámetros que se aprendan en experimentos posteriores deberán ajustarse dentro del fold, incluyendo su subdivisión de selección interna si corresponde.
 
-El notebook tiene `RECALCULAR=False`: abre la ejecución fijada, verifica hashes y muestra tablas y gráficos. Con `RECALCULAR=True` recalcula únicamente el diagnóstico en una carpeta nueva, sin sobrescribir resultados anteriores. No inicia modelos ni screening.
+El notebook 01 tiene `RECALCULAR=False`: abre la ejecución fijada, verifica hashes y muestra tablas y gráficos. Con `RECALCULAR=True` recalcula únicamente el diagnóstico en una carpeta nueva, sin sobrescribir resultados anteriores. No inicia modelos ni screening.
 
 ## Diagnóstico y hallazgos
 
@@ -67,7 +86,7 @@ El notebook tiene `RECALCULAR=False`: abre la ejecución fijada, verifica hashes
 
 Los continuos incluyen cuantiles, colas completas, estadísticos por clase y grupos descriptivos por signo con ceros separados. Los histogramas utilizan una escala visual con signo y bordes compartidos, sin cambiar datos ni descartar extremos. Los indicadores y otras variables discretas muestran frecuencias, positivos, negativos y tasas por valor en las doce poblaciones. No se interpretan asociaciones marginales como utilidad incremental.
 
-## Artefactos e integridad
+## Artefactos e integridad del diseño
 
 ```text
 10_Feature_engineering/
@@ -92,9 +111,9 @@ El manifiesto registra SHA-256 del train y las fuentes históricas, código, fue
 
 Se utilizó el entorno existente, sin instalaciones ni cambios en requirements. Las versiones efectivas están en el manifiesto. El aviso de deprecación de `float_precision` en pandas no cambia el diagnóstico; se conserva la lectura de precisión histórica para verificar la referencia decimal.
 
-## Roadmap documentado, no ejecutado
+## Roadmap y estado de ejecución
 
-1. **Notebook 02:** screening incremental de F01–F07 sobre XGBP_06, CAT_07, LGB_06 y MLP_S, conservando sus hiperparámetros: 28 combinaciones iniciales con F07 en adición. La sustitución será una variante adicional explícita solo si se autoriza.
+1. **Notebook 02, completado:** screening incremental de F01–F07 sobre XGBP_06, CAT_07, LGB_06 y MLP_S, conservando sus hiperparámetros. Las 28 combinaciones iniciales se ampliaron, con autorización, a 29 al incluir F07 sustitución únicamente en la red.
 2. **Notebook 03:** combinación de familias prometedoras para cada modelo.
 3. **Notebook 04:** ablación y eliminación de redundancias que hayan resultado perjudiciales.
 4. **Notebook 05:** comparación de finalistas y aporte individual y al ensemble.
@@ -102,4 +121,62 @@ Se utilizó el entorno existente, sin instalaciones ni cambios en requirements. 
 
 Los modelos podrán conservar conjuntos diferentes de características. El screening deberá valorar tanto el modelo individual como su aporte al blending con otros componentes congelados y OOF alineadas, usando los cinco folds históricos. Deberán separarse la selección interna de épocas neuronales y la validación externa, y mantener el preprocesamiento aprendido aislado.
 
-Las hipótesis provienen de desarrollo reutilizado y de procesos temporales parcialmente documentados. Esta fase no aporta nuevas fuentes de información ni evaluación independiente. **El diseño termina aquí; el notebook 02 requiere autorización posterior.** Sin selección supervisada, optimización, submissions, commit o push.
+Las hipótesis provienen de desarrollo reutilizado y de procesos temporales parcialmente documentados. Esta fase no aporta nuevas fuentes de información ni evaluación independiente. El diseño terminó antes de entrenar; el screening del notebook 02 se autorizó posteriormente como intervención separada. Sin optimización de parámetros, submissions, commit o push durante el screening.
+
+## Protocolo del screening incremental
+
+El [notebook 02](notebooks/02_screening_features.ipynb) evalúa **29 configuraciones**: siete familias independientes × cuatro modelos, más F07 sustitución únicamente en MLP_S. Son **145 ajustes externos**, más **40 selecciones neuronales internas**, sin reentrenar las referencias. Las fórmulas aprobadas de `feature_engineering.py` permanecen intactas.
+
+La ejecución fijada es `FE_SCREEN_20261130_185545_376826`. Los parámetros completos de XGBP_06, CAT_07 y LGB_06 se recuperan de las selecciones de la fase 07, no se aproximan. Se conservan CUDA para XGBoost y MLP_S y CPU para CatBoost/LightGBM: se prioriza aislar el cambio de representación, sin agregar controles de backend ni instalaciones. Los tiempos históricos de CPU son de pocos segundos por fold; no se presupone una aceleración práctica de GPU para esas dos bibliotecas.
+
+Las características se construyen en la precisión original antes de escalado o float32, verificando los 49 225 casos del pico en F02. Las redes usan exactamente las semillas y funciones de selección/reajuste de la fase 08, recuperando sus índices internos archivados. Cada variante selecciona nuevas épocas mediante BCE interna, reinicia la red y reajusta el preprocesador en todo el entrenamiento externo; el fold OOF solo evalúa.
+
+La evaluación individual compara cada variante con su mismo modelo original. Para cada booster nuevo, la mezcla usa 85 % de sus OOF y 15 % de MLP_S original. Se compara con el ensemble original de ese booster y con el global XGBP_06 + MLP_S 85/15. Para cada red nueva, se congela XGBP_06 original al 85 %. No se cambian ponderaciones ni se juntan dos componentes modificados.
+
+Antes de entrenar se fijó una clasificación práctica: **prometedora** con delta AUC CV >0.00005 y mejora en al menos cuatro folds; **perjudicial bajo la configuración actual** con delta <−0.00005 y pérdida en al menos cuatro; resto **incierta o prácticamente neutra**. El umbral organiza la revisión y no es una prueba de significación. Pérdidas, poblaciones, estabilidad y costo complementan el criterio principal sin vetar automáticamente una mejora de AUC.
+
+`screening_features.py` reutiliza la infraestructura histórica y guarda modelos, preprocesadores, historiales y predicciones por fold. Cada fold completo y selector dispone de un comprobante con hashes y token del contexto experimental. Al reanudar se validan antes de recuperarlos; los artefactos incompletos no se declaran verificados. `analisis_screening.py` genera los dos rankings, métricas individuales y de mezclas, diagnósticos, descomposición y gráficos. Ambos son dependencias funcionales del notebook.
+
+Para reanudar esta misma ejecución desde la raíz, únicamente si fuera necesario:
+
+```powershell
+.\.venv\Scripts\python.exe -B 10_Feature_engineering/soporte/screening_features.py --resume 10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826
+```
+
+Los resultados completos se interpretan en [03_conclusiones_screening.md](03_conclusiones_screening.md). El notebook 03 de combinaciones sigue pendiente de revisión y autorización; no forma parte de esta ejecución.
+
+## Artefactos del screening y comprobación
+
+Además de los artefactos del diseño se conservan dos módulos funcionales, `screening_features.py` y `analisis_screening.py`, el notebook 02 y el documento de conclusiones 03. En la ejecución de screening:
+
+```text
+FE_SCREEN_20261130_185545_376826/
+|-- configuraciones.json              # 29 esquemas y parámetros históricos completos
+|-- manifiesto_entrenamiento.json
+|-- manifiesto_analisis.json
+|-- particiones.npz                   # Índices externos e internos exactos
+|-- predicciones_oof.csv              # Cuatro referencias + 29 variantes, alineadas por fila
+|-- predicciones_ensembles.csv        # Tres referencias + 29 mezclas, pesos fijos
+|-- historiales_neuronales.csv
+|-- comparacion_general.csv
+|-- metricas_*.csv                    # Folds, rankings, poblaciones, controles y costos
+|-- graficos/*.png                    # Ocho visualizaciones de decisión
+`-- modelos/<configuracion>/fold_<n>/
+    |-- resultado.json               # Comprobante de fold terminado y hashes
+    |-- predicciones.npz
+    |-- modelo.joblib                # Booster, si corresponde
+    |-- parametros_efectivos.json     # Booster, si corresponde
+    `-- ...                          # Red, escaladores, selector, historiales y comprobante
+```
+
+Los checkpoints neuronales y transformadores mantienen el formato de la fase 08: `modelo.pt`, `preprocesador.joblib`, `seleccion_interna.pt`, `preprocesador_interno.joblib`, sus dos historiales y `seleccion.json`. Los comprobantes se consumen para verificar y reanudar, no son reportes operativos descartables. Modelos, arrays, OOF e historiales individuales permanecen locales y excluidos de Git; se versionan código, tablas agregadas, configuración, manifiestos y gráficos.
+
+Las métricas incluyen 33 configuraciones individuales —cuatro originales y 29 variantes— y 32 ensembles —tres originales y 29 variantes—: **65 filas de resumen, 325 por fold y 1 170 diagnósticos poblacionales**. Las máscaras adicionales de pico y actividad anterior son solo diagnósticas. La descomposición del AUC se calcula para máximos por modelo y tipo más el global, reutilizando las funciones de la fase 05. La clasificación no es una prueba de significación; las pérdidas y el costo no vetan automáticamente una ganancia de AUC.
+
+La recarga completa y auditoría ya se ejecutaron. Para comprobar huellas, alineación y métricas sin entrenar ni repetir inferencia de los 145 modelos:
+
+```powershell
+.\.venv\Scripts\python.exe -B 10_Feature_engineering/soporte/analisis_screening.py --run 10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826 --verify
+```
+
+La opción adicional `--reload-models` repite únicamente inferencia y las comprobaciones de escaladores, sin entrenar. El notebook carga por defecto los artefactos terminados, con `REANUDAR_ENTRENAMIENTO=False`. Los tiempos de inferencia incluyen las predicciones de ajuste y validación necesarias para las métricas, según la convención histórica; las mezclas no implican un nuevo entrenamiento. Los tres selectores que llegaron a 150 épocas se documentan sin extender el límite.

@@ -1,0 +1,51 @@
+{
+  "status": "complete",
+  "training_manifest_sha256": "78fcc979269372aea08d219549db38563975f7b773d77c63a75930c8286c7fad",
+  "new_external_fits": 145,
+  "new_internal_neural_selection_fits": 40,
+  "baseline_global": "ENS_ORIGINAL_XGBP_06",
+  "featured_for_decomposition": [
+    "ENS_ORIGINAL_XGBP_06",
+    "ENS_CAT_07_F06",
+    "CAT_07_F06",
+    "ENS_XGBP_06_F04",
+    "XGBP_06_F04",
+    "ENS_LGB_06_F06",
+    "LGB_06_F06",
+    "ENS_MLP_S_F07",
+    "MLP_S_F07"
+  ],
+  "classification_rule": "Prometedora si delta > 0.00005 y >=4 folds; perjudicial si delta < -0.00005 y >=4 pérdidas; resto incierta/neutra. Pérdidas y poblaciones anotadas, sin veto automático.",
+  "exploratory_selection_on_reused_oof": true,
+  "independent_generalization_evaluation": false,
+  "weight_optimization_performed": false,
+  "family_combinations_performed": false,
+  "code_hashes": {
+    "10_Feature_engineering/soporte/analisis_screening.py": "42c950310c1405821a5b959a5fd27235e9a7c506db388ae617ec7b61f222a100",
+    "08_Benchmark_MLP/soporte/aporte_mlp_s.py": "e0b66fb1b5fa94fc327530d83898490046be99adcfe790f88ae40015cf7f5e75",
+    "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22"
+  },
+  "artifact_hashes": {
+    "comparacion_general.csv": "823e4d8ae0e9d26b84a3467f1b6b2818066c944bf5d98974c453db8f0dfa56ba",
+    "historiales_neuronales.csv": "4adc121381d218d4a25d1944a8616755b88c90465f697d755b9a73a9496e3a53",
+    "metricas_advertencias.csv": "650a2ef71f6366e77d07e2eb8ab43dc13e7626f89998d669d29e9b7b31da6776",
+    "metricas_aporte_incremental.csv": "c58257575dee731a1005a8776f0dfc68fa8b446da0e37c35d2ec58c063596367",
+    "metricas_descomposicion_auc.csv": "d09d899820efb40d425e248f29b0ccf7c648808e932ef319b5a908a1a80a0aa5",
+    "metricas_entrenamiento.csv": "1d08060d042626ab9f8f090a7d4c9874ef1e2ed66ed9ff61913a87904de55a37",
+    "metricas_pares_auc.csv": "de982925cf99159b38cdeb0429eacad9b12a143f7cf107b3f0cbe475d0ea191e",
+    "metricas_por_fold.csv": "d5775458e907d69d8d12ed2bbc529938d6f73bb61a0365de91d7ee58e10c779c",
+    "metricas_por_segmento.csv": "bd4667486e0eef92ad479ca6956da11e9150f05864f8e18285a96833c4b011f6",
+    "metricas_rankings.csv": "779f011a5842af31f6a80eb8d7bfe74a1e70e3f47265266648d91db6466135ea",
+    "metricas_reproduccion.csv": "44142a5b4866dcdfde5f2f463101df1980118d9f38ac403b72f239be35fa95f2",
+    "predicciones_ensembles.csv": "c08ac27efac26e50b09a2fd9f8a019a7c7ea0ed99eea518cbe3a3113030aa26c",
+    "graficos/01_delta_individual.png": "c9ecc5f9263f7ed4099746479fbca032d1cac105589911cab106abd72c229b7c",
+    "graficos/02_delta_ensemble.png": "f7a80f8807db4b7a9bff6278f22ebb331ed9f9125b542632e44fcfbaf1af5484",
+    "graficos/03_aporte_vs_individual.png": "9d7839fa59679125113a0519d97fdffa3f082a8ad0d75641fb858ba94be6ab8c",
+    "graficos/04_deltas_por_fold.png": "b38826f22001fb5161b385ee14fab0ea0ffc2af240d05ce47e6c72d9301d81c0",
+    "graficos/05_convergencia_mlp.png": "122ece5100929b48c1b1a94ca3c02ecb5dade388af772e478fc2b2857ec790e6",
+    "graficos/06_f07_modalidades.png": "d7d37ece9672563ff67ff2665eeaec9156c9a99234fadb6cbb66ed5f0d63dd01",
+    "graficos/07_poblaciones_destacadas.png": "ff71d2722096c3cd549038d08f8f13b883b3060408beeedb1cae733264304ccb",
+    "graficos/08_costo_mejora.png": "f787acfb560c50e6e4848799476c0e7128c36cab5649140708f7ac42c4252fd4"
+  },
+  "notebook_source_sha256": "45bf2948cefa8e411868b97f0d4c9a3cf6874fe954aa17d7be7d32f44962e3cc"
+}
