@@ -165,3 +165,7 @@ Se cierra el alcance del notebook 02. Durante esta revisión no se optimizan pon
 - [Procedencia](00_resultados/MULTIBOOST_20261130_233446_008946/procedencia_oof.json), [configuraciones](00_resultados/MULTIBOOST_20261130_233446_008946/configuraciones.json), [manifiesto](00_resultados/MULTIBOOST_20261130_233446_008946/manifiesto.json), [gráficos](00_resultados/MULTIBOOST_20261130_233446_008946/graficos/) y [módulo funcional](soporte/ensemble_multibooster.py).
 
 Las predicciones mezcladas y metadatos individuales permanecen locales, excluidos de Git. Las correcciones editoriales del notebook se registran en el manifiesto sin alterar las fórmulas, métricas o artefactos experimentales.
+
+## Continuidad autorizada: ponderaciones
+
+El [notebook 03](notebooks/03_optimizacion_ponderaciones.ipynb) se completó y revisó posteriormente, con 1215 vectores OOF y cero entrenamientos o inferencias. Las [conclusiones de ponderaciones](04_conclusiones_ponderaciones.md) recomiendan W00300, AUC CV 0.920350647439, preservando el máximo multibooster como referencia histórica. Se cierra la optimización; la evaluación local y el reajuste posterior todavía requieren autorización.

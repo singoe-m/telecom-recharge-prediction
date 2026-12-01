@@ -1,0 +1,55 @@
+{
+  "architectures": [
+    "Completa",
+    "Compacta",
+    "Minima"
+  ],
+  "grid_step": ".10",
+  "grid_points_per_architecture": 286,
+  "additional_historical_reference_per_architecture": 1,
+  "B_regions": 2,
+  "B_region_L1_separation": ".30",
+  "B_rounds": 2,
+  "B_step": ".025",
+  "B_max_family_displacement": ".10",
+  "B_max_new_per_architecture": 150,
+  "B_round1_transfers": [
+    ".025",
+    ".05",
+    ".075",
+    ".10"
+  ],
+  "B_round2_transfers": [
+    ".025",
+    ".05"
+  ],
+  "C_external_regions": 2,
+  "C_cat_grid_step": ".25",
+  "C_cat_include_uniform": true,
+  "C_neural_grid": [
+    "0",
+    ".25",
+    ".5",
+    ".75",
+    "1"
+  ],
+  "C_order": "CAT, MLP, una revisión local CAT de .25; Compacta solo MLP",
+  "D_max_new_per_architecture": 50,
+  "D_step": ".01",
+  "D_centers": 3,
+  "D_additional_best_neighborhood_checks": 1,
+  "competitive_auc_tolerance": 2.5e-05,
+  "stable_min_coverage": 0.75,
+  "stable_min_neighbors": 6,
+  "recommendation_neighbor_mean_tolerance": 1e-05,
+  "batch_size": 12,
+  "cpu_threads": 4,
+  "lofo_pool": "Solo A: cuadrícula fija .10 + referencia predefinida; internas históricas",
+  "lofo_ties": "media 4 folds; menos componentes; clave de pesos y arquitectura, sin pérdidas del fold omitido",
+  "final_refit_policy": "No se ejecuta. Parámetros y épocas por fold se conservan; propuesta fija: mediana de épocas y semilla de reajuste del fold 1.",
+  "new_training": 0,
+  "models_loaded": false,
+  "inference": false,
+  "holdout_used": false,
+  "kaggle_test_used": false
+}

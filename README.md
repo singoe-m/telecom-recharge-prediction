@@ -133,6 +133,8 @@ La fase de feature engineering queda **cerrada para el concurso, sin ablación**
 
 La reoptimización de hiperparámetros permanece cerrada. El [notebook 02 multibooster](11_Reoptimizacion_de_modelos/notebooks/02_ensemble_multibooster.ipynb) completó 19 estructuras arbóreas y 76 horizontales OOF sin entrenamiento ni inferencia. El máximo **C4+X1+L1 con N4** obtiene AUC CV **0.920310859**, Log Loss **0.257509236** y Brier **0.073905426**: mejora +0.000273985 y cuatro folds frente al máximo anterior. Las [conclusiones](11_Reoptimizacion_de_modelos/03_conclusiones_ensemble_multibooster.md) proponen compararlo con alternativas de cinco y cuatro componentes, muy próximas en AUC, antes de adoptar mayor complejidad. La auditoría verificó 109 vectores; no se optimizaron pesos ni se realizó otra submission.
 
+El [notebook 03 de ponderaciones](11_Reoptimizacion_de_modelos/notebooks/03_optimizacion_ponderaciones.ipynb) completó 1215 vectores efectivos y las etapas A–D. Se recomienda **W00300**, con **CAT/XGB/LGB/MLP 37.5/20/20/22.5 %**, AUC CV **0.920350647439**, Log Loss **0.257417599** y Brier **0.073874382**: mejora +0.000039789 y los cinco folds frente al multibooster. El máximo numérico, **0.920352571200**, apenas aventaja 0.000001924. Las [conclusiones](11_Reoptimizacion_de_modelos/04_conclusiones_ponderaciones.md) conservan una alternativa compacta, explicitan el LOFO reducido (0.920317580193) y recomiendan cerrar la optimización. El JSON fija pesos y procedencia; evaluar localmente o reajustar requiere autorización posterior.
+
 ## Estructura del proyecto
 
 ```text
@@ -184,11 +186,12 @@ desafio-kaggle/
 │   ├── 04_conclusiones_blending_componentes.md
 │   └── 05_conclusiones_combinacion_features.md
 ├── 11_Reoptimizacion_de_modelos/
-│   ├── notebooks/                     # 01 tuning revisado; 02 multibooster revisado
+│   ├── notebooks/                     # 01–02 revisados; 03 ponderaciones revisado
 │   ├── soporte/                       # Ajuste selectivo, análisis y recuperación
 │   ├── README.md
 │   ├── 02_conclusiones_reoptimizacion.md
-│   └── 03_conclusiones_ensemble_multibooster.md
+│   ├── 03_conclusiones_ensemble_multibooster.md
+│   └── 04_conclusiones_ponderaciones.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
@@ -266,7 +269,7 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 
 ## Continuidad de la próxima sesión
 
-Los notebooks 01 y 02 de fase 11 están ejecutados y revisados. La reoptimización queda cerrada y el máximo multibooster es C4+X1+L1 con N4 (0.920310859). Se propone un conjunto reducido para ponderaciones: ese máximo de siete componentes, C3+X1+L1 con N4 (cinco) y C1+X1+L1 con N1 (cuatro). Las dos opciones compactas quedan a menos de 0.00003 de AUC. La optimización de pesos requiere autorización posterior; el baseline operativo y SUB_003 permanecen intactos.
+Los tres notebooks de fase 11 están ejecutados y revisados; se recomienda cerrar la optimización y congelar W00300: C1=C2=C3=12.5 %, X1=L1=20 %, N1=N2=11.25 %. La alternativa compacta es W00763, con cinco componentes. La siguiente fase deberá evaluar las configuraciones congeladas, considerando la exposición histórica del holdout, y requiere autorización posterior. No se ha ejecutado esa evaluación ni el reajuste final; SUB_003 y el baseline operativo permanecen intactos.
 
 
 La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening, blending de componentes FE y combinación de familias. El máximo nuevo, **CAT F04+F06 + MLP F03+F07, 85/15**, obtiene AUC CV **0.919998464**, con mejora pequeña y tres folds frente a **CAT F06 + MLP F07 adición (0.919920717)**, que se conserva como referencia experimental. Se decidió cerrar feature engineering sin ablación e iniciar la preparación de la fase 11; sus experimentos ya se completaron y revisaron por separado. El baseline operativo **85 % XGBP_06 + 15 % MLP_S original** y SUB_003 permanecen intactos.

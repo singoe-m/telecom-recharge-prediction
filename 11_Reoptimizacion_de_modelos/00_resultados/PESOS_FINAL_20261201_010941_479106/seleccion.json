@@ -1,0 +1,172 @@
+{
+  "roles": {
+    "maximo_numerico": {
+      "arch": "Completa",
+      "outer": [
+        "39/100",
+        "4/25",
+        "9/40",
+        "9/40"
+      ],
+      "cat": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "neural": "1/2"
+    },
+    "mejor_region_estable": {
+      "arch": "Completa",
+      "outer": [
+        "39/100",
+        "4/25",
+        "9/40",
+        "9/40"
+      ],
+      "cat": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "neural": "1/2"
+    },
+    "recomendada": {
+      "arch": "Completa",
+      "outer": [
+        "3/8",
+        "1/5",
+        "1/5",
+        "9/40"
+      ],
+      "cat": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "neural": "1/2"
+    },
+    "maximo_Completa": {
+      "arch": "Completa",
+      "outer": [
+        "39/100",
+        "4/25",
+        "9/40",
+        "9/40"
+      ],
+      "cat": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "neural": "1/2"
+    },
+    "robusta_Completa": {
+      "arch": "Completa",
+      "outer": [
+        "3/8",
+        "1/5",
+        "1/5",
+        "9/40"
+      ],
+      "cat": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "neural": "1/2"
+    },
+    "maximo_Compacta": {
+      "arch": "Compacta",
+      "outer": [
+        "3/10",
+        "9/40",
+        "9/40",
+        "1/4"
+      ],
+      "cat": [
+        "0",
+        "0",
+        "1"
+      ],
+      "neural": "1/2"
+    },
+    "robusta_Compacta": {
+      "arch": "Compacta",
+      "outer": [
+        "3/10",
+        "9/40",
+        "9/40",
+        "1/4"
+      ],
+      "cat": [
+        "0",
+        "0",
+        "1"
+      ],
+      "neural": "1/2"
+    },
+    "maximo_Minima": {
+      "arch": "Minima",
+      "outer": [
+        "33/100",
+        "1/5",
+        "13/50",
+        "21/100"
+      ],
+      "cat": [
+        "1",
+        "0",
+        "0"
+      ],
+      "neural": "1"
+    },
+    "robusta_Minima": {
+      "arch": "Minima",
+      "outer": [
+        "7/20",
+        "1/5",
+        "1/4",
+        "1/5"
+      ],
+      "cat": [
+        "1",
+        "0",
+        "0"
+      ],
+      "neural": "1"
+    },
+    "alternativa_compacta": {
+      "arch": "Compacta",
+      "outer": [
+        "3/10",
+        "9/40",
+        "9/40",
+        "1/4"
+      ],
+      "cat": [
+        "0",
+        "0",
+        "1"
+      ],
+      "neural": "1/2"
+    }
+  },
+  "ids": {
+    "maximo_numerico": "W00428",
+    "mejor_region_estable": "W00428",
+    "recomendada": "W00300",
+    "maximo_Completa": "W00428",
+    "robusta_Completa": "W00300",
+    "maximo_Compacta": "W00763",
+    "robusta_Compacta": "W00763",
+    "maximo_Minima": "W01210",
+    "robusta_Minima": "W01094",
+    "alternativa_compacta": "W00763"
+  },
+  "notes": {
+    "global": "Región competitiva con vecinos medidos; no equivalencia estadística.",
+    "Completa": "Región competitiva con vecinos medidos; no equivalencia estadística.",
+    "Compacta": "Región competitiva con vecinos medidos; no equivalencia estadística.",
+    "Minima": "Región competitiva con vecinos medidos; no equivalencia estadística."
+  }
+}
