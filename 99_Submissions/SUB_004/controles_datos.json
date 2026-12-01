@@ -1,0 +1,6 @@
+{
+  "raw_train_is_development_union_holdout": true,
+  "raw_test_equals_val_content_and_order": true,
+  "training_test_disjoint_ids": true,
+  "sample_order_matches_official": true
+}

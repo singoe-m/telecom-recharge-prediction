@@ -1,0 +1,91 @@
+{
+  "completed_fits": [
+    {
+      "scope": "local",
+      "alias": "C1",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "local",
+      "alias": "C2",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "local",
+      "alias": "C3",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "local",
+      "alias": "X1",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "local",
+      "alias": "L1",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "local",
+      "alias": "N1",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "local",
+      "alias": "N2",
+      "rows": 117043,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "C1",
+      "rows": 146304,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "C2",
+      "rows": 146304,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "C3",
+      "rows": 146304,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "X1",
+      "rows": 146304,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "L1",
+      "rows": 146304,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "N1",
+      "rows": 146304,
+      "status": "PASS"
+    },
+    {
+      "scope": "final",
+      "alias": "N2",
+      "rows": 146304,
+      "status": "PASS"
+    }
+  ],
+  "fresh_local_and_final_models": true,
+  "neural_scalers_match_training_only": true,
+  "fixed_epoch_policy_verified": true
+}

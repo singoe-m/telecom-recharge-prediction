@@ -1,0 +1,6 @@
+id,roc_auc,log_loss,brier_score,nota,gini,average_precision
+SUB_001,0.88573489277155737,,,AUC histórico; sin reconstrucción de modelos ni métricas faltantes.,,
+SUB_002_XGBP_06,0.92390069517960149,0.25291562649247712,0.072743861239751864,Selección histórica sobre el mismo holdout.,,
+SUB_002_LGB_06,0.92356379889026641,0.25338337279873752,0.072868067718109303,Selección histórica sobre el mismo holdout.,,
+SUB_002_CAT_07,0.92327570279018456,0.25385470301512197,0.072949786292087829,Selección histórica sobre el mismo holdout.,,
+SUB_003_85_15,0.92415271249265274,0.25287984036726852,0.07264907166791286,OOF/modelos originales y épocas diferentes; comparación descriptiva.,0.84830542498530548,0.97060959358354459

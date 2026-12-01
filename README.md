@@ -16,7 +16,7 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación y optimización de modelos, benchmark MLP, blending y una evaluación anidada de boosting neuronal residual.
 3. **Competir por el mejor resultado:** optimización inicial completada y SUB_002 enviada y verificada con XGBP_06, seleccionado entre los tres finalistas.
 
-Hay tres submissions verificadas. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
+Hay cuatro submissions verificadas. SUB_004 obtuvo puntaje público **0.920** con la configuración congelada W00300. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
 
 Se envió [SUB_003](99_Submissions/SUB_003/README.md), ensemble horizontal **85 % XGBP_06 + 15 % MLP_S**, para la tercera entrega: AUC local **0.924152712**, frente a **0.923900695** de SUB_002, con menores log loss y Brier. Kaggle confirmó **COMPLETE**, referencia **59169638** y puntaje público **0.919**, igual al valor mostrado para SUB_002. Se realizó un único envío el 30/11/2026 a las 13:04, hora de Lima. El test se reutilizó para esta decisión; no se establece una mejora pública a partir del puntaje redondeado.
 
@@ -135,6 +135,8 @@ La reoptimización de hiperparámetros permanece cerrada. El [notebook 02 multib
 
 El [notebook 03 de ponderaciones](11_Reoptimizacion_de_modelos/notebooks/03_optimizacion_ponderaciones.ipynb) completó 1215 vectores efectivos y las etapas A–D. Se recomienda **W00300**, con **CAT/XGB/LGB/MLP 37.5/20/20/22.5 %**, AUC CV **0.920350647439**, Log Loss **0.257417599** y Brier **0.073874382**: mejora +0.000039789 y los cinco folds frente al multibooster. El máximo numérico, **0.920352571200**, apenas aventaja 0.000001924. Las [conclusiones](11_Reoptimizacion_de_modelos/04_conclusiones_ponderaciones.md) conservan una alternativa compacta, explicitan el LOFO reducido (0.920317580193) y recomiendan cerrar la optimización. El JSON fija pesos y procedencia; evaluar localmente o reajustar requiere autorización posterior.
 
+La [fase 12](12_Evaluacion_final/README.md) completó la evaluación congelada de W00300 y preparó **SUB_004**, posteriormente enviada y verificada con puntaje público **0.920** (referencia **59184470**). El holdout obtuvo **AUC 0.925073841319**, Log Loss **0.250861757** y Brier **0.072034772**, frente al AUC 0.924152712493 de SUB_003. Se completaron 14 ajustes nuevos y la reconstrucción del CSV desde los siete modelos definitivos fue exacta. Las [conclusiones](12_Evaluacion_final/02_conclusiones_evaluacion.md) conservan la limitación de exposición histórica del holdout. No hubo cambios de configuración según el resultado ni envío automático.
+
 ## Estructura del proyecto
 
 ```text
@@ -192,10 +194,16 @@ desafio-kaggle/
 │   ├── 02_conclusiones_reoptimizacion.md
 │   ├── 03_conclusiones_ensemble_multibooster.md
 │   └── 04_conclusiones_ponderaciones.md
+├── 12_Evaluacion_final/
+│   ├── notebooks/01_evaluacion_holdout.ipynb
+│   ├── soporte/                       # Ajuste, evaluación, inferencia y preparación
+│   ├── 00_resultados/                 # Cierre local congelado, modelos y diagnósticos
+│   └── 02_conclusiones_evaluacion.md
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
-│   └── SUB_003/                       # Horizontal 85/15 enviado: puntaje público 0.919
+│   ├── SUB_003/                       # Horizontal 85/15 enviado: puntaje público 0.919
+│   └── SUB_004/                       # W00300 enviado: puntaje público 0.920
 ├── scripts/                          # Preparación de Git y verificación sin entrenar
 ├── .gitignore
 ├── .gitattributes
@@ -269,7 +277,7 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 
 ## Continuidad de la próxima sesión
 
-Los tres notebooks de fase 11 están ejecutados y revisados; se recomienda cerrar la optimización y congelar W00300: C1=C2=C3=12.5 %, X1=L1=20 %, N1=N2=11.25 %. La alternativa compacta es W00763, con cinco componentes. La siguiente fase deberá evaluar las configuraciones congeladas, considerando la exposición histórica del holdout, y requiere autorización posterior. No se ha ejecutado esa evaluación ni el reajuste final; SUB_003 y el baseline operativo permanecen intactos.
+La investigación y optimización están cerradas. SUB_004 fue enviada una sola vez y Kaggle confirmó COMPLETE, referencia 59184470 y puntaje público 0.920. El CSV tiene 62 702 filas y conserva la huella verificada en fase 12. No se cambiaron decisiones según holdout o leaderboard. Los registros de preparación se mantienen como evidencia histórica y el estado vigente consta en el manifiesto; el envío no cambia automáticamente la declaración de baseline operativo.
 
 
 La fase 09 cerró la exploración arquitectónica con resultado negativo para el boosting residual frente al blending. La fase 10 completó diseño, screening, blending de componentes FE y combinación de familias. El máximo nuevo, **CAT F04+F06 + MLP F03+F07, 85/15**, obtiene AUC CV **0.919998464**, con mejora pequeña y tres folds frente a **CAT F06 + MLP F07 adición (0.919920717)**, que se conserva como referencia experimental. Se decidió cerrar feature engineering sin ablación e iniciar la preparación de la fase 11; sus experimentos ya se completaron y revisaron por separado. El baseline operativo **85 % XGBP_06 + 15 % MLP_S original** y SUB_003 permanecen intactos.

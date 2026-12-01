@@ -65,3 +65,6 @@ catboost_info/
 
 # Copias completas de notebooks conservadas como evidencia local
 00_trazabilidad/**/originales/**/*.ipynb
+
+# Agregados reproducibles de SUB_004; submission y predicciones siguen locales
+!99_Submissions/SUB_004/metricas_*.csv

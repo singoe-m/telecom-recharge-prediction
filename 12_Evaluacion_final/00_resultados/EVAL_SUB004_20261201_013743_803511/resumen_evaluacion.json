@@ -1,0 +1,18 @@
+{
+  "status": "evaluated_without_selection",
+  "rows": 29261,
+  "positives": 22879,
+  "negatives": 6382,
+  "ensemble": {
+    "roc_auc": 0.9250738413192761,
+    "gini": 0.8501476826385521,
+    "log_loss": 0.25086175650877296,
+    "brier_score": 0.07203477224943332,
+    "average_precision": 0.9707627545274318
+  },
+  "local_fit_count": 7,
+  "independent_final_evaluation": false,
+  "configuration_changed_after_holdout": false,
+  "auc_gate": null,
+  "proceed_to_final_refit": true
+}

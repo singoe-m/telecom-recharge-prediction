@@ -1,0 +1,116 @@
+{
+  "submission_id": "SUB_004",
+  "configuration": "W00300",
+  "configuration_sha256": "9e4e696843050631321a55da272a8096257a227a0e370e9b2274d183b6cb9074",
+  "frozen_at_utc": "2026-12-01T01:37:43.806633+00:00",
+  "weights": {
+    "C1": "1/8",
+    "C2": "1/8",
+    "C3": "1/8",
+    "X1": "1/5",
+    "L1": "1/5",
+    "N1": "9/80",
+    "N2": "9/80"
+  },
+  "neural_epochs": {
+    "N1": 56,
+    "N2": 55
+  },
+  "neural_seed": 20001,
+  "budget": {
+    "local": 7,
+    "final": 7,
+    "total": 14
+  },
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "threads": 4,
+  "deterministic_pytorch": true,
+  "AMP": false,
+  "TF32": false,
+  "expected_data_hashes": {
+    "created_at_utc": "2026-11-23T16:52:04.164524+00:00",
+    "test_size": 0.2,
+    "random_state": 42,
+    "shuffle": true,
+    "stratify": "RECARGA",
+    "versions": {
+      "python": "3.13.3",
+      "pandas": "3.1.1",
+      "scikit-learn": "1.9.1"
+    },
+    "sources_sha256": {
+      "train.csv": "aca6b7462a8226e93349fbec5e1bee0055de3ff6f808c586d6f16ddb4fafe702",
+      "test.csv": "e2136ac08b16088ebb52ee65e3de4bfc4c65cca34605eb7ae5dc8c04324c4df7",
+      "submission.csv": "26a340656e27fdd33ebabf6b12ee903f761ad358bee6aeaf1bb19b454811cf8d",
+      "diccionario_columnas.md": "6afcf5abbd0048526f79d986cc369ba1c540364f6c4c47809de61ef08eb0e7eb"
+    },
+    "summary": [
+      {
+        "conjunto": "train_original",
+        "filas": 146304,
+        "clase_0": 31912,
+        "clase_1": 114392,
+        "tasa_recarga": 0.7818788276465442
+      },
+      {
+        "conjunto": "train_nuevo",
+        "filas": 117043,
+        "clase_0": 25530,
+        "clase_1": 91513,
+        "tasa_recarga": 0.7818750373794247
+      },
+      {
+        "conjunto": "test_local",
+        "filas": 29261,
+        "clase_0": 6382,
+        "clase_1": 22879,
+        "tasa_recarga": 0.7818939885854892
+      }
+    ],
+    "roles": {
+      "train.csv": "training",
+      "test.csv": "local_evaluation",
+      "val.csv": "unlabeled_kaggle_test"
+    },
+    "outputs_sha256": {
+      "diccionario_columnas.md": "6afcf5abbd0048526f79d986cc369ba1c540364f6c4c47809de61ef08eb0e7eb",
+      "README.md": "2bf0c7c01402815c54749aa4d3f1522133fd34693fe97a6998e6e7f029318463",
+      "submission.csv": "26a340656e27fdd33ebabf6b12ee903f761ad358bee6aeaf1bb19b454811cf8d",
+      "test.csv": "3cbbac63235c5bbb170c1c7ad9587a384163fc739fa5b67662ef931ad15049e3",
+      "train.csv": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+      "val.csv": "e2136ac08b16088ebb52ee65e3de4bfc4c65cca34605eb7ae5dc8c04324c4df7"
+    }
+  },
+  "code_hashes": {
+    "12_Evaluacion_final/soporte/diagnostico_final.py": "99d4415fb2e3df061fce0028b9ca63d02de42d7bc551bd236547bec8c3d3551a",
+    "12_Evaluacion_final/soporte/preparacion_sub004.py": "887f51a447422240af25d336d4a6b17716738847e3f547bcc42dbf7958acc2d7",
+    "10_Feature_engineering/soporte/feature_engineering.py": "968464eab2a6bee95f30d725da13f79794cdf75a29e3733805c6c28a12068cd3",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff",
+    "11_Reoptimizacion_de_modelos/soporte/reoptimizacion.py": "24b3be17df59ff2d42bc06ae0937b433285316d70879f4f36ca82cec70d78371"
+  },
+  "bootstrap": {
+    "replicates": 500,
+    "seed": 428004,
+    "confidence": 0.95,
+    "min_per_class": 30
+  },
+  "family_diagnostics": "Cuatro contrastes descriptivos: excluir una familia y renormalizar; no candidatas ni selección.",
+  "holdout_rule": "Solo evaluación; continuar independientemente del AUC. Detener solo por error técnico/integridad/leakage.",
+  "current_authorization": {
+    "local_evaluation": true,
+    "full_data_refit_after_local_documentation": true,
+    "kaggle_submission": false
+  },
+  "epoch_policy_limit": "Medianas trasladadas a mayor muestra: heurística congelada, no optimalidad garantizada.",
+  "independent_evaluation": false
+}

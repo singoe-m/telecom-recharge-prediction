@@ -1,0 +1,17 @@
+{
+  "arguments": [
+    "competitions",
+    "submit",
+    "desafio-de-programacion-2026-2",
+    "-f",
+    "C:\\Proyectos\\diplomado\\desafio-kaggle\\99_Submissions\\SUB_004\\submission.csv",
+    "-m",
+    "SUB_004 - W00300 - ensemble multibooster final - CAT XGB LGB MLP",
+    "--wait",
+    "20"
+  ],
+  "returncode": 0,
+  "stdout": "Submission ref: 59184470\n9 submissions remaining today.\nSubmission status: PENDING...\nSubmission status: PENDING...\nSubmission status: PENDING...\nSubmission scored. Public score: 0.920\nSuccessfully submitted to Desaf�o de Programaci�n 2026-2",
+  "stderr": "\n  0%|          | 0.00/1.64M [00:00<?, ?B/s]\n  1%|          | 16.0k/1.64M [00:00<00:32, 53.2kB/s]\n 11%|#1        | 192k/1.64M [00:00<00:02, 600kB/s]  \n 32%|###2      | 544k/1.64M [00:00<00:01, 790kB/s]\n 38%|###8      | 640k/1.64M [00:01<00:01, 691kB/s]\n 52%|#####2    | 880k/1.64M [00:01<00:00, 830kB/s]\n100%|##########| 1.64M/1.64M [00:01<00:00, 865kB/s]\n",
+  "checked_at_utc": "2026-12-01T01:48:52.793906+00:00"
+}

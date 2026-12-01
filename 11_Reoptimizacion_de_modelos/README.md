@@ -192,3 +192,9 @@ El JSON `configuracion_final_recomendada.json` describe la jerarquía y vector r
 **Para revisar:** abrir el notebook 03 con la venv; las salidas guardadas, sección 9 y conclusiones 04 incluyen la interpretación. El manifiesto registra la edición documental, conservando resultados y JSON final. Puede requerir varios minutos para ordenar y evaluar las probabilidades, aunque no entrene. `RUN_ID=None` y `CREAR_NUEVA_EJECUCION=False` crean la primera ejecución o recuperan/reanudan la última. Mantener False para recuperar y un RUN_ID permite fijar una carpeta. Las diez conclusiones y el JSON fueron revisados; la evaluación local requiere autorización posterior.
 
 La búsqueda y auditoría están completadas. La revisión no amplió configuraciones ni ejecutó otra búsqueda. No hay nuevas instalaciones, entrenamientos, inferencias, features, stacking, especialistas, acceso al holdout/test de Kaggle o submissions. No se hace commit/push automáticamente ni se sustituye el baseline operativo.
+
+## Continuidad: evaluación final autorizada
+
+La [fase 12](../12_Evaluacion_final/README.md) ejecutó posteriormente la evaluación congelada de W00300 y preparó SUB_004, con AUC local 0.925073841319. Se completaron los 14 ajustes autorizados, sin búsquedas o cambios basados en el holdout. Las conclusiones de fase 11 y la configuración original permanecen como evidencia histórica; SUB_004 está pendiente de envío y no reemplaza automáticamente el baseline operativo.
+
+SUB_004 fue enviada posteriormente con autorización explícita y Kaggle confirmó COMPLETE, puntaje público 0.920 y referencia 59184470. No se alteraron las conclusiones OOF ni las ponderaciones tras consultar el leaderboard.

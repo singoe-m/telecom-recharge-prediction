@@ -1,0 +1,37 @@
+{
+  "context_token": "9e4e696843050631321a55da272a8096257a227a0e370e9b2274d183b6cb9074:local:da0bfb7866d9713af653f1c825d8c645b3dbfcf60d686d9a4783a789b1b0203d",
+  "alias": "L1",
+  "scope": "local",
+  "training_rows": 117043,
+  "training_ids_sha256": "da0bfb7866d9713af653f1c825d8c645b3dbfcf60d686d9a4783a789b1b0203d",
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "TOTAL_SEGUNDOS",
+    "PROP_SEGUNDOS_ACTUALES",
+    "TOTAL_MB",
+    "PROP_MB_ACTUALES",
+    "N_ACTIVIDADES_POSITIVAS"
+  ],
+  "fresh_model": true,
+  "fit_seconds": 0.7801467000099365,
+  "device": "cpu",
+  "warnings": [],
+  "artifact_hashes": {
+    "modelo.joblib": "fc956e9cd1a3150235072923888663613153bc3fa75cb146408a12f5b7a006b0",
+    "parametros_solicitados.json": "e55ad164a2da53d10818356c7c49d891e13575ed0270a49746e2dc6fdd29e867",
+    "parametros_efectivos.json": "18fa2d4167f3cf414d007b3cbf992c4dc25fd7128a11cbdb83ea254864bd5d73"
+  }
+}

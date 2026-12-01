@@ -1,0 +1,36 @@
+{
+  "context_token": "9e4e696843050631321a55da272a8096257a227a0e370e9b2274d183b6cb9074:final:c3d935cc4eff747746819dae3216003a90338c35d6776c0b3aa8b3799d757c2a",
+  "alias": "X1",
+  "scope": "final",
+  "training_rows": 146304,
+  "training_ids_sha256": "c3d935cc4eff747746819dae3216003a90338c35d6776c0b3aa8b3799d757c2a",
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "DELTA_SEGUNDOS",
+    "DELTA_LOG_SEGUNDOS",
+    "DELTA_MB",
+    "DELTA_LOG_MB"
+  ],
+  "fresh_model": true,
+  "fit_seconds": 7.145642799994675,
+  "device": "cuda:0",
+  "warnings": [],
+  "artifact_hashes": {
+    "modelo.joblib": "bb7c25c166a06b7c5ad282d684c5d4cc6fa38d9297e963b9e5b2025eb9e4ad60",
+    "parametros_solicitados.json": "b2a0c9af760c8fc702e5f4cebadf9364ab101dd39d9a934396afd9683d37c81e",
+    "parametros_efectivos.json": "c695238e888008f58e4958c5218abf078e5b4bcb9db04cff897a653eab25db5f"
+  }
+}
