@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "context_token": "e7a20a53459d7200c98dc64ab4db2cf899cf9eed5220ca48259149e72025b3d7",
+  "configuracion": "KD15_A100_T050",
+  "alpha": 1.0,
+  "T": 0.5,
+  "semilla": 20001,
+  "fold": 1,
+  "epocas": 56,
+  "inferencia_T": 1.0,
+  "checkpoint": "ultima_epoca",
+  "fit_indices_sha256": "05b5398d1f0b7b2188d87abb4a606599a2bc03557b983936a9f19887b114e189",
+  "fit_ids_sha256": "80acf51ebf35648f10a6eb24e654a041a75221ba8589b196021dc0384dfa21b9",
+  "preprocesador_path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/preprocesamiento/F1/preprocesador.joblib",
+  "preprocesador_sha256": "b8ce57fb3fd222822ec888ae6cef8e411fbd9006743010c791cff3e09bba7129",
+  "clipping_logit_n": 0,
+  "epsilon_logit": 2.220446049250313e-16,
+  "entrenamiento_con_diagnosticos_s": 16.909050099988235,
+  "parametros_entrenables": 3969,
+  "modelo_bytes": 19593,
+  "max_delta_recarga": 0.0,
+  "artifact_hashes": {
+    "modelo.pt": "59def2c67276300ed1d10cda3d2d70a98c5ec18868f2735a110a59722c6fe999",
+    "historial.csv": "6b5c7bdbb5dad5e29e1d26a7671d1e56c0d80a5e88eab65475084ff7a97fc964",
+    "control_pareado.json": "d975181a74618b6b7ce602fba115e2f0cdb1357e0d512a72f2c3458684aba167",
+    "predicciones.csv": "791043c35c5421796de1596b4d3e982f75add104968c7e8fff84c4df0b5d6a3c"
+  }
+}

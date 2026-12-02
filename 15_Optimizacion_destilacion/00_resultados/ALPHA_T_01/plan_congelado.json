@@ -1,0 +1,203 @@
+{
+  "context_token": "74a617913165e897a9d9656064b44d8628f42033e640d0d17d12c1c296020002",
+  "creado_utc": "2026-12-02T12:05:30.329769+00:00",
+  "fuentes_targets": {
+    "99_Submissions/SUB_004/manifiesto.json": "8502735d513886d2e2d80f10aaa17f7d57748b716e74ead52fdefc821662f50d",
+    "99_Submissions/SUB_004/configuracion_final.json": "9e4e696843050631321a55da272a8096257a227a0e370e9b2274d183b6cb9074",
+    "11_Reoptimizacion_de_modelos/00_resultados/PESOS_FINAL_20261201_010941_479106/manifiesto.json": "a13862ae743a5b129488b72724375b2aa56c99ea3d53bad5ecb864e329159095",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/manifiesto_entrenamiento.json": "78fcc979269372aea08d219549db38563975f7b773d77c63a75930c8286c7fad",
+    "00_data/split_80_20/split_metadata.json": "4b046246291a04569a0e8a21fe3d71ed1770b8792b82887226712eed215ca22c",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json": "3f6a3d74f99e5ccd28ffc42ae8d28aae8c1529cb1c6444829e1a09e08c4b2242",
+    "00_data/split_80_20/train.csv": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+    "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/manifiesto_entrenamiento.json": "14b00cf4761755de1860b87ba0a9e96cdb70d74897443f20195ebfad2093c493",
+    "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/particiones.npz": "13663d44252d0045b746dbb838b10912235b32b22c7c6a5a66918f18de1e2176",
+    "10_Feature_engineering/soporte/feature_engineering.py": "968464eab2a6bee95f30d725da13f79794cdf75a29e3733805c6c28a12068cd3",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/plan_congelado.json": "231d11e6e17dd17ad12a531d415731fc1d57b6346f53ecba7e74d2bfef6a2c19",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/manifiesto.json": "062c30d44969b047aa6bc601d2d21449651446103fccb2503d50444e4b01b958",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F1.csv": "2551054e8628209ac84c9f8172f158ffb0782b7997133c71a198326f0ed32c52",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F2.csv": "b25b2ddcc9a9c75824e1db3b571b5de9ce6b8cb13ef62446bea5534f79a3d144",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F3.csv": "fb9fe0b6b82143b2245dc152c23c199dc58900f5113de5b6bb31ce1879de9ef7",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F4.csv": "6f737c4401358a3451345b3c7bbcee198f849ac1216d17a8d580bb9a2db0cff3",
+    "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F5.csv": "f28989804fd930ea28ae9a72545496fafb3bfadf7eaa37531e91d4ddec017579"
+  },
+  "manifest_fase14_sha256": "9c2765ebbdbeeb5b2daf7f06b6eaf067e882621f48de933ccf44ebae7d179fbb",
+  "plan_fase14_sha256": "83ef16e016e2866b8831e99a18acbfa30530590449a36d05c84f570169765788",
+  "codigo_notebook_sha256": "e522faba3c760f94538c1ca55282fed24565dfde867918cab28b9edae59b62bd",
+  "especificaciones": {
+    "REF_SUP": {
+      "alpha": 0.0,
+      "T": 1.0,
+      "origen": "fase14",
+      "id14": "KD_00_SUPERVISED"
+    },
+    "KD15_A050_T050": {
+      "alpha": 0.5,
+      "T": 0.5,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A050_T100": {
+      "alpha": 0.5,
+      "T": 1.0,
+      "origen": "fase14",
+      "id14": "KD_01_HYBRID"
+    },
+    "KD15_A050_T200": {
+      "alpha": 0.5,
+      "T": 2.0,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A050_T400": {
+      "alpha": 0.5,
+      "T": 4.0,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A075_T050": {
+      "alpha": 0.75,
+      "T": 0.5,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A075_T100": {
+      "alpha": 0.75,
+      "T": 1.0,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A075_T200": {
+      "alpha": 0.75,
+      "T": 2.0,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A075_T400": {
+      "alpha": 0.75,
+      "T": 4.0,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A100_T050": {
+      "alpha": 1.0,
+      "T": 0.5,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A100_T100": {
+      "alpha": 1.0,
+      "T": 1.0,
+      "origen": "fase14",
+      "id14": "KD_02_PURE"
+    },
+    "KD15_A100_T200": {
+      "alpha": 1.0,
+      "T": 2.0,
+      "origen": "fase15",
+      "id14": null
+    },
+    "KD15_A100_T400": {
+      "alpha": 1.0,
+      "T": 4.0,
+      "origen": "fase15",
+      "id14": null
+    }
+  },
+  "semillas": [
+    20001,
+    20002,
+    20003
+  ],
+  "epocas": 56,
+  "parameters_N1": {
+    "architectures": {
+      "MLP_S": {
+        "hidden": [
+          64,
+          32
+        ],
+        "dropout": 0.2
+      }
+    },
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 150,
+    "patience": 15,
+    "early_stopping_metric": "inner_validation_BCE_loss_minimum",
+    "min_delta": 0.0,
+    "inner_validation_fraction": 0.2,
+    "inner_seed_base": 4200,
+    "selection_seed_base": 10000,
+    "refit_seed_base": 20000,
+    "seed_rule": "base + fold; mismas semillas por fold entre arquitecturas",
+    "outer_cv": {
+      "type": "StratifiedKFold",
+      "n_splits": 5,
+      "shuffle": true,
+      "random_state": 42
+    },
+    "preprocessing": "median imputation keep_empty_features + StandardScaler, fold-local",
+    "selection_refit": "fresh model; full external training; selected epoch count",
+    "class_weight": null,
+    "oversampling": false,
+    "precision": "float32; no AMP; no TF32",
+    "deterministic_algorithms": true,
+    "inference_batch_size": 8192,
+    "segments": {
+      "Nuevos": "ANTIG <= 3",
+      "Medios": "3 < ANTIG <= 12",
+      "Antiguos": "ANTIG > 12",
+      "EDAD=80": "EDAD == 80",
+      "Otras edades": "EDAD != 80"
+    }
+  },
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "LLAMADAS_INACTIVIDAD_PERSISTENTE",
+    "LLAMADAS_ACTIVACION",
+    "LLAMADAS_DESACTIVACION",
+    "LLAMADAS_ACTIVIDAD_PERSISTENTE",
+    "MB_INACTIVIDAD_PERSISTENTE",
+    "MB_ACTIVACION",
+    "MB_DESACTIVACION",
+    "MB_ACTIVIDAD_PERSISTENTE",
+    "LOG1P_SEGUNDOS_TRAFICO_ACTUAL",
+    "LOG1P_SEGUNDOS_TRAFICO_ANTERIOR",
+    "LOG1P_MB_TRAFICO_ACTUAL",
+    "LOG1P_MB_TRAFICO_ANTERIOR",
+    "LOG1P_RECARGA_ANTERIOR",
+    "LOG1P_ANTIG"
+  ],
+  "epsilon_logit": 2.220446049250313e-16,
+  "objetivo_auc": 0.919850647439,
+  "inferencia_T": 1.0,
+  "presupuesto_nuevo": 150,
+  "entorno_versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "hilos": 4
+}

@@ -1,0 +1,353 @@
+[
+  {
+    "configuracion": "REF_SUP",
+    "alpha": 0.0,
+    "T": 1.0,
+    "semilla": 20001,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_00_SUPERVISED_s20001.csv",
+    "sha256": "bb1d650a02f01b168a00c20e72a65f1ae3de50d238e79fd9694e69b5f609b3d0"
+  },
+  {
+    "configuracion": "REF_SUP",
+    "alpha": 0.0,
+    "T": 1.0,
+    "semilla": 20002,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_00_SUPERVISED_s20002.csv",
+    "sha256": "1d6d65f541827be5254f86a80d1b7e5980c16b359cdae3daf363a0a461b0e8a1"
+  },
+  {
+    "configuracion": "REF_SUP",
+    "alpha": 0.0,
+    "T": 1.0,
+    "semilla": 20003,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_00_SUPERVISED_s20003.csv",
+    "sha256": "46a554a334572f86b5efd7d87bf6de0ab31a91a4cb1d34d0693c3b29560ff7af"
+  },
+  {
+    "configuracion": "KD15_A050_T050",
+    "alpha": 0.5,
+    "T": 0.5,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T050_s20001.csv",
+    "sha256": "236f629777675b62bce041763d6927c5e2ff515e7ad0f6f7f34735d68c4b00b5"
+  },
+  {
+    "configuracion": "KD15_A050_T050",
+    "alpha": 0.5,
+    "T": 0.5,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T050_s20002.csv",
+    "sha256": "dbfc6f8f69b41890a18844943b45b313d5491680fbde8198f595271869bc9ef4"
+  },
+  {
+    "configuracion": "KD15_A050_T050",
+    "alpha": 0.5,
+    "T": 0.5,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T050_s20003.csv",
+    "sha256": "eba1ab252ae8033a3b45afed43d6940f1287113e8355884947b42604707bc0c1"
+  },
+  {
+    "configuracion": "KD15_A050_T100",
+    "alpha": 0.5,
+    "T": 1.0,
+    "semilla": 20001,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_01_HYBRID_s20001.csv",
+    "sha256": "e3f5056ffe0edb2ded05c4d9fa87325dad9d142a1360fcd110f0c348f0bfc8c3"
+  },
+  {
+    "configuracion": "KD15_A050_T100",
+    "alpha": 0.5,
+    "T": 1.0,
+    "semilla": 20002,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_01_HYBRID_s20002.csv",
+    "sha256": "960c41a3d5675a91a4bf4793fae7d724063c7e2625a294880b991b108bdc63f5"
+  },
+  {
+    "configuracion": "KD15_A050_T100",
+    "alpha": 0.5,
+    "T": 1.0,
+    "semilla": 20003,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_01_HYBRID_s20003.csv",
+    "sha256": "b1b8b6d8bdcb64ce1ed24c167a09ef4bb7564c79bfa1c5f4c74af89a2734e4f5"
+  },
+  {
+    "configuracion": "KD15_A050_T200",
+    "alpha": 0.5,
+    "T": 2.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T200_s20001.csv",
+    "sha256": "4e2a7222bbcbd743570740acd497be6c9c15ec456c9687b5c1baf3715dd46c9f"
+  },
+  {
+    "configuracion": "KD15_A050_T200",
+    "alpha": 0.5,
+    "T": 2.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T200_s20002.csv",
+    "sha256": "5a18677622bcf7de73e78c080f086d76581906193d432db917f9b7de7c98c70a"
+  },
+  {
+    "configuracion": "KD15_A050_T200",
+    "alpha": 0.5,
+    "T": 2.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T200_s20003.csv",
+    "sha256": "b3cb4f8b2e83c5e6c116e3899e0f86c9fe60779c58b5c1df2abe3afacc5fcb2a"
+  },
+  {
+    "configuracion": "KD15_A050_T400",
+    "alpha": 0.5,
+    "T": 4.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T400_s20001.csv",
+    "sha256": "046607b36f0403eee9f31d8367108cfdf1bfd07579b04cd50d4f14778fa78f33"
+  },
+  {
+    "configuracion": "KD15_A050_T400",
+    "alpha": 0.5,
+    "T": 4.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T400_s20002.csv",
+    "sha256": "2905184cbc2dea129920be220deea53b550a1b076add06a232672b4e03a4f535"
+  },
+  {
+    "configuracion": "KD15_A050_T400",
+    "alpha": 0.5,
+    "T": 4.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A050_T400_s20003.csv",
+    "sha256": "735c2896352e721711791df6d7a7a4d5505da9e33eaf13f93ed3fa9ab11e1bb0"
+  },
+  {
+    "configuracion": "KD15_A075_T050",
+    "alpha": 0.75,
+    "T": 0.5,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T050_s20001.csv",
+    "sha256": "ea51266f615acac109d99e920620d024c72a28224c41b41336fa417034eebc63"
+  },
+  {
+    "configuracion": "KD15_A075_T050",
+    "alpha": 0.75,
+    "T": 0.5,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T050_s20002.csv",
+    "sha256": "d2705533ce3509bc077cd1b63e91768d59d097cecfc1975c862ba2aa8a60dfce"
+  },
+  {
+    "configuracion": "KD15_A075_T050",
+    "alpha": 0.75,
+    "T": 0.5,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T050_s20003.csv",
+    "sha256": "ff8ffd5e8e827099f86a41ee08dddea73a9665c15037bbbef04887a8e42afc59"
+  },
+  {
+    "configuracion": "KD15_A075_T100",
+    "alpha": 0.75,
+    "T": 1.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T100_s20001.csv",
+    "sha256": "7bc81df7fb8672a00cc8598ff62d440ed2b11c8d20bbdc01c68b67d3c701d4d1"
+  },
+  {
+    "configuracion": "KD15_A075_T100",
+    "alpha": 0.75,
+    "T": 1.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T100_s20002.csv",
+    "sha256": "6c1af67c81f16596e5a5206dd49250658c31b82abeb4472f102dfc036a2849b4"
+  },
+  {
+    "configuracion": "KD15_A075_T100",
+    "alpha": 0.75,
+    "T": 1.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T100_s20003.csv",
+    "sha256": "04f0471e8f2b343fb02ae48b726039eb1865690ebb735547e7fd8c0c0b5f3c6e"
+  },
+  {
+    "configuracion": "KD15_A075_T200",
+    "alpha": 0.75,
+    "T": 2.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T200_s20001.csv",
+    "sha256": "70c4c97f9e7a94b504aab552648c8146b53d6cb710f054b3b06427a27103dbf1"
+  },
+  {
+    "configuracion": "KD15_A075_T200",
+    "alpha": 0.75,
+    "T": 2.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T200_s20002.csv",
+    "sha256": "b27e2c595f4e6926676722ccfbae65c21e44f3eff32d8bebf9f391b48ac01187"
+  },
+  {
+    "configuracion": "KD15_A075_T200",
+    "alpha": 0.75,
+    "T": 2.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T200_s20003.csv",
+    "sha256": "eab453b60442329a4c821578475b831a6aabee6abf59928c1242fdc549be2188"
+  },
+  {
+    "configuracion": "KD15_A075_T400",
+    "alpha": 0.75,
+    "T": 4.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T400_s20001.csv",
+    "sha256": "671390acdd248d9e612f52f2258cbe246dc5013a63972106418554be87163189"
+  },
+  {
+    "configuracion": "KD15_A075_T400",
+    "alpha": 0.75,
+    "T": 4.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T400_s20002.csv",
+    "sha256": "24b1886e1d3cac3567ed465e2182e06d85ecadd24076b9b92420e9b3379cf906"
+  },
+  {
+    "configuracion": "KD15_A075_T400",
+    "alpha": 0.75,
+    "T": 4.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A075_T400_s20003.csv",
+    "sha256": "8f0ba00f22b7b973e8934b8e3ccd5741a77113701db9acc8bd95f6588a6fc043"
+  },
+  {
+    "configuracion": "KD15_A100_T050",
+    "alpha": 1.0,
+    "T": 0.5,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T050_s20001.csv",
+    "sha256": "823ba483642670f1386f461fff36067f5914e42eb805dd4e8ecda0c6493a5baf"
+  },
+  {
+    "configuracion": "KD15_A100_T050",
+    "alpha": 1.0,
+    "T": 0.5,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T050_s20002.csv",
+    "sha256": "cbd12053a85c9a027a6cf77c665798b55dd755e5099c97eb57190a05c78714d2"
+  },
+  {
+    "configuracion": "KD15_A100_T050",
+    "alpha": 1.0,
+    "T": 0.5,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T050_s20003.csv",
+    "sha256": "c6a8e69f35c79ed668059918ec7553437f69bf814577396e1fb16eb7ad9ce80f"
+  },
+  {
+    "configuracion": "KD15_A100_T100",
+    "alpha": 1.0,
+    "T": 1.0,
+    "semilla": 20001,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_02_PURE_s20001.csv",
+    "sha256": "384b8437ba6e49bd25ad1945d53b0181f0dcc66495e98d39d0c38a361d1a77ae"
+  },
+  {
+    "configuracion": "KD15_A100_T100",
+    "alpha": 1.0,
+    "T": 1.0,
+    "semilla": 20002,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_02_PURE_s20002.csv",
+    "sha256": "2815e3d710938ddc317e90634d4a7950f1e57b4fcc435810a4acf577336f61d8"
+  },
+  {
+    "configuracion": "KD15_A100_T100",
+    "alpha": 1.0,
+    "T": 1.0,
+    "semilla": 20003,
+    "origen": "fase14",
+    "path": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/predicciones_oof/KD_02_PURE_s20003.csv",
+    "sha256": "e54bbf77b70899268527c92903829144aaeeeeec879f5faa3ef5c5a02c99c6cd"
+  },
+  {
+    "configuracion": "KD15_A100_T200",
+    "alpha": 1.0,
+    "T": 2.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T200_s20001.csv",
+    "sha256": "f0d8895228501587b10feefd158a25886089bb5d37fefa8844743a5b50371edd"
+  },
+  {
+    "configuracion": "KD15_A100_T200",
+    "alpha": 1.0,
+    "T": 2.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T200_s20002.csv",
+    "sha256": "10eeadef99ede9a343582ba3fca20aa6564ba3f5435d4310abc7e02caf707f4e"
+  },
+  {
+    "configuracion": "KD15_A100_T200",
+    "alpha": 1.0,
+    "T": 2.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T200_s20003.csv",
+    "sha256": "7826384bd69f3382ffbc71f416d6885f2029b9ce405fc9c35511c14aef1ab61a"
+  },
+  {
+    "configuracion": "KD15_A100_T400",
+    "alpha": 1.0,
+    "T": 4.0,
+    "semilla": 20001,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T400_s20001.csv",
+    "sha256": "4ae1f7a23ecfa4499e89f830683e1b80c3129ec2d8e5f0f2fb4903e0e95aa3fd"
+  },
+  {
+    "configuracion": "KD15_A100_T400",
+    "alpha": 1.0,
+    "T": 4.0,
+    "semilla": 20002,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T400_s20002.csv",
+    "sha256": "0dd2050a77edbe733fd72e3340bccdc6db92466d99cc830381656466db80a242"
+  },
+  {
+    "configuracion": "KD15_A100_T400",
+    "alpha": 1.0,
+    "T": 4.0,
+    "semilla": 20003,
+    "origen": "fase15",
+    "path": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/predicciones_oof/KD15_A100_T400_s20003.csv",
+    "sha256": "1e5c3b5461d759eb08dfe2b1d805c64bf1c5e2d78c3df37df618af110ce92e36"
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "ajustes_nuevos": 150,
+  "configuraciones_nuevas": 10,
+  "teacher_fits": 0,
+  "epocas": 56,
+  "inferencia_T": 1.0,
+  "segundos_ultima_invocacion": 2509.334551000007,
+  "configuraciones_cuadricula": 12,
+  "teachers_nuevos": 0,
+  "OOF_nuevas": 30,
+  "OOF_reutilizadas": 9,
+  "predicciones_promediadas_entre_semillas": false,
+  "fin_utc": "2026-12-02T12:47:53.899988+00:00",
+  "controles": {
+    "inferencia_T": 1.0,
+    "epocas": 56,
+    "pareo_con_fase14": "verificado por época e inicialización en cada ajuste",
+    "aislamiento": "datasets y preprocesadores del contexto externo correspondiente",
+    "fase14_sin_modificaciones": true
+  },
+  "artifact_hashes": {
+    "metricas_por_fold.csv": "f065a544763d6e9a9df9f0c4e4652a7a292811d643d4c595200b54292dcfa328",
+    "metricas_por_semilla.csv": "ea198bcea932df0421b562f6853365890f5913c4f24d89fda23433978df9a0d2",
+    "metricas_resumen.csv": "d0a424b2b795fe701ed507d510da9a47c074148a912044c3aead4b2b32ead85d",
+    "metricas_deltas_pareados.csv": "0ceadbe06861a8b6dabee057c405ed4cff6f735d1646a754ae159c8fe201f8bf",
+    "metricas_fidelidad.csv": "18c95a7a888fc1c9f22026686d252184b78c89e7b0be2579d917777e15d71a5d",
+    "metricas_poblaciones.csv": "38d490d6e81a478d43f7421db22f118786389d4208c172047b5e9f21a1dddd78",
+    "metricas_poblaciones_resumen.csv": "9d4468cdb5249421ed4b9bcbd35c7bf3f60945636f1108aceaa0a62264bf8993",
+    "metricas_historiales.csv": "a0e87d03847d706591fdf56047521b16507789eaae1287e1700a6c31fcd7fe04"
+  }
+}
