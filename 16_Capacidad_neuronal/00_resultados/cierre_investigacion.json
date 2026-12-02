@@ -39,13 +39,22 @@
   "new_phase_started": false,
   "Paideia_upload": "Pendiente de entrega por el usuario; Kaggle y Paideia son operaciones diferentes.",
   "artifact_hashes": {
-    "99_Submissions/SUB_004/Solucion_final.ipynb": "e1e54582399684c3a3d667121d9e7074c7b4a4c630a02f8819fe352bf0de398c",
+    "99_Submissions/SUB_004/Solucion_final.ipynb": "935a35a7cf793a00bf55996e5c281fbe2a8659113d5428ec4b2b7f9de5a3ab34",
     "README.md": "d2008e6f0268815e01d46a90010e56e9bc5929991eaa9ddeebb0d5892e7e9880",
     "16_Capacidad_neuronal/README.md": "3ee8039f2fbdc1c1665209133cf7757392fd8e4e353e75c62711e86ca3832fe5",
     "16_Capacidad_neuronal/02_conclusiones.md": "deb07ff7a485f2bac2f89f23cf9e069458be7e58c5646346d9a55795f88f178d",
     "16_Capacidad_neuronal/notebooks/01_capacidad_neuronal.ipynb": "50687e0c3d6ab0076f14e265d66b27699559fd53ee8339508221951d566ebb1d",
-    "99_Submissions/SUB_005/manifiesto.json": "b68937f9a5d8b81cb453e6e6dbd816621614d8751c44b9094cf1f6e5c565d016",
+    "99_Submissions/SUB_005/manifiesto.json": "495c9b19bb6023234539f218c395571b0855ca67b8f697c0545e7853d0036ae7",
     "16_Capacidad_neuronal/00_resultados/CAPACIDAD_01/seleccion_congelada.json": "a85aa59cbbb13ac24aaf399161060503312d76a294cf0864fa5f3eed49c42b65"
   },
-  "utc": "2026-12-02T13:40:19.498533+00:00"
+  "utc": "2026-12-02T13:40:19.498533+00:00",
+  "revision_editorial": {
+    "utc": "2026-12-02T14:06:46.477258+00:00",
+    "alcance": "Revisión editorial de la entrega académica y presentación de resultados; bibliografía y autoría.",
+    "notebook_anterior_sha256": "e1e54582399684c3a3d667121d9e7074c7b4a4c630a02f8819fe352bf0de398c",
+    "notebook_actual_sha256": "935a35a7cf793a00bf55996e5c281fbe2a8659113d5428ec4b2b7f9de5a3ab34",
+    "entrenamientos_nuevos": 0,
+    "envios_nuevos": 0,
+    "cambios_codigo": "Únicamente columnas y mensajes visibles, sin cambios en entrenamiento o inferencia."
+  }
 }

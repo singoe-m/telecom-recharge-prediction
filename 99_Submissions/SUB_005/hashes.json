@@ -3,7 +3,7 @@
   "files": {
     "configuracion_congelada.json": "fc8777b8772ec44b9e3ea539e09765ba0c93d6a36b420731e9f8ddaa3a99df05",
     "control_inferencia_cpu_y_loss.json": "b81589638eb13a1ef583547ed50019e9416046ff893e828f48b262fd3257b8bc",
-    "control_integridad.json": "b10ee7e6d4f5bc0d484d008f8d19363494470f88fde38c04d5c4ca3ea2986398",
+    "control_integridad.json": "dbd4dbcf92054f2aafcee99f431642e1ffd40865d0bdb82b5d0e5e53ea87b64d",
     "control_reanudacion.json": "5df78d06fb03256da519593d7680521e6754ed2f1b89a8703b4ad302365a01ef",
     "kaggle_consulta_posterior.json": "14e2639e4c6682a0475a2941ccb3c4e56f22e7bebd0201bf5230fc54b5bee484",
     "kaggle_intento_unico.json": "2e6f6f7ea90cfe937d304745a68ac6788a4fa80f5e2cc2d373088055109b2cee",

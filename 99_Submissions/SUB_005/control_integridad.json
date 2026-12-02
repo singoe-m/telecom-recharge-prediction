@@ -3,7 +3,7 @@
   "SUB004_protected_files": 45,
   "only_authorized_SUB004_change": "Solucion_final.ipynb: extensión y control opcional del procedimiento original",
   "original_academic_sha256": "67f5088f0cadbe127198570d1fcbd6ba9e0e322906d973eec04b2fa369488d3e",
-  "current_academic_sha256": "e1e54582399684c3a3d667121d9e7074c7b4a4c630a02f8819fe352bf0de398c",
+  "current_academic_sha256": "935a35a7cf793a00bf55996e5c281fbe2a8659113d5428ec4b2b7f9de5a3ab34",
   "SUB004_csv_sha256": "5b631f8af29eeabf48d6bef3be5c76e85a3490f58a0b7085b3064ff7ad925deb",
   "new_fits": {
     "exploration": 30,
@@ -25,5 +25,14 @@
   "teacher_parameters_match_SUB004": true,
   "teacher_weights_match_SUB004": true,
   "teacher_features_match_SUB004": true,
-  "final_selection_state_not_exposed_by_listing": true
+  "final_selection_state_not_exposed_by_listing": true,
+  "revision_editorial": {
+    "utc": "2026-12-02T14:06:46.477258+00:00",
+    "alcance": "Revisión editorial de la entrega académica y presentación de resultados; bibliografía y autoría.",
+    "notebook_anterior_sha256": "e1e54582399684c3a3d667121d9e7074c7b4a4c630a02f8819fe352bf0de398c",
+    "notebook_actual_sha256": "935a35a7cf793a00bf55996e5c281fbe2a8659113d5428ec4b2b7f9de5a3ab34",
+    "entrenamientos_nuevos": 0,
+    "envios_nuevos": 0,
+    "cambios_codigo": "Únicamente columnas y mensajes visibles, sin cambios en entrenamiento o inferencia."
+  }
 }
