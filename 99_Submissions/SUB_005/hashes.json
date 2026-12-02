@@ -1,0 +1,39 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "configuracion_congelada.json": "fc8777b8772ec44b9e3ea539e09765ba0c93d6a36b420731e9f8ddaa3a99df05",
+    "control_inferencia_cpu_y_loss.json": "b81589638eb13a1ef583547ed50019e9416046ff893e828f48b262fd3257b8bc",
+    "control_integridad.json": "b10ee7e6d4f5bc0d484d008f8d19363494470f88fde38c04d5c4ca3ea2986398",
+    "control_reanudacion.json": "5df78d06fb03256da519593d7680521e6754ed2f1b89a8703b4ad302365a01ef",
+    "kaggle_consulta_posterior.json": "14e2639e4c6682a0475a2941ccb3c4e56f22e7bebd0201bf5230fc54b5bee484",
+    "kaggle_intento_unico.json": "2e6f6f7ea90cfe937d304745a68ac6788a4fa80f5e2cc2d373088055109b2cee",
+    "kaggle_preflight.json": "7f2ebab6dc7ddb318e4cd356e8ea4d6c74ec00b8d5aa7548e807bea11a6fc705",
+    "kaggle_reglas.json": "1c5b75c162467608453b27b6d4f3308ea1b8e095c8f967f52d0ba3ae1b0d011f",
+    "kaggle_submit_response.json": "7b80a4377060067c852a7d8fa94972d34d15a152a95be8cc2fad6c0272913422",
+    "kaggle_verificacion.json": "c6e72f0805c2e6850aada8f82b31af46f35e3ebe077c80ed89dbb0f0d294d496",
+    "metricas_benchmark_representantes_CV.csv": "b83f88c483ca82f9805aea55a32415907cc1e63819dd5e123a03aa2d216ca7de",
+    "metricas_desarrollo.csv": "a7594f43da6ae5d5d31d87a5afe1b762ca50f26b9cf75573b7dd8fbf88000146",
+    "procedencia_benchmark_CV.json": "dce3e122886885e67616e97194f5cf9d46f925b1750eec376a4cf2fac70cb9f9",
+    "README.md": "034986cdb865eb03340c9698000308ad5f8a4af4d6525ad06eafd6cc62add846",
+    "reproducibilidad.json": "8cf22c15dcc55d730a80d866c076e69e71d12dbea7fb61ffdb898f0018077443",
+    "SUB_005.csv": "4c9fe5f2f6d186f6a986ea12f7b740d7edc00f30df9bbd2d808a52fcc3c874af",
+    "benchmark_cpu/catalogo_benchmark.json": "0557f1d7ba6ba404e80b1bd86b0e4bc42719bbe3ed4798dff4d3ce1d92bb40b0",
+    "benchmark_cpu/control_memoria_MLP_L_FINAL.json": "9d2ebe6c3b76fa99f4fa5aeab394bab17416f9f3d152f3d46f1aa3c27790bb21",
+    "benchmark_cpu/control_tiempo_MLP_L_FINAL.json": "3e07f874e6b8a77662bd77399333dd2a3db0e37a4b3dcb6ec658f3f3c058889f",
+    "benchmark_cpu/memoria_MLP_L_FINAL.csv": "76d23b8d99511e95aedfc3ed5b6e6ddcaf44269e9aa7f2e60a15ef8f66b30c7a",
+    "benchmark_cpu/metodologia.json": "52badd3cde0c3f2734e264335a721d3416f0db87bc5d574c74d48d6f4fd79b07",
+    "benchmark_cpu/metricas_mediciones.csv": "6717e5910a9665d218f3b5077a557e411798a4cefc993240547ed0c7877c0c52",
+    "benchmark_cpu/metricas_memoria.csv": "76d23b8d99511e95aedfc3ed5b6e6ddcaf44269e9aa7f2e60a15ef8f66b30c7a",
+    "benchmark_cpu/metricas_resumen.csv": "53040e3358b7d7d19c2dcf268bb3507d7903aa0d23b9cdd83b48f9073c1191b4",
+    "benchmark_cpu/muestras_MLP_L_FINAL.csv": "ddfb0c6a4d84f9ae348c3fddcb86921ffb9bb2baee783aeb323cdcc5ad05280a",
+    "benchmark_cpu/tiempos_MLP_L_FINAL.csv": "6717e5910a9665d218f3b5077a557e411798a4cefc993240547ed0c7877c0c52",
+    "student/historial.csv": "adfa8cebc0c6a582fabea92caf8a998b8b10e3a0eded9c23a9dfee941d78e87d",
+    "student/modelo.pt": "5cb028fa165777267876f655c14e1534e2d5e410695842a1f0c5ed5cae640233",
+    "student/preprocesador.joblib": "d91836126c08f605ec0c08ca1b8023a948f6a5e84a24ca03be9916b195d935c6",
+    "student/resultado.json": "149537cce11c1158d608703eee1897dd4a4d60e326d212f7ee22537070efa33a"
+  },
+  "excluded": [
+    "hashes.json",
+    "manifiesto.json"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "csv_sha256": "4c9fe5f2f6d186f6a986ea12f7b740d7edc00f30df9bbd2d808a52fcc3c874af",
+  "same_device_reload_max_delta": 0.0,
+  "CSV_roundtrip_atol": 1e-15,
+  "ID_unique_ordered": true,
+  "probabilities_finite_in_0_1": true,
+  "targets_out_of_sample": true,
+  "n_final_fits": 29,
+  "train_ids_sha256": "df59968f95e6aac856ca1f48b23a4270597543c4f9b973f87fe5bd990c545505",
+  "test_ids_sha256": "d2f7a7dc3a447cc7fb765f283ef0fad1b9ec67c47e3c3956251f7bfb81117b56",
+  "config_token": "83ff90cbfad382fc9a5750bb9cd2369cc9d3151132aafc17e60737599fe2ef5e",
+  "temperatura_solo_en_loss": true
+}

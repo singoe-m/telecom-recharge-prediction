@@ -1,0 +1,18 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "vram_bytes": 8589410304,
+  "hilos": 4,
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "cuda_torch": "12.8",
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "precision": "features float64; MLP float32; blending float64; AMP/TF32 desactivados",
+  "determinismo": true
+}

@@ -1,0 +1,6 @@
+{
+  "source": "16_Capacidad_neuronal\\00_resultados\\CAPACIDAD_01\\benchmark_cpu",
+  "representatives": "Semilla 20001/fold1, fijados previamente. No son el student reajustado sobre 146304 filas.",
+  "methodology_sha256": "96299215c18ea3cb29acee3b9e5c686abe820787cb21bbec41344b50ce2f85ca",
+  "teacher_reference": "Fase13, otra sesión"
+}

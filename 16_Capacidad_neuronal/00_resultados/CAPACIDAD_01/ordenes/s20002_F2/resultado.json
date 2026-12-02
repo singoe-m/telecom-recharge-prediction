@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "context_token": "e3869b899a1a9c6aaaab118dfe1b867924e83d303908a23a57c901793291baf6",
+  "replay_no_training": true,
+  "artifact_hashes": {
+    "ordenes.npz": "4f86ed95673bcba161e5d87c3b9fd4dbbd32b0963f940ef567cee24e95e38133"
+  }
+}

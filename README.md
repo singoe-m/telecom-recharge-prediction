@@ -13,10 +13,10 @@ El objetivo es predecir la probabilidad de que un cliente prepago realice una re
 ## Prioridades y estado
 
 1. **ROC AUC > 0.80:** alcanzado; SUB_002 obtuvo **0.919** de puntaje público en Kaggle, frente a 0.884 de SUB_001.
-2. **Aprender machine learning:** en progreso; se completaron dos iteraciones de EDA, diagnóstico OOF, comparación y optimización de modelos, benchmark MLP, blending y una evaluación anidada de boosting neuronal residual.
-3. **Competir por el mejor resultado:** optimización inicial completada y SUB_002 enviada y verificada con XGBP_06, seleccionado entre los tres finalistas.
+2. **Aprender machine learning:** recorrido completado, desde EDA hasta ensembles, benchmark computacional y knowledge distillation con cross-fitting anidado.
+3. **Competir por el mejor resultado:** optimización cerrada; SUB_004 (W00300) se conserva como referencia competitiva, con puntaje público 0.920. No se afirma una posición final antes del cierre de Kaggle.
 
-Hay cuatro submissions verificadas. SUB_004 obtuvo puntaje público **0.920** con la configuración congelada W00300. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
+Hay cinco submissions verificadas; SUB_005 está COMPLETE con puntaje público 0.920, como demostración de compresión. SUB_004 obtuvo puntaje público **0.920** con la configuración congelada W00300. SUB_002 utilizó `test.csv` para seleccionar entre tres configuraciones fijadas previamente y reentrenó al ganador con todas las filas etiquetadas. Esa partición ya tenía exposición en SUB_001 y no constituye una evaluación final independiente.
 
 Se envió [SUB_003](99_Submissions/SUB_003/README.md), ensemble horizontal **85 % XGBP_06 + 15 % MLP_S**, para la tercera entrega: AUC local **0.924152712**, frente a **0.923900695** de SUB_002, con menores log loss y Brier. Kaggle confirmó **COMPLETE**, referencia **59169638** y puntaje público **0.919**, igual al valor mostrado para SUB_002. Se realizó un único envío el 30/11/2026 a las 13:04, hora de Lima. El test se reutilizó para esta decisión; no se establece una mejora pública a partir del puntaje redondeado.
 
@@ -199,11 +199,16 @@ desafio-kaggle/
 │   ├── soporte/                       # Ajuste, evaluación, inferencia y preparación
 │   ├── 00_resultados/                 # Cierre local congelado, modelos y diagnósticos
 │   └── 02_conclusiones_evaluacion.md
+├── 13_Benchmark_computacional/
+├── 14_Knowledge_distillation/
+├── 15_Optimizacion_destilacion/
+├── 16_Capacidad_neuronal/
 ├── 99_Submissions/
 │   ├── SUB_001/                       # Baseline enviado: puntaje público 0.884
 │   ├── SUB_002/                       # XGBoost ajustado enviado: puntaje público 0.919
 │   ├── SUB_003/                       # Horizontal 85/15 enviado: puntaje público 0.919
-│   └── SUB_004/                       # W00300 enviado: puntaje público 0.920
+│   ├── SUB_004/                       # W00300, referencia competitiva: 0.920
+│   └── SUB_005/                       # Student destilado definitivo
 ├── scripts/                          # Preparación de Git y verificación sin entrenar
 ├── .gitignore
 ├── .gitattributes
@@ -213,7 +218,7 @@ desafio-kaggle/
 
 ## Convención de nombres y referencias
 
-Las carpetas de fases conservan su secuencia (`01_` a `10_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 10 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
+Las carpetas de fases conservan su secuencia (`01_` a `16_`) y cada una cuenta con un README de navegación. Las fases pequeñas mantienen sus notebooks y conclusiones en su ubicación original. Las fases 06 a 16 agrupan sus notebooks bajo `notebooks/`, con prefijos numéricos según su orden de ejecución. Las carpetas auxiliares existentes conservan `00_`, como `00_archivo` y `00_resultados`. Los módulos Python mantienen nombres importables y descriptivos, como `metricas_oof.py`.
 
 Las submissions se organizan en `99_Submissions/SUB_XXX`; modelos, CSV y metadatos conservan sus nombres de función para mantener estables los identificadores de artefactos. Los registros originales de SUB_001 y las versiones anteriores a la reparación de referencias se conservan en `99_Submissions/SUB_001/00_historial/20261124_nomenclatura`. Los manifiestos actuales registran la migración y las huellas vigentes sin cambiar modelos, datos ni resultados.
 
@@ -275,7 +280,7 @@ Los inventarios de la refactorización y el checkpoint post-SUB_002 son registro
 - **Modelos avanzados, evaluación inicial completada:** árboles, RF, LightGBM, CatBoost, XGBoost tradicional y paralelo, Extra Trees y DART. XGBoost paralelo obtuvo el mayor AUC CV observado (0.918385); LightGBM GBDT quedó muy cerca (0.918190) con menor costo histórico. [Índice y resultados](06_Modelos_avanzados/README.md).
 - **Feature engineering, combinación completada:** diseño, screening de 29 configuraciones, blending de 18 mezclas y seis combinaciones con 33 ensembles adicionales. [Conclusiones de combinaciones](10_Feature_engineering/05_conclusiones_combinacion_features.md).
 
-## Continuidad de la próxima sesión
+## Recorrido histórico y decisiones de cierre
 
 La investigación y optimización están cerradas. SUB_004 fue enviada una sola vez y Kaggle confirmó COMPLETE, referencia 59184470 y puntaje público 0.920. El CSV tiene 62 702 filas y conserva la huella verificada en fase 12. No se cambiaron decisiones según holdout o leaderboard. Los registros de preparación se mantienen como evidencia histórica y el estado vigente consta en el manifiesto; el envío no cambia automáticamente la declaración de baseline operativo.
 
@@ -332,4 +337,30 @@ La [fase 14](14_Knowledge_distillation/README.md) completó diez teachers intern
 | Destilación híbrida, α=0.5 | 0.918893379 | +0.001021024 |
 | Destilación pura, α=1 | **0.919172768** | **+0.001300413** |
 
-Ambas variantes mejoran en 15/15 pares fold-semilla, sin tratarlos como muestras independientes. α=1 conserva una brecha de 0.001177879 respecto a W00300: no alcanza aún la pérdida máxima preliminar de 0.0005. Cada student+preprocesador ocupa **21 418 bytes**, unos **439× menos payload**, sin afirmar un ahorro proporcional de latencia o RAM. El [notebook 02](14_Knowledge_distillation/notebooks/02_prueba_de_concepto.ipynb) y las [conclusiones](14_Knowledge_distillation/03_conclusiones.md) documentan probabilidades, fidelidad, poblaciones, convergencia, costos y límites. La optimización posterior sigue pendiente de autorización.
+Ambas variantes mejoran en 15/15 pares fold-semilla, sin tratarlos como muestras independientes. α=1 conserva una brecha de 0.001177879 respecto a W00300: no alcanza aún la pérdida máxima preliminar de 0.0005. Cada student+preprocesador ocupa **21 418 bytes**, unos **439× menos payload**, sin afirmar un ahorro proporcional de latencia o RAM. El [notebook 02](14_Knowledge_distillation/notebooks/02_prueba_de_concepto.ipynb) y las [conclusiones](14_Knowledge_distillation/03_conclusiones.md) documentan probabilidades, fidelidad, poblaciones, convergencia, costos y límites. La optimización se completó posteriormente en fases 15 y 16, descritas a continuación.
+
+## Destilación definitiva y cierre oficial — 2 de diciembre de 2026
+
+La [fase15](15_Optimizacion_destilacion/notebooks/01_alpha_temperatura.ipynb) completó la rejilla acotada α×T con 150 ajustes nuevos y referencias reutilizadas. MLP_S con **α=0.75, T=4** obtuvo AUC CV **0.919265786355**, Log Loss OOF **0.259858556** y Brier **0.074522598**. No alcanzó el objetivo preliminar de retención.
+
+La [fase16](16_Capacidad_neuronal/README.md) aisló el efecto del ancho: 30 ajustes nuevos, tres semillas, cinco folds históricos, mismos targets, batches, pérdida, preprocesamiento y 56 épocas. MLP_M obtuvo **0.919719636765** y **MLP_L**, **0.919843457517**. Se congeló L (28→256→128→1, 40449 parámetros), sin seleccionar la mejor semilla ni ensamblar students.
+
+| Comparación final | W00300 | MLP_L destilada |
+|---|---:|---:|
+| AUC CV medio | 0.920350647439 | 0.919843457517 |
+| AUC OOF (media de métricas para student) | 0.920322733391 | 0.919782503695 |
+| Log Loss OOF | 0.257417599 | 0.258475452 |
+| Brier OOF | 0.073874382 | 0.074157803 |
+| Payload modelos+preprocesadores | 9402434 bytes | 167210 bytes |
+| Latencia CPU E2E individual, instancia definitiva | 11.753 ms histórica | 2.343 ms |
+| Throughput CPU E2E, 117043 filas | ≈120 mil/s histórico | ≈1.128 millones/s |
+
+Brecha de AUC: **0.000507189922**. El objetivo de pérdida ≤0.0005 queda pendiente por **0.000007189922**; no se abre otra búsqueda. La compresión en disco es **56.23×**. Los tiempos comparan sesiones distintas y no garantizan ahorro proporcional de RAM o latencia.
+
+[SUB_005](99_Submissions/SUB_005/README.md) está **COMPLETE**, referencia **59256227**, puntaje público **0.920**. Se generaron targets OOS sobre cuatro folds del train original mediante 28 componentes teacher, y se entrenó **un único student** sobre las 146304 filas, con semilla20001 prefijada. El test oficial solo se transformó y predijo. Hubo un único envío; No se solicitó cambiar la selección de SUB_004.
+
+El [notebook académico final](99_Submissions/SUB_004/Solucion_final.ipynb) conserva el procedimiento de SUB_004 y añade la reproducción completa de SUB_005, con reanudación verificable y envío desactivado. La fase16 consumió exactamente **59 ajustes**, sin nuevas dependencias, commit o push.
+
+**Objetivos:** superar AUC 0.80 y completar el recorrido de aprendizaje están cumplidos; queda pendiente la pérdida de AUC ≤0.0005 y no se afirma victoria en el concurso. **Limitaciones:** desarrollo reutilizado durante la selección, antiguo holdout expuesto y ahora incorporado al ajuste final, ausencia de validación temporal, un único dataset y diferencias pequeñas sin prueba de superioridad estadística. M/L no tienen controles supervisados de igual ancho. El score público redondeado no es una evaluación de significación ni decide nuevos ajustes.
+
+La investigación del diplomado queda **oficialmente cerrada**. Las [conclusiones de fase16](16_Capacidad_neuronal/02_conclusiones.md) distinguen observaciones, inferencias, hipótesis y pendientes de validación. No se inicia otra fase.

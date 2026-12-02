@@ -1,0 +1,7 @@
+{
+  "MLP_L_FINAL": {
+    "model": "99_Submissions/SUB_005/student/modelo.pt",
+    "preprocessor": "99_Submissions/SUB_005/student/preprocesador.joblib",
+    "representante": "Student definitivo único; arquitectura y semilla congeladas antes del train completo."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "token": "def82564ea6114afec6c6aea27efd5a78b09779b91131f1e678c5fce48b32354",
+  "architecture": "MLP_L",
+  "parametros": 40449,
+  "training_s_with_diagnostics": 24.254515800013905,
+  "epochs": 56,
+  "seed": 20001,
+  "alpha": 0.75,
+  "T_loss": 4.0,
+  "inference_T": 1.0,
+  "n_fit": 146304,
+  "n_predictions": 62702,
+  "targets_clipped_for_logit": 0,
+  "reload_max_delta": 0.0,
+  "csv_sha256": "4c9fe5f2f6d186f6a986ea12f7b740d7edc00f30df9bbd2d808a52fcc3c874af",
+  "inference_requires_teachers": false,
+  "fin_utc": "2026-12-02T13:31:12.287177+00:00",
+  "artifact_hashes": {
+    "modelo.pt": "5cb028fa165777267876f655c14e1534e2d5e410695842a1f0c5ed5cae640233",
+    "preprocesador.joblib": "d91836126c08f605ec0c08ca1b8023a948f6a5e84a24ca03be9916b195d935c6",
+    "historial.csv": "adfa8cebc0c6a582fabea92caf8a998b8b10e3a0eded9c23a9dfee941d78e87d"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "token": "c5fa641555b78d05d93ff43f0a5bda22f49f7b49fe423f4adb1dc554770d9314",
+  "alias": "L1",
+  "fold": 2,
+  "training_s": 0.6982347000157461,
+  "fit_indices_sha256": "cc9892a7d186082e92d90303c024a57b42772a54e7fc064ccf7d438dd47224df",
+  "valid_indices_sha256": "0b7b447e4c2859bbc6bdba8ad081b1afe8869b427fbd02ceaffe3be21091d9bf",
+  "fit_ids_sha256": "06c19799921bd0d3bd238d8bbbc774a18caddce1b4c34c935f426771ef42b0fd",
+  "valid_ids_sha256": "58366af14f12d67bbac1dbf202f76d6d084f171261c6cdd759ebc9e6836b61db",
+  "n_fit": 109728,
+  "n_valid": 36576,
+  "seed": 42,
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "TOTAL_SEGUNDOS",
+    "PROP_SEGUNDOS_ACTUALES",
+    "TOTAL_MB",
+    "PROP_MB_ACTUALES",
+    "N_ACTIVIDADES_POSITIVAS"
+  ],
+  "sin_validacion_para_ajuste": true,
+  "artifact_hashes": {
+    "modelo.joblib": "a6be7b7d01873c805e4910c6ffb3ac322539da4522d4c2f31ceff228ba0e5114",
+    "predicciones.csv": "61f0715cf38b0f2ba16e59344e45de1e3f3f6c87872d3fd566f16f84c3d595d5"
+  }
+}

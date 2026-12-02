@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "modelos_nuevos": 30,
+  "modelos_referencias_reentrenados": 0,
+  "parametros_esperados": {
+    "MLP_S": 3969,
+    "MLP_M": 12033,
+    "MLP_L": 40449
+  },
+  "OOF_individuales": 9,
+  "inferencia_T": 1,
+  "epocas": 56,
+  "objetivo": 0.9198506474385097,
+  "referencia_teacher": 0.9203506474385097
+}

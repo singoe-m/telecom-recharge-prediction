@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-02T13:33:33.090991+00:00",
+  "limits": {
+    "numTotal": 4,
+    "numAllowedNow": 10
+  },
+  "submissions_before": [
+    {
+      "ref": 59184470,
+      "fileName": "submission.csv",
+      "date": "2026-12-01T01:48:25.377000",
+      "description": "SUB_004 - W00300 - ensemble multibooster final - CAT XGB LGB MLP",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.920",
+      "privateScore": ""
+    },
+    {
+      "ref": 59169638,
+      "fileName": "SUB_003.csv",
+      "date": "2026-11-30T18:04:28.840000",
+      "description": "SUB_003 - XGBP_06 85% + MLP_S 15% - horizontal blending",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.919",
+      "privateScore": ""
+    },
+    {
+      "ref": 58858044,
+      "fileName": "SUB_002.csv",
+      "date": "2026-11-25T00:42:40.857000",
+      "description": "SUB_002 - XGBoost Parallel - XGBP_06 - reg_lambda=10",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.919",
+      "privateScore": ""
+    },
+    {
+      "ref": 58791609,
+      "fileName": "SUB_001.csv",
+      "date": "2026-11-23T18:56:53.980000",
+      "description": "SUB_001 - Decision Tree Baseline - max_depth=5",
+      "status": "SubmissionStatus.COMPLETE",
+      "publicScore": "0.884",
+      "privateScore": ""
+    }
+  ],
+  "deadline_UTC": "2026-12-03T00:00:00Z",
+  "rules_checked": true,
+  "previous_final_selection_not_modified": true
+}

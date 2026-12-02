@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "token": "83ff90cbfad382fc9a5750bb9cd2369cc9d3151132aafc17e60737599fe2ef5e",
+  "n_teachers": 4,
+  "n_fits": 28,
+  "n_rows": 146304,
+  "one_out_of_sample_target_per_row": true,
+  "no_in_sample_SUB004_targets": true,
+  "artifact_hashes": {
+    "soft_targets.csv": "b9dbfc99a287363793caf2c39adb512da04e6092b13ac48fc7536ccd1ec6b530"
+  },
+  "fin_utc": "2026-12-02T13:30:47.817312+00:00"
+}

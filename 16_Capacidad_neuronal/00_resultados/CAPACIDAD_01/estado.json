@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "ajustes_nuevos": 30,
+  "teachers_nuevos": 0,
+  "fin_utc": "2026-12-02T13:25:35.125538+00:00",
+  "evaluacion_completa": true,
+  "benchmark_CPU_completo": true,
+  "seleccion": "MLP_L"
+}

@@ -1,0 +1,23 @@
+{
+  "mode": "tiempo",
+  "hilos": 4,
+  "CPU": true,
+  "pid": 10092,
+  "carga_s": 0.010472200025105849,
+  "batch1_warmup": 5,
+  "repeticiones_batch1": 30,
+  "repeticiones_grandes": 10,
+  "proceso_memoria_separado": true,
+  "datos_semilla": 130042,
+  "sin_etiquetas": true,
+  "interferencia": [
+    {
+      "nombre": "System",
+      "cpu_s": 0.5
+    },
+    {
+      "nombre": "ChatGPT.exe",
+      "cpu_s": 0.109375
+    }
+  ]
+}

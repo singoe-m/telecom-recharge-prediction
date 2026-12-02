@@ -1,0 +1,23 @@
+{
+  "mode": "memoria",
+  "hilos": 4,
+  "CPU": true,
+  "pid": 7324,
+  "carga_s": 0.004536000022199005,
+  "batch1_warmup": 5,
+  "repeticiones_batch1": 30,
+  "repeticiones_grandes": 10,
+  "proceso_memoria_separado": true,
+  "datos_semilla": 130042,
+  "sin_etiquetas": true,
+  "interferencia": [
+    {
+      "nombre": "System",
+      "cpu_s": 0.1875
+    },
+    {
+      "nombre": "MsMpEng.exe",
+      "cpu_s": 0.296875
+    }
+  ]
+}

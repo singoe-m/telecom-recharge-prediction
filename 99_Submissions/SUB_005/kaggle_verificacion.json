@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE",
+  "publicScore": "0.920",
+  "ref": 59256227,
+  "submission": {
+    "ref": 59256227,
+    "fileName": "SUB_005.csv",
+    "date": "2026-12-02T13:33:37.137000",
+    "description": "SUB_005 - KD MLP_L - alpha=0.75 T=4 - seed20001 - compresion W00300",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.920",
+    "privateScore": ""
+  },
+  "attempts": 1,
+  "csv_sha256": "4c9fe5f2f6d186f6a986ea12f7b740d7edc00f30df9bbd2d808a52fcc3c874af",
+  "utc": "2026-12-02T13:34:05.722509+00:00",
+  "SUB004_selection_changed": false,
+  "selection_change_endpoint_called": false,
+  "final_selection_state_verified": false,
+  "selection_note": "No se solicitó cambiar selecciones previas; el listado consultado no expone la selección final."
+}

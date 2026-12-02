@@ -1,0 +1,17 @@
+{
+  "MLP_S": {
+    "model": "15_Optimizacion_destilacion/00_resultados/ALPHA_T_01/modelos/KD15_A075_T400/s20001/F1/modelo.pt",
+    "preprocessor": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/preprocesamiento/F1/preprocesador.joblib",
+    "representante": "Semilla 20001/fold1 predefinidos, sin selección predictiva."
+  },
+  "MLP_M": {
+    "model": "16_Capacidad_neuronal/00_resultados/CAPACIDAD_01/modelos/MLP_M/s20001/F1/modelo.pt",
+    "preprocessor": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/preprocesamiento/F1/preprocesador.joblib",
+    "representante": "Semilla 20001/fold1 predefinidos, sin selección predictiva."
+  },
+  "MLP_L": {
+    "model": "16_Capacidad_neuronal/00_resultados/CAPACIDAD_01/modelos/MLP_L/s20001/F1/modelo.pt",
+    "preprocessor": "14_Knowledge_distillation/00_resultados/KD_STUDENTS_01/preprocesamiento/F1/preprocesador.joblib",
+    "representante": "Semilla 20001/fold1 predefinidos, sin selección predictiva."
+  }
+}

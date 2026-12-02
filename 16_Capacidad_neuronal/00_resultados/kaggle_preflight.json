@@ -1,0 +1,63 @@
+{
+  "checked_at_utc": "2026-12-02T13:16:21.809867+00:00",
+  "queries": [
+    {
+      "arguments": [
+        "competitions",
+        "list",
+        "--group",
+        "entered",
+        "--search",
+        "desafio-de-programacion-2026-2",
+        "--format",
+        "json"
+      ],
+      "returncode": 0,
+      "stdout": "No competitions found\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "competitions",
+        "pages",
+        "desafio-de-programacion-2026-2",
+        "--content",
+        "--page-name",
+        "rules",
+        "--format",
+        "json",
+        "list"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "usage: kaggle competitions pages [-h] [-v | --format OUTPUT_FORMAT] [-q]\n                                 [--content] [--page-name PAGE_NAME]\n                                 [competition] {list,create,update,delete} ...\nkaggle competitions pages: error: argument command: invalid choice: 'desafio-de-programacion-2026-2' (choose from list, create, update, delete)\n"
+    },
+    {
+      "arguments": [
+        "competitions",
+        "submission-limits",
+        "desafio-de-programacion-2026-2",
+        "--json"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"numTotal\": 4,\n  \"numAllowedNow\": 10\n}\n",
+      "stderr": ""
+    },
+    {
+      "arguments": [
+        "competitions",
+        "pages",
+        "list",
+        "desafio-de-programacion-2026-2",
+        "--content",
+        "--page-name",
+        "rules",
+        "--format",
+        "json"
+      ],
+      "returncode": 2,
+      "stdout": "",
+      "stderr": "usage: kaggle competitions pages [-h] [-v | --format OUTPUT_FORMAT] [-q]\n                                 [--content] [--page-name PAGE_NAME]\n                                 [competition] {list,create,update,delete} ...\nkaggle competitions pages: error: argument command: invalid choice: 'desafio-de-programacion-2026-2' (choose from list, create, update, delete)\n"
+    }
+  ]
+}

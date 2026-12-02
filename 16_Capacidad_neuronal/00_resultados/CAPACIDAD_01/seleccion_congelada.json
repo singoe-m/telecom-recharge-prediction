@@ -1,0 +1,61 @@
+{
+  "status": "frozen",
+  "created_utc": "2026-12-02T13:26:17.551099+00:00",
+  "maximo_numerico": "MLP_L",
+  "seleccionada": "MLP_L",
+  "razones": [
+    "Se conserva el máximo numérico de AUC CV; no se activa la excepción predefinida por ganancia diminuta/inconsistente."
+  ],
+  "architecture": {
+    "hidden": [
+      256,
+      128
+    ],
+    "dropout": 0.2
+  },
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "LLAMADAS_INACTIVIDAD_PERSISTENTE",
+    "LLAMADAS_ACTIVACION",
+    "LLAMADAS_DESACTIVACION",
+    "LLAMADAS_ACTIVIDAD_PERSISTENTE",
+    "MB_INACTIVIDAD_PERSISTENTE",
+    "MB_ACTIVACION",
+    "MB_DESACTIVACION",
+    "MB_ACTIVIDAD_PERSISTENTE",
+    "LOG1P_SEGUNDOS_TRAFICO_ACTUAL",
+    "LOG1P_SEGUNDOS_TRAFICO_ANTERIOR",
+    "LOG1P_MB_TRAFICO_ACTUAL",
+    "LOG1P_MB_TRAFICO_ANTERIOR",
+    "LOG1P_RECARGA_ANTERIOR",
+    "LOG1P_ANTIG"
+  ],
+  "alpha": 0.75,
+  "T_loss": 4.0,
+  "inference_T": 1.0,
+  "epochs": 56,
+  "seed_final": 20001,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 512,
+  "auc_cv_media": 0.9198434575171633,
+  "DE_semillas": 5.228213466890941e-05,
+  "objetivo_alcanzado": false,
+  "scope": "Solo desarrollo; ningún holdout o test de Kaggle para selección.",
+  "metrics_sha256": "33696a757fa9afe33210663bddfd7e2b78b547b0656fc30e19e93331f73eff47",
+  "predictive_seed_selection": false,
+  "benchmarks_secundarios": "No modifican α/T/épocas ni abren nuevas rondas."
+}
