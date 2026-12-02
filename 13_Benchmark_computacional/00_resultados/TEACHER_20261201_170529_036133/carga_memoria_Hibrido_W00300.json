@@ -1,0 +1,37 @@
+[
+  {
+    "componente": "C1",
+    "escenario": "Hibrido",
+    "segundos": 0.0929972
+  },
+  {
+    "componente": "C2",
+    "escenario": "Hibrido",
+    "segundos": 0.0010021
+  },
+  {
+    "componente": "C3",
+    "escenario": "Hibrido",
+    "segundos": 0.000935
+  },
+  {
+    "componente": "X1",
+    "escenario": "Hibrido",
+    "segundos": 0.0427759
+  },
+  {
+    "componente": "L1",
+    "escenario": "Hibrido",
+    "segundos": 0.0209724
+  },
+  {
+    "componente": "N1",
+    "escenario": "Hibrido",
+    "segundos": 0.0363066
+  },
+  {
+    "componente": "N2",
+    "escenario": "Hibrido",
+    "segundos": 0.0025575
+  }
+]

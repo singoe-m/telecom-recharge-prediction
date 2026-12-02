@@ -1,0 +1,962 @@
+{
+  "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+  "creado_utc": "2026-12-02T02:13:37.651766+00:00",
+  "protocolo": {
+    "teacher": "W00300",
+    "hilos": 4,
+    "semilla_boosters": 42,
+    "semilla_neuronal": 20001,
+    "epocas_N1": 56,
+    "epocas_N2": 55,
+    "max_ajustes_teachers": 70,
+    "precision_blending": "float64",
+    "dispositivo_neuronal": "cuda",
+    "esquema_neuronal": "F03+F07_add_28"
+  },
+  "sources": {
+    "99_Submissions/SUB_004/manifiesto.json": "8502735d513886d2e2d80f10aaa17f7d57748b716e74ead52fdefc821662f50d",
+    "99_Submissions/SUB_004/configuracion_final.json": "9e4e696843050631321a55da272a8096257a227a0e370e9b2274d183b6cb9074",
+    "11_Reoptimizacion_de_modelos/00_resultados/PESOS_FINAL_20261201_010941_479106/manifiesto.json": "a13862ae743a5b129488b72724375b2aa56c99ea3d53bad5ecb864e329159095",
+    "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/manifiesto_entrenamiento.json": "78fcc979269372aea08d219549db38563975f7b773d77c63a75930c8286c7fad",
+    "00_data/split_80_20/split_metadata.json": "4b046246291a04569a0e8a21fe3d71ed1770b8792b82887226712eed215ca22c",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_procedencia.json": "3f6a3d74f99e5ccd28ffc42ae8d28aae8c1529cb1c6444829e1a09e08c4b2242",
+    "00_data/split_80_20/train.csv": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+    "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+    "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/manifiesto_entrenamiento.json": "14b00cf4761755de1860b87ba0a9e96cdb70d74897443f20195ebfad2093c493",
+    "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/particiones.npz": "13663d44252d0045b746dbb838b10912235b32b22c7c6a5a66918f18de1e2176",
+    "10_Feature_engineering/soporte/feature_engineering.py": "968464eab2a6bee95f30d725da13f79794cdf75a29e3733805c6c28a12068cd3",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff"
+  },
+  "code_hashes": {
+    "14_Knowledge_distillation/soporte/contexto.py": "3074fb0f3a45c3ff66f11ce06ceb8455fc72c012159b8bb93d0558118f88709a",
+    "14_Knowledge_distillation/soporte/teachers_internos.py": "b8ff0ac2d5bd431e1a461bf36b1968b19fffcbe1a0d247518f6226881b3a3035",
+    "14_Knowledge_distillation/soporte/reporte_teachers.py": "d7641b74651c6802177b30b44ec020f32a3a7541e2d1282434f210ecb335afdd"
+  },
+  "train_ids_sha256": "e018224986b19a415a65d535dfae53158cd36f7c573a49c2b3e79105736846ad",
+  "train_labels_sha256": "f528b0fa1083588e5bd1078d4ef9a6ef531e9fae8a73d624de45807e7d71c683",
+  "folds_sha256": "e1ed3397ad7bf149ee0bbf03112a2b530ec90aea21264724b863b37e304c4a84",
+  "configuracion_teacher": {
+    "id": "W00300",
+    "architecture": "Completa",
+    "hierarchy": {
+      "arch": "Completa",
+      "outer": [
+        "3/8",
+        "1/5",
+        "1/5",
+        "9/40"
+      ],
+      "cat": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "neural": "1/2"
+    },
+    "component_order": [
+      "C1",
+      "C2",
+      "C3",
+      "X1",
+      "L1",
+      "N1",
+      "N2"
+    ],
+    "components": [
+      {
+        "modelo": "CAT_07",
+        "familias": [
+          "F04",
+          "F06"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "DELTA_SEGUNDOS",
+          "DELTA_LOG_SEGUNDOS",
+          "DELTA_MB",
+          "DELTA_LOG_MB",
+          "TOTAL_SEGUNDOS",
+          "PROP_SEGUNDOS_ACTUALES",
+          "TOTAL_MB",
+          "PROP_MB_ACTUALES",
+          "N_ACTIVIDADES_POSITIVAS"
+        ],
+        "f07_mode": null,
+        "parametros": {
+          "iterations": 600,
+          "learning_rate": 0.05,
+          "depth": 6,
+          "l2_leaf_reg": 3,
+          "loss_function": "Logloss",
+          "thread_count": 4,
+          "random_seed": 42,
+          "use_best_model": false,
+          "verbose": false,
+          "eval_metric": "AUC",
+          "allow_writing_files": false,
+          "boosting_type": "Plain",
+          "task_type": "CPU",
+          "grow_policy": "SymmetricTree"
+        },
+        "source_run": "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010",
+        "source_column": "CAT_F04_F06",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_1/modelo.joblib",
+            "model_sha256": "798d930571aaddcd36f38c6c4cb1128c33de277df52e239c5194694f32c3a19f"
+          },
+          {
+            "fold": 2,
+            "model_path": "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_2/modelo.joblib",
+            "model_sha256": "a50306aec616ca4468cfd7148fabb1f5467e78776255663e78e2855b1e75d67a"
+          },
+          {
+            "fold": 3,
+            "model_path": "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_3/modelo.joblib",
+            "model_sha256": "e71b153900f789cb231783bf249c040decef4c6d40118f64735755079c9deac2"
+          },
+          {
+            "fold": 4,
+            "model_path": "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_4/modelo.joblib",
+            "model_sha256": "69f4bab2f5ad3e398edd241b6bfeffbaeb500b79e44bd9dc59ff0458e221c8f3"
+          },
+          {
+            "fold": 5,
+            "model_path": "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_5/modelo.joblib",
+            "model_sha256": "c985c15a8c8de5bf2cd2ab9be61fad6d899b91ad65bf36e80658858cd7f63ab9"
+          }
+        ],
+        "alias": "C1",
+        "peso_efectivo": 0.125,
+        "peso_exacto": "1/8",
+        "activo": true
+      },
+      {
+        "modelo": "CAT_07",
+        "familias": [
+          "F04",
+          "F06"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "DELTA_SEGUNDOS",
+          "DELTA_LOG_SEGUNDOS",
+          "DELTA_MB",
+          "DELTA_LOG_MB",
+          "TOTAL_SEGUNDOS",
+          "PROP_SEGUNDOS_ACTUALES",
+          "TOTAL_MB",
+          "PROP_MB_ACTUALES",
+          "N_ACTIVIDADES_POSITIVAS"
+        ],
+        "f07_mode": null,
+        "parametros": {
+          "iterations": 600,
+          "learning_rate": 0.05,
+          "depth": 6,
+          "l2_leaf_reg": 3,
+          "loss_function": "Logloss",
+          "thread_count": 4,
+          "random_seed": 42,
+          "use_best_model": false,
+          "verbose": false,
+          "eval_metric": "AUC",
+          "allow_writing_files": false,
+          "boosting_type": "Plain",
+          "task_type": "CPU",
+          "grow_policy": "SymmetricTree",
+          "rsm": 0.8
+        },
+        "source_run": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588",
+        "source_column": "CAT_R05_F04_F06",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_1/modelo.joblib",
+            "model_sha256": "c76c4d1594a14916ce5f4c7d770843024d75731c24e13b57eb9c0d7ef276635a"
+          },
+          {
+            "fold": 2,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_2/modelo.joblib",
+            "model_sha256": "db82c87e3b9d1ac26e69744d2e533572ae3f0239f2bc467453b2007eb1a53f42"
+          },
+          {
+            "fold": 3,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_3/modelo.joblib",
+            "model_sha256": "b3dbc175a22221e513a0bcd7fa16afe05746acdbbf6c25734da15f2ece1da760"
+          },
+          {
+            "fold": 4,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_4/modelo.joblib",
+            "model_sha256": "ace210ffd1959240bc8612d2c679ddba26134f492848ca7eb189508a62cfaf7f"
+          },
+          {
+            "fold": 5,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_5/modelo.joblib",
+            "model_sha256": "99519ba44aaad42311a388e6c187ad4bca8f5b8cd96da39dae45101e137d54f6"
+          }
+        ],
+        "alias": "C2",
+        "peso_efectivo": 0.125,
+        "peso_exacto": "1/8",
+        "activo": true
+      },
+      {
+        "modelo": "CAT_07",
+        "familias": [
+          "F06"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "TOTAL_SEGUNDOS",
+          "PROP_SEGUNDOS_ACTUALES",
+          "TOTAL_MB",
+          "PROP_MB_ACTUALES",
+          "N_ACTIVIDADES_POSITIVAS"
+        ],
+        "f07_mode": null,
+        "parametros": {
+          "iterations": 600,
+          "learning_rate": 0.05,
+          "depth": 6,
+          "l2_leaf_reg": 3,
+          "loss_function": "Logloss",
+          "thread_count": 4,
+          "random_seed": 42,
+          "use_best_model": false,
+          "verbose": false,
+          "eval_metric": "AUC",
+          "allow_writing_files": false,
+          "boosting_type": "Plain",
+          "task_type": "CPU",
+          "grow_policy": "SymmetricTree"
+        },
+        "source_run": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826",
+        "source_column": "CAT_07_F06",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_1/modelo.joblib",
+            "model_sha256": "e7b4117879609deee6fae5dbd7afcc026b3d384e194361c39b7e810a58ad59d5"
+          },
+          {
+            "fold": 2,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_2/modelo.joblib",
+            "model_sha256": "cfe59e01cde467a96eb29878ca15f272fdaafca8fd57ac40a0a70d11da8b9b31"
+          },
+          {
+            "fold": 3,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_3/modelo.joblib",
+            "model_sha256": "6e979a1a2d4024c8746bf1e5df38ad3264f96b0c9ce837f0dc2bcb3f760bd38d"
+          },
+          {
+            "fold": 4,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_4/modelo.joblib",
+            "model_sha256": "6b60063e4e07562db3c0b505b0466bda919f6e55769d6fd79dc5ea7117231a35"
+          },
+          {
+            "fold": 5,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_5/modelo.joblib",
+            "model_sha256": "1e27b68461344109f7b65a4afa4c2ac18ee1222623830eb8f403974507782555"
+          }
+        ],
+        "alias": "C3",
+        "peso_efectivo": 0.125,
+        "peso_exacto": "1/8",
+        "activo": true
+      },
+      {
+        "modelo": "XGBP_06",
+        "familias": [
+          "F04"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "DELTA_SEGUNDOS",
+          "DELTA_LOG_SEGUNDOS",
+          "DELTA_MB",
+          "DELTA_LOG_MB"
+        ],
+        "f07_mode": null,
+        "parametros": {
+          "objective": "binary:logistic",
+          "base_score": null,
+          "booster": null,
+          "callbacks": null,
+          "colsample_bylevel": null,
+          "colsample_bynode": 0.8,
+          "colsample_bytree": 1.0,
+          "device": "cuda",
+          "early_stopping_rounds": null,
+          "enable_categorical": true,
+          "eval_metric": "logloss",
+          "feature_types": null,
+          "feature_weights": null,
+          "gamma": 0.0,
+          "grow_policy": null,
+          "importance_type": null,
+          "interaction_constraints": null,
+          "learning_rate": 0.05,
+          "max_bin": null,
+          "max_cat_threshold": null,
+          "max_cat_to_onehot": null,
+          "max_delta_step": null,
+          "max_depth": 6,
+          "max_leaves": null,
+          "min_child_weight": 1.0,
+          "missing": "nan",
+          "monotone_constraints": null,
+          "multi_strategy": null,
+          "n_estimators": 300,
+          "n_jobs": 4,
+          "num_parallel_tree": 5,
+          "random_state": 42,
+          "reg_alpha": 0.0,
+          "reg_lambda": 10.0,
+          "sampling_method": null,
+          "scale_pos_weight": 1.0,
+          "subsample": 0.8,
+          "tree_method": "hist",
+          "validate_parameters": null,
+          "verbosity": 1
+        },
+        "source_run": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826",
+        "source_column": "XGBP_06_F04",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_1/modelo.joblib",
+            "model_sha256": "a2d5198b5137436b08e53697fea01839230854b34cb942b905c0c729cceb9a74"
+          },
+          {
+            "fold": 2,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_2/modelo.joblib",
+            "model_sha256": "a8ad5146846ddd966b07243185539cee143046b2234c78b9c6a7f0e6b222995c"
+          },
+          {
+            "fold": 3,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_3/modelo.joblib",
+            "model_sha256": "2a8a0522ff5858de714ca7efbcbecfbcb1820f4efd8d6a2faa41ac4cb48aba72"
+          },
+          {
+            "fold": 4,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_4/modelo.joblib",
+            "model_sha256": "84389438b097318590513e8cc49bdf080d72e06bdd78134df50aa8f43c90dfb1"
+          },
+          {
+            "fold": 5,
+            "model_path": "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_5/modelo.joblib",
+            "model_sha256": "22c427197c1746ecf406e15d1c79635534be4e48d000b58c21e30548817d5d31"
+          }
+        ],
+        "alias": "X1",
+        "peso_efectivo": 0.2,
+        "peso_exacto": "1/5",
+        "activo": true
+      },
+      {
+        "modelo": "LGB_06",
+        "familias": [
+          "F06"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "TOTAL_SEGUNDOS",
+          "PROP_SEGUNDOS_ACTUALES",
+          "TOTAL_MB",
+          "PROP_MB_ACTUALES",
+          "N_ACTIVIDADES_POSITIVAS"
+        ],
+        "f07_mode": null,
+        "parametros": {
+          "boosting_type": "gbdt",
+          "class_weight": null,
+          "colsample_bytree": 1.0,
+          "importance_type": "split",
+          "learning_rate": 0.05,
+          "max_depth": -1,
+          "min_child_samples": 100,
+          "min_child_weight": 0.001,
+          "min_split_gain": 0.0,
+          "n_estimators": 300,
+          "n_jobs": 4,
+          "num_leaves": 20,
+          "objective": "binary",
+          "random_state": 42,
+          "reg_alpha": 0.0,
+          "reg_lambda": 5.0,
+          "subsample": 1.0,
+          "subsample_for_bin": 200000,
+          "subsample_freq": 0,
+          "device_type": "cpu",
+          "deterministic": true,
+          "force_col_wise": true,
+          "verbosity": -1
+        },
+        "source_run": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588",
+        "source_column": "LGB_R01_F06",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_1/modelo.joblib",
+            "model_sha256": "130e80da5e3580d08053d63f8a67cb68ba473d986c2d0a29968fe266a44c80b8"
+          },
+          {
+            "fold": 2,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_2/modelo.joblib",
+            "model_sha256": "310934c0e947289a7ea343f4042119d6a5c6c4d49b86c0c0325a889b27b12878"
+          },
+          {
+            "fold": 3,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_3/modelo.joblib",
+            "model_sha256": "2f5687be8e391c579b18b2f1cbeff50a9e4679ece560b80896955071db0f67c1"
+          },
+          {
+            "fold": 4,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_4/modelo.joblib",
+            "model_sha256": "185594c60830b1f725e35fa9ee83f37aff02a1f1c60ba60fcbf08be9ca4505bc"
+          },
+          {
+            "fold": 5,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_5/modelo.joblib",
+            "model_sha256": "4571894931f2c9251b09c79cb3f0e56681e714075cae43c4a7844dd80f5d35f2"
+          }
+        ],
+        "alias": "L1",
+        "peso_efectivo": 0.2,
+        "peso_exacto": "1/5",
+        "activo": true
+      },
+      {
+        "modelo": "MLP_S",
+        "familias": [
+          "F03",
+          "F07"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "LLAMADAS_INACTIVIDAD_PERSISTENTE",
+          "LLAMADAS_ACTIVACION",
+          "LLAMADAS_DESACTIVACION",
+          "LLAMADAS_ACTIVIDAD_PERSISTENTE",
+          "MB_INACTIVIDAD_PERSISTENTE",
+          "MB_ACTIVACION",
+          "MB_DESACTIVACION",
+          "MB_ACTIVIDAD_PERSISTENTE",
+          "LOG1P_SEGUNDOS_TRAFICO_ACTUAL",
+          "LOG1P_SEGUNDOS_TRAFICO_ANTERIOR",
+          "LOG1P_MB_TRAFICO_ACTUAL",
+          "LOG1P_MB_TRAFICO_ANTERIOR",
+          "LOG1P_RECARGA_ANTERIOR",
+          "LOG1P_ANTIG"
+        ],
+        "f07_mode": "add",
+        "parametros": {
+          "architectures": {
+            "MLP_S": {
+              "hidden": [
+                64,
+                32
+              ],
+              "dropout": 0.2
+            }
+          },
+          "optimizer": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "batch_size": 512,
+          "max_epochs": 150,
+          "patience": 15,
+          "early_stopping_metric": "inner_validation_BCE_loss_minimum",
+          "min_delta": 0.0,
+          "inner_validation_fraction": 0.2,
+          "inner_seed_base": 4200,
+          "selection_seed_base": 10000,
+          "refit_seed_base": 20000,
+          "seed_rule": "base + fold; mismas semillas por fold entre arquitecturas",
+          "outer_cv": {
+            "type": "StratifiedKFold",
+            "n_splits": 5,
+            "shuffle": true,
+            "random_state": 42
+          },
+          "preprocessing": "median imputation keep_empty_features + StandardScaler, fold-local",
+          "selection_refit": "fresh model; full external training; selected epoch count",
+          "class_weight": null,
+          "oversampling": false,
+          "precision": "float32; no AMP; no TF32",
+          "deterministic_algorithms": true,
+          "inference_batch_size": 8192,
+          "segments": {
+            "Nuevos": "ANTIG <= 3",
+            "Medios": "3 < ANTIG <= 12",
+            "Antiguos": "ANTIG > 12",
+            "EDAD=80": "EDAD == 80",
+            "Otras edades": "EDAD != 80"
+          }
+        },
+        "source_run": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588",
+        "source_column": "MLPS_R02_F03_F07",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_1/modelo.pt",
+            "model_sha256": "43aa28da5770a2acfdc98861b8a7676155f0991b156abcd60ea0d11777935686",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_1/preprocesador.joblib",
+            "preprocessor_sha256": "f0bda214020faeb4a04b019d5d82ba3a2d09c0f206dfa67fff1c467746871326",
+            "selected_epochs": 61,
+            "refit_seed": 20001
+          },
+          {
+            "fold": 2,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_2/modelo.pt",
+            "model_sha256": "13ba3771684b238a2947cb6722942bc8869122f7a2b64d3756bf6cfe34a4f29f",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_2/preprocesador.joblib",
+            "preprocessor_sha256": "5a8b1ca711f224baaf4db1361eaa8ddd120051dcc5dc937c43c38414548451be",
+            "selected_epochs": 45,
+            "refit_seed": 20002
+          },
+          {
+            "fold": 3,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_3/modelo.pt",
+            "model_sha256": "2d7964343846609108f9b513048c675630e7164f5f56bd38b6b1bba94fc16f97",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_3/preprocesador.joblib",
+            "preprocessor_sha256": "f3e2ba8793a803e34829c06eb448398545bef6bc2c217499f47f67306f352b35",
+            "selected_epochs": 56,
+            "refit_seed": 20003
+          },
+          {
+            "fold": 4,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_4/modelo.pt",
+            "model_sha256": "f4df4023a5f5ee77702cf269b8e4cb56d543f5ee689fdfd1227eb015c5c9154b",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_4/preprocesador.joblib",
+            "preprocessor_sha256": "c78d4bce0b484689a3d2e8f23e56bf31222115326357604c9942ba073f5b66fe",
+            "selected_epochs": 54,
+            "refit_seed": 20004
+          },
+          {
+            "fold": 5,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_5/modelo.pt",
+            "model_sha256": "001dd1d548e53ab63ede847a60be5544ce13c6c82b40bb881714233c9550a0dd",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_5/preprocesador.joblib",
+            "preprocessor_sha256": "8e413888cce2599618932a73af7877abde687e4ef9eca758edc38ee472a38d7c",
+            "selected_epochs": 76,
+            "refit_seed": 20005
+          }
+        ],
+        "alias": "N1",
+        "peso_efectivo": 0.1125,
+        "peso_exacto": "9/80",
+        "activo": true,
+        "propuesta_reajuste_posterior": {
+          "epocas_fijas": 56,
+          "regla": "mediana de cinco épocas internas históricas; no se seleccionan épocas usando test",
+          "semilla": 20001,
+          "regla_semilla": "semilla histórica de reajuste del fold 1"
+        }
+      },
+      {
+        "modelo": "MLP_S",
+        "familias": [
+          "F03",
+          "F07"
+        ],
+        "features": [
+          "EDAD",
+          "LINEAS_POST",
+          "LINEAS_PRE",
+          "RECARGA_ANTERIOR",
+          "ANTIG",
+          "SEGUNDOS_TRAFICO_ACTUAL",
+          "SEGUNDOS_TRAFICO_ANTERIOR",
+          "MB_TRAFICO_ACTUAL",
+          "MB_TRAFICO_ANTERIOR",
+          "SEXO_M",
+          "SEXO_ND",
+          "TECNOLOGIA_TRAFICO_3G",
+          "TECNOLOGIA_TRAFICO_4G",
+          "CANAL_VENTA_AG_LOW",
+          "LLAMADAS_INACTIVIDAD_PERSISTENTE",
+          "LLAMADAS_ACTIVACION",
+          "LLAMADAS_DESACTIVACION",
+          "LLAMADAS_ACTIVIDAD_PERSISTENTE",
+          "MB_INACTIVIDAD_PERSISTENTE",
+          "MB_ACTIVACION",
+          "MB_DESACTIVACION",
+          "MB_ACTIVIDAD_PERSISTENTE",
+          "LOG1P_SEGUNDOS_TRAFICO_ACTUAL",
+          "LOG1P_SEGUNDOS_TRAFICO_ANTERIOR",
+          "LOG1P_MB_TRAFICO_ACTUAL",
+          "LOG1P_MB_TRAFICO_ANTERIOR",
+          "LOG1P_RECARGA_ANTERIOR",
+          "LOG1P_ANTIG"
+        ],
+        "f07_mode": "add",
+        "parametros": {
+          "architectures": {
+            "MLP_S": {
+              "hidden": [
+                64,
+                32
+              ],
+              "dropout": 0.1
+            }
+          },
+          "optimizer": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.001,
+          "batch_size": 512,
+          "max_epochs": 150,
+          "patience": 15,
+          "early_stopping_metric": "inner_validation_BCE_loss_minimum",
+          "min_delta": 0.0,
+          "inner_validation_fraction": 0.2,
+          "inner_seed_base": 4200,
+          "selection_seed_base": 10000,
+          "refit_seed_base": 20000,
+          "seed_rule": "base + fold; mismas semillas por fold entre arquitecturas",
+          "outer_cv": {
+            "type": "StratifiedKFold",
+            "n_splits": 5,
+            "shuffle": true,
+            "random_state": 42
+          },
+          "preprocessing": "median imputation keep_empty_features + StandardScaler, fold-local",
+          "selection_refit": "fresh model; full external training; selected epoch count",
+          "class_weight": null,
+          "oversampling": false,
+          "precision": "float32; no AMP; no TF32",
+          "deterministic_algorithms": true,
+          "inference_batch_size": 8192,
+          "segments": {
+            "Nuevos": "ANTIG <= 3",
+            "Medios": "3 < ANTIG <= 12",
+            "Antiguos": "ANTIG > 12",
+            "EDAD=80": "EDAD == 80",
+            "Otras edades": "EDAD != 80"
+          }
+        },
+        "source_run": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588",
+        "source_column": "MLPS_R01_F03_F07",
+        "fold_artifacts": [
+          {
+            "fold": 1,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_1/modelo.pt",
+            "model_sha256": "a869babfa68a63773efb33ab6577b6299b97978cd14ad6aa5efbc6c8bac9a508",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_1/preprocesador.joblib",
+            "preprocessor_sha256": "f0bda214020faeb4a04b019d5d82ba3a2d09c0f206dfa67fff1c467746871326",
+            "selected_epochs": 51,
+            "refit_seed": 20001
+          },
+          {
+            "fold": 2,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_2/modelo.pt",
+            "model_sha256": "5e1e87f6ccd7d1928dfaee0ce167f0dc2a0b2ebcdf69bc5615e70b1ce7acd8e4",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_2/preprocesador.joblib",
+            "preprocessor_sha256": "5a8b1ca711f224baaf4db1361eaa8ddd120051dcc5dc937c43c38414548451be",
+            "selected_epochs": 45,
+            "refit_seed": 20002
+          },
+          {
+            "fold": 3,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_3/modelo.pt",
+            "model_sha256": "78c7bc6bf4cdf803c1ca832c3a18e5ef285d1a68631192add7f1e9b899c35444",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_3/preprocesador.joblib",
+            "preprocessor_sha256": "f3e2ba8793a803e34829c06eb448398545bef6bc2c217499f47f67306f352b35",
+            "selected_epochs": 55,
+            "refit_seed": 20003
+          },
+          {
+            "fold": 4,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_4/modelo.pt",
+            "model_sha256": "cfe64a1a6ac760f37bf311e09f149a864871047ea08697ba9cf08f5d0fa07f24",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_4/preprocesador.joblib",
+            "preprocessor_sha256": "c78d4bce0b484689a3d2e8f23e56bf31222115326357604c9942ba073f5b66fe",
+            "selected_epochs": 55,
+            "refit_seed": 20004
+          },
+          {
+            "fold": 5,
+            "model_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_5/modelo.pt",
+            "model_sha256": "3e720340804a2735950b7bc48effb60f3580d9622e0aefc6e9e5551f4ffd8054",
+            "preprocessor_path": "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_5/preprocesador.joblib",
+            "preprocessor_sha256": "8e413888cce2599618932a73af7877abde687e4ef9eca758edc38ee472a38d7c",
+            "selected_epochs": 74,
+            "refit_seed": 20005
+          }
+        ],
+        "alias": "N2",
+        "peso_efectivo": 0.1125,
+        "peso_exacto": "9/80",
+        "activo": true,
+        "propuesta_reajuste_posterior": {
+          "epocas_fijas": 55,
+          "regla": "mediana de cinco épocas internas históricas; no se seleccionan épocas usando test",
+          "semilla": 20001,
+          "regla_semilla": "semilla histórica de reajuste del fold 1"
+        }
+      }
+    ],
+    "prediction_formula": "sum(peso_efectivo * probabilidad_componente); float64; sin intercepto o transformación",
+    "training_performed_here": false,
+    "local_evaluation_authorized": false,
+    "final_refit_authorized": false,
+    "refit_policy_status": "propuesta determinista documentada; ejecución posterior requiere autorización",
+    "selection_is_independent_validation": false,
+    "provenance_sources": {
+      "11_Reoptimizacion_de_modelos/00_resultados/MULTIBOOST_20261130_233446_008946/manifiesto.json": "dedc1d9baa85923117fca804c93ff13caa6a9f7cd35a26852fdd803304132534",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/manifiesto_entrenamiento.json": "78fcc979269372aea08d219549db38563975f7b773d77c63a75930c8286c7fad",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/manifiesto_analisis.json": "d77b951e6ba93aaaaeb347175872fc37053777b22a23fd99c247ecff3add90bc",
+      "10_Feature_engineering/soporte/screening_features.py": "7b4de3f40cf88e7dc522707268be5111699caad8aa60885c6f122d6b96125673",
+      "10_Feature_engineering/soporte/feature_engineering.py": "968464eab2a6bee95f30d725da13f79794cdf75a29e3733805c6c28a12068cd3",
+      "08_Benchmark_MLP/soporte/benchmark_mlp.py": "8cc2e0efc8e1fc903660bb7409de265a04ee8806d0948f1f04d770aa72263bff",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/manifiesto_entrenamiento.json": "9ddaee937dd15b8843802ce806fc0d7f65a5940f1a2dced3b3ed8a38933f25f6",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/manifiesto_analisis.json": "95c93f0da6f7b61ac233a01f398d9b22bf916eda5d0b19445614cb6f36b98feb",
+      "10_Feature_engineering/soporte/combinacion_features.py": "94b2bab904d694058537971d79996fc8eacd6d41dc4d11f2a5a9a80ba3b5e13a",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/manifiesto_entrenamiento.json": "14b00cf4761755de1860b87ba0a9e96cdb70d74897443f20195ebfad2093c493",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/manifiesto_analisis.json": "6d461855f0b95b79ca173c9d926f9945e18c40dbddd8391113414799c2f64d29",
+      "11_Reoptimizacion_de_modelos/soporte/analisis_reoptimizacion.py": "44af742fee9468f3608b2574a24e835ee42d6f20ce88b74a8e3ba109de685bd4",
+      "11_Reoptimizacion_de_modelos/soporte/reoptimizacion.py": "24b3be17df59ff2d42bc06ae0937b433285316d70879f4f36ca82cec70d78371",
+      "10_Feature_engineering/soporte/blending_componentes.py": "df7d307fafad5577d62ca74e1b553c9d9d0b2fc77433b7047b25d451764b7284",
+      "10_Feature_engineering/soporte/diagnostico_features.py": "d3105aaf99227b6e9151cf1db39156a453c5ad6700116d6e9de8a3d9a0dd9d70",
+      "08_Benchmark_MLP/soporte/aporte_mlp_s.py": "e0b66fb1b5fa94fc327530d83898490046be99adcfe790f88ae40015cf7f5e75",
+      "05_Evaluacion_errores_SUB_001/metricas_oof.py": "329e18e7026be6aeea8396db5c74d7f243a2fd9dbdd5ce15ba556fda8c9d0d22",
+      "10_Feature_engineering/00_resultados/FE_BLEND_COMPONENTES_20261130_211947_671969/manifiesto.json": "cbce3549544ad72df21d5036a792ef714e4207442feb74f31e4ac337be398b7a",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/predicciones_oof.csv": "64b4aaaf2ab7646c746cdc1afb29f4a33fa2eb7d95dd0824dce7b992cdf57a17",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/predicciones_oof.csv": "0691d4e43f8aa1f73d46b9dce0408c4e29fb95ccb3275e8acc7477825be680fa",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/predicciones_oof.csv": "840ef67fd5c3315c7d3f54299283bb8834aaee7fc160794765ade8f36d8b6dae",
+      "10_Feature_engineering/00_resultados/FE_BLEND_COMPONENTES_20261130_211947_671969/predicciones_oof.csv": "23ad19c67c7bc3494207cb2d473ffc2f5d6c9d4ee25c1e69f17bf09cf4d41dc4",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/predicciones_ensembles.csv": "d5231513dc164089bbca2093aed1fef364436afc52206dac7a803780b44810ad",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/predicciones_ensembles.csv": "0395bb6bae377036a6c3ae22a92631f23360f9037c7eaaa382b918e9d0b8ce67",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/comparacion_general.csv": "823e4d8ae0e9d26b84a3467f1b6b2818066c944bf5d98974c453db8f0dfa56ba",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/metricas_ranking_individual.csv": "bfb3752602139acf7ebb6c091ee276305e910b167f779b2a36f5590de6b093bf",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/comparacion_general.csv": "00a06b22988ec7bfbe4902e76c26a166e4830f3f3e96474fa000c32b989fb437",
+      "10_Feature_engineering/00_resultados/FE_BLEND_COMPONENTES_20261130_211947_671969/comparacion_general.csv": "732c1d3244abd1016df176b7f16918e46bf6d17bb54d9977b063cecd28084803",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/comparacion_general.csv": "4aa6a342e337c263da7b22aebc60318d77eb314896e368e0c7b34bedf4f94362",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/metricas_ensembles.csv": "8b9828b2a9c3e888491ec1d265f86491a6e7893fb71e2afb1cc475881d06d1d3",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/metricas_por_fold.csv": "d5775458e907d69d8d12ed2bbc529938d6f73bb61a0365de91d7ee58e10c779c",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/metricas_por_fold.csv": "30144ee21c7f723adee20a292de28c7d25d4918c52af434c017323fea15d4a6b",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/metricas_por_fold.csv": "b86c287097106d6425dabdb7beeb1fcd46ffcf4b227f5c6146d6b8e764bb8e00",
+      "10_Feature_engineering/00_resultados/FE_BLEND_COMPONENTES_20261130_211947_671969/metricas_por_fold.csv": "867b4564e6dcba09865052f6400787ceb853f2c13626e31a422cc7eb5a388e5e",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/configuraciones.json": "f7255f7b2f10ed398048b9d47691af979f3d99925066575d6ece16b0a173daca",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/configuraciones.json": "dc1ee6cce00f0349817e54ef33ee60a486d547a6e3c0d860642e52f95d9c1626",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/configuraciones.json": "52ee9e9f060421790d1df92336fc13944693990353339e1dbfb1eca6004b0601",
+      "05_Evaluacion_errores_SUB_001/00_resultados/oof_predicciones_diagnostico.csv": "15eb738e2c1c55dba83c8c86bb30c65635f9853dc4333312a84293cf3766a50b",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/particiones.npz": "13663d44252d0045b746dbb838b10912235b32b22c7c6a5a66918f18de1e2176",
+      "00_data/split_80_20/train.csv": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+      "11_Reoptimizacion_de_modelos/soporte/ensemble_multibooster.py": "22d6ff15b14a3f88570e1fe90a9a89577e5d88d959746a630cd266ed9b835cca",
+      "11_Reoptimizacion_de_modelos/00_resultados/MULTIBOOST_20261130_233446_008946/configuraciones.json": "9077509924b7b0c16255aedebbc1388e1ebdf97f3cb56795fefb3ce5cc34decb",
+      "11_Reoptimizacion_de_modelos/00_resultados/MULTIBOOST_20261130_233446_008946/metricas_todas_configuraciones.csv": "b6006c328fcc3a0b093f7da26c30dc9d32490c8076abb9732b205005a09eb022",
+      "11_Reoptimizacion_de_modelos/00_resultados/MULTIBOOST_20261130_233446_008946/metricas_por_fold.csv": "e5605d03219c04988832e94ca02949cc0479718ff2de02c04a98fa287e1e937d",
+      "11_Reoptimizacion_de_modelos/00_resultados/MULTIBOOST_20261130_233446_008946/predicciones_oof.csv": "8267691a405525a823dd267d9ceaec3956e6f3bdd547bff97aae9fbc2ef4b2a2",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_1/resultado.json": "06c4b68628ee8fafec1cc63f60da4e2f01f75c3c20cb110d3c3ca7dad248b6ec",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_2/resultado.json": "18ecab94f0303538cb0a1359f647ad391d4d9c983c0f5cfd8dd345149e90178c",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_3/resultado.json": "8f41d83cce49b5076d095c264ac1980c369d0d9accf481b5875c57d1e51ea885",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_4/resultado.json": "90daaa6b4041cfeaef50868abbfdeab48bea9306ad13ee0394b84302014e1450",
+      "10_Feature_engineering/00_resultados/FE_COMBINACION_20261130_215335_671010/modelos/CAT_F04_F06/fold_5/resultado.json": "294e1dcbeea98ccbc758526399f2cf027a5e6e2ad92164c7f5cc36e1ec5c9ed4",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_1/resultado.json": "edbf6b5f2a09a12f8cfa1b4159c7b722d5e399ef6a09f6862d3b937220e3da50",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_2/resultado.json": "e953bde63763094d64b186efc95a5ab76d6aacd8235f464964656d294f675b21",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_3/resultado.json": "b97a7ca820f20fc568b49efd0f877b34f83049f27b02f00c3a065efa57802983",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_4/resultado.json": "6895fd46f2cdaad8a8d1969b62ec6b3d0a2c8f503bf740fa0c6fe07f81b6f4b0",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/CAT_R05_F04_F06/fold_5/resultado.json": "8f184333801081152bd856ce64b8e30ae5eeb51d0b965d693a1cc3b92549dc86",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_1/resultado.json": "bf949d015d7d52ec1a49d44563ee022d707e19df0e0be5090e67900668373b8e",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_2/resultado.json": "38fa583fc8d3302ef534bd665e1e211d1a88d38f5477844184b7a4cf7dc7640b",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_3/resultado.json": "61f7382ae5544eb752cd3f5bb6b4fac91bcd4f473a087a9a2c073eb2ac7f6a70",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_4/resultado.json": "90fecfda84f8d73ee0ab037e6d990f84e7588c9f39a94fcdbc0b19654ef2c953",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/CAT_07_F06/fold_5/resultado.json": "c534fc6a6e4531ea94dde7cda66bc3bce5d5012a974eacdd2fefc7b21d1dd7c8",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_1/resultado.json": "b643ba600ac192c640faa01acb8f80084f966aafacea5fbca3088250635b4783",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_2/resultado.json": "c041464855a80bb5caf5e28b9d9d5d1c3ebeb3bb607cbd9b41b16066e8c2f387",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_3/resultado.json": "cc68f233dd10764f5aacb34cee4a483dccde251c46d4a090bdfadd3486fe41f0",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_4/resultado.json": "ced328795a98e59de0c510eb828fd68baaca8c485f6ded1b886b5bcd6cfaa93b",
+      "10_Feature_engineering/00_resultados/FE_SCREEN_20261130_185545_376826/modelos/XGBP_06_F04/fold_5/resultado.json": "fe938fd5201729942827d38369cddd597362584d774d022ea691c7f053b46f8a",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_1/resultado.json": "ee5dea163709d5addb6ee98e0fe520685e832f8e089bb1b3e6f90a17d1787894",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_2/resultado.json": "9d8f7e57a7413aef45eec12e815a59d135aae6a21aafff938a538e7da27806b8",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_3/resultado.json": "db72627b8ff5d9f3ceadbd3f8c8a31ac5d26140026cd9c537ec907d01727218f",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_4/resultado.json": "f2b204e8d7fb5ad1d54b7625fb2e4a89866d3302b12f489d80b9f995b22d2a3c",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/LGB_R01_F06/fold_5/resultado.json": "c740fb7ac2c5df7142a97f147b9e36d9bb31ba493ac5ebfefb4e129da52c9ba5",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_1/resultado.json": "017e21ef84ebb41aad2dd4cf3f527885505da3af6a71266dbb00d7f8518f035e",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_2/resultado.json": "b8357ee7a0ac39dff24be02299a07ce337bd3ba08d724e0e3b5e4d4211df9ffe",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_3/resultado.json": "8ea0186e815780bc293064ea5470cf16f90e961b4ab47df6e0941bdc055f8503",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_4/resultado.json": "8b1200929c896d263aa887aa47e8ea9618f6dc890df8b24b417bc0ee48c9a216",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R02_F03_F07/fold_5/resultado.json": "b7be59ccf850813f4bd430651cc6a8a6bae9e28ce98d3cf36dcb902d8be8cbb8",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_1/resultado.json": "cedbb6f8535eedb15ba501a388d7d730ab730770e1c2a10930b2e06bb9f0242a",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_2/resultado.json": "02d833d32fa8e4bf093d24ad702cb1807a1123ded6d958b4f0bac79d3d542d1a",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_3/resultado.json": "2a55631e4b486277bee8d824f7bf25b43cd7c2ccbca705a105fd35bb2a2aa254",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_4/resultado.json": "d7e5180cc17ea4c783881a0d73f416c84bf05b223e65d5d4d923de77c4c63568",
+      "11_Reoptimizacion_de_modelos/00_resultados/REOPT_20261130_223718_022588/modelos/MLPS_R01_F03_F07/fold_5/resultado.json": "beb85fc1b30b8738de09a1a3cbe3d9d1362f021d285d50d03cc2a5f19aec04b9"
+    }
+  },
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "catboost": "1.2.10",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0"
+  },
+  "combinaciones": {
+    "T123": [
+      1,
+      2,
+      3
+    ],
+    "T124": [
+      1,
+      2,
+      4
+    ],
+    "T125": [
+      1,
+      2,
+      5
+    ],
+    "T134": [
+      1,
+      3,
+      4
+    ],
+    "T135": [
+      1,
+      3,
+      5
+    ],
+    "T145": [
+      1,
+      4,
+      5
+    ],
+    "T234": [
+      2,
+      3,
+      4
+    ],
+    "T235": [
+      2,
+      3,
+      5
+    ],
+    "T245": [
+      2,
+      4,
+      5
+    ],
+    "T345": [
+      3,
+      4,
+      5
+    ]
+  },
+  "correspondencia": {
+    "5": {
+      "1": "T234",
+      "2": "T134",
+      "3": "T124",
+      "4": "T123"
+    },
+    "4": {
+      "1": "T235",
+      "2": "T135",
+      "3": "T125",
+      "5": "T123"
+    },
+    "3": {
+      "1": "T245",
+      "2": "T145",
+      "4": "T125",
+      "5": "T124"
+    },
+    "2": {
+      "1": "T345",
+      "3": "T145",
+      "4": "T135",
+      "5": "T134"
+    },
+    "1": {
+      "2": "T345",
+      "3": "T245",
+      "4": "T235",
+      "5": "T234"
+    }
+  },
+  "hardware": "NVIDIA GeForce RTX 3070"
+}

@@ -1,0 +1,15 @@
+{
+  "estado": "PASS",
+  "ajustes_students": 45,
+  "teachers_reentrenados": 0,
+  "OOF_individuales": 9,
+  "filas_por_OOF": 117043,
+  "inicializaciones_y_RNG_pareados": 15,
+  "epocas_por_student": 56,
+  "metricas_por_formulacion_independiente": true,
+  "recarga_validada_en_45_students": true,
+  "promedio_de_predicciones_entre_semillas": false,
+  "SUB004_intacto": true,
+  "KL_direccion": "Bernoulli teacher OOF || Bernoulli student OOF",
+  "epsilon_solo_logs": 1e-15
+}

@@ -1,0 +1,24 @@
+{
+  "batches": [
+    1,
+    32,
+    128,
+    512,
+    1024,
+    8192,
+    "completo"
+  ],
+  "escenarios": [
+    "CPU",
+    "Hibrido"
+  ],
+  "warmup": 5,
+  "repeticiones": 30,
+  "repeticiones_grandes": 10,
+  "umbral_grande": 8192,
+  "hilos": 4,
+  "semilla": 130042,
+  "muestreo_memoria_s": 0.005,
+  "adaptador_modulo": "teacher",
+  "adaptador_clase": "Teacher"
+}

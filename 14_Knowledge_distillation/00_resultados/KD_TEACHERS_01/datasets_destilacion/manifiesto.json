@@ -1,0 +1,218 @@
+{
+  "status": "complete",
+  "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+  "contextos": [
+    {
+      "outer_fold": 1,
+      "filas": 93634,
+      "dataset": "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F1.csv",
+      "sha256": "2551054e8628209ac84c9f8172f158ffb0782b7997133c71a198326f0ed32c52",
+      "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+      "origenes": [
+        {
+          "target_fold": 2,
+          "teacher": "T345",
+          "teacher_fit_indices_sha256": "8e73d17c8559f4d15b8d38d91bae947c1fb890b6c93286a2d994238377eceed5",
+          "target_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "external_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "predicciones_sha256": "8b64f0297fa8aba7182f19e7c9514d56ede0198f586c04f22c95e0cbf80194b7"
+        },
+        {
+          "target_fold": 3,
+          "teacher": "T245",
+          "teacher_fit_indices_sha256": "90daa5bcd59c4b399e6c307a3fcc01496f4d000a40d6bc6f3a4b2f1a0f79c998",
+          "target_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "external_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "predicciones_sha256": "f1c5407cbe011b17eaf2ce1bb55625a37a396370bce342c7546e5c77831bc033"
+        },
+        {
+          "target_fold": 4,
+          "teacher": "T235",
+          "teacher_fit_indices_sha256": "998f48e19c6db4972a01d21db52f6ebf254a5928d91a1fcfce5b7b056c431619",
+          "target_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "external_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "predicciones_sha256": "1040b53bd669262da11aab74e440d402e8dc6fd437468844629f338b185a7152"
+        },
+        {
+          "target_fold": 5,
+          "teacher": "T234",
+          "teacher_fit_indices_sha256": "288cc8020ecad78fd23c3530550182054de0a668b8a7af5c4951914e9e3ac907",
+          "target_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "external_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "predicciones_sha256": "42325fc3dadcc8997de6195de6489448c6024a7ecf803b328114e8e70ea0f3c8"
+        }
+      ],
+      "etiquetas_y_orden_verificados": true
+    },
+    {
+      "outer_fold": 2,
+      "filas": 93634,
+      "dataset": "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F2.csv",
+      "sha256": "b25b2ddcc9a9c75824e1db3b571b5de9ce6b8cb13ef62446bea5534f79a3d144",
+      "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+      "origenes": [
+        {
+          "target_fold": 1,
+          "teacher": "T345",
+          "teacher_fit_indices_sha256": "8e73d17c8559f4d15b8d38d91bae947c1fb890b6c93286a2d994238377eceed5",
+          "target_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "external_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "predicciones_sha256": "8b64f0297fa8aba7182f19e7c9514d56ede0198f586c04f22c95e0cbf80194b7"
+        },
+        {
+          "target_fold": 3,
+          "teacher": "T145",
+          "teacher_fit_indices_sha256": "f5054d5b65d5a45e500df3d2ffdaded4c9a1b88fcc63c14373f1a89962a4420a",
+          "target_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "external_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "predicciones_sha256": "4a3a216de79bdcce18237933d9bf293d15cf4206960d6a2d8952a32cff99eae7"
+        },
+        {
+          "target_fold": 4,
+          "teacher": "T135",
+          "teacher_fit_indices_sha256": "ed7c2b1ff839a559e6c1fec4b899bf1b6b0b82fe0924caee2bcdb53a545bee69",
+          "target_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "external_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "predicciones_sha256": "a993b59bc7a08e426aaca9ca56d10496fdd426a3b349ec3782b92df6e2f71cdb"
+        },
+        {
+          "target_fold": 5,
+          "teacher": "T134",
+          "teacher_fit_indices_sha256": "06b2112d019d9e888f0b57341e44760861a653bd9244d507fafbf920e557b25b",
+          "target_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "external_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "predicciones_sha256": "5415362ee31f15fea06faa6d8ec65d772fe0b893cd9c381be360b81130d39df5"
+        }
+      ],
+      "etiquetas_y_orden_verificados": true
+    },
+    {
+      "outer_fold": 3,
+      "filas": 93634,
+      "dataset": "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F3.csv",
+      "sha256": "fb9fe0b6b82143b2245dc152c23c199dc58900f5113de5b6bb31ce1879de9ef7",
+      "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+      "origenes": [
+        {
+          "target_fold": 1,
+          "teacher": "T245",
+          "teacher_fit_indices_sha256": "90daa5bcd59c4b399e6c307a3fcc01496f4d000a40d6bc6f3a4b2f1a0f79c998",
+          "target_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "external_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "predicciones_sha256": "f1c5407cbe011b17eaf2ce1bb55625a37a396370bce342c7546e5c77831bc033"
+        },
+        {
+          "target_fold": 2,
+          "teacher": "T145",
+          "teacher_fit_indices_sha256": "f5054d5b65d5a45e500df3d2ffdaded4c9a1b88fcc63c14373f1a89962a4420a",
+          "target_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "external_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "predicciones_sha256": "4a3a216de79bdcce18237933d9bf293d15cf4206960d6a2d8952a32cff99eae7"
+        },
+        {
+          "target_fold": 4,
+          "teacher": "T125",
+          "teacher_fit_indices_sha256": "6233b271b30c46a6aa7bddd60fe8f621f7b48e4f8ef474d17cbd79e61e3de659",
+          "target_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "external_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "predicciones_sha256": "eb5e2e5ec4b57ec8297eb00d1c84459f702d53645c895d7f65f28d6d060050a6"
+        },
+        {
+          "target_fold": 5,
+          "teacher": "T124",
+          "teacher_fit_indices_sha256": "3f92953f58e88f02688772508d89b5d93fcd9d3a11558778da54653a85afc4df",
+          "target_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "external_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "predicciones_sha256": "8e730974898383a15a53bbb514e2bada6190a1befe01d9cba62ac42b8c420113"
+        }
+      ],
+      "etiquetas_y_orden_verificados": true
+    },
+    {
+      "outer_fold": 4,
+      "filas": 93635,
+      "dataset": "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F4.csv",
+      "sha256": "6f737c4401358a3451345b3c7bbcee198f849ac1216d17a8d580bb9a2db0cff3",
+      "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+      "origenes": [
+        {
+          "target_fold": 1,
+          "teacher": "T235",
+          "teacher_fit_indices_sha256": "998f48e19c6db4972a01d21db52f6ebf254a5928d91a1fcfce5b7b056c431619",
+          "target_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "external_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "predicciones_sha256": "1040b53bd669262da11aab74e440d402e8dc6fd437468844629f338b185a7152"
+        },
+        {
+          "target_fold": 2,
+          "teacher": "T135",
+          "teacher_fit_indices_sha256": "ed7c2b1ff839a559e6c1fec4b899bf1b6b0b82fe0924caee2bcdb53a545bee69",
+          "target_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "external_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "predicciones_sha256": "a993b59bc7a08e426aaca9ca56d10496fdd426a3b349ec3782b92df6e2f71cdb"
+        },
+        {
+          "target_fold": 3,
+          "teacher": "T125",
+          "teacher_fit_indices_sha256": "6233b271b30c46a6aa7bddd60fe8f621f7b48e4f8ef474d17cbd79e61e3de659",
+          "target_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "external_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "predicciones_sha256": "eb5e2e5ec4b57ec8297eb00d1c84459f702d53645c895d7f65f28d6d060050a6"
+        },
+        {
+          "target_fold": 5,
+          "teacher": "T123",
+          "teacher_fit_indices_sha256": "e5a0271af3800c449f1a3005b004dc1f1042d93a2159c0d9b84ff2299feb941b",
+          "target_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "external_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "predicciones_sha256": "d9e42742f25af869e77b86f70078778882944f31a3431a4f485dce71db66af6a"
+        }
+      ],
+      "etiquetas_y_orden_verificados": true
+    },
+    {
+      "outer_fold": 5,
+      "filas": 93635,
+      "dataset": "14_Knowledge_distillation/00_resultados/KD_TEACHERS_01/datasets_destilacion/externo_F5.csv",
+      "sha256": "f28989804fd930ea28ae9a72545496fafb3bfadf7eaa37531e91d4ddec017579",
+      "context_token": "e8b215a5ee29771d7fc029d5b4dd9ee5d60df73588f302d11eed73945f670099",
+      "origenes": [
+        {
+          "target_fold": 1,
+          "teacher": "T234",
+          "teacher_fit_indices_sha256": "288cc8020ecad78fd23c3530550182054de0a668b8a7af5c4951914e9e3ac907",
+          "target_ids_sha256": "a041900b6931f5a6a01f0efed91f3f76066c279bb85e0d19b3e640fbb47597c0",
+          "external_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "predicciones_sha256": "42325fc3dadcc8997de6195de6489448c6024a7ecf803b328114e8e70ea0f3c8"
+        },
+        {
+          "target_fold": 2,
+          "teacher": "T134",
+          "teacher_fit_indices_sha256": "06b2112d019d9e888f0b57341e44760861a653bd9244d507fafbf920e557b25b",
+          "target_ids_sha256": "01830a1c3a0739d2460017cb6b002a15b0de7a196999e5ca52022a8298c8e1e4",
+          "external_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "predicciones_sha256": "5415362ee31f15fea06faa6d8ec65d772fe0b893cd9c381be360b81130d39df5"
+        },
+        {
+          "target_fold": 3,
+          "teacher": "T124",
+          "teacher_fit_indices_sha256": "3f92953f58e88f02688772508d89b5d93fcd9d3a11558778da54653a85afc4df",
+          "target_ids_sha256": "f45bf03b9b553a8e07aeed01d2ff9d2785c1410480b17e28daee641d4f6fcc87",
+          "external_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "predicciones_sha256": "8e730974898383a15a53bbb514e2bada6190a1befe01d9cba62ac42b8c420113"
+        },
+        {
+          "target_fold": 4,
+          "teacher": "T123",
+          "teacher_fit_indices_sha256": "e5a0271af3800c449f1a3005b004dc1f1042d93a2159c0d9b84ff2299feb941b",
+          "target_ids_sha256": "abbb5178483058495296d4f4ce577313948ab77acdfda5f1fd6079bff1fd6f3d",
+          "external_ids_sha256": "d01b7cef2bc760fdb8027dc44c0c73d2708ec5726e5c10730a0860185d98f001",
+          "predicciones_sha256": "d9e42742f25af869e77b86f70078778882944f31a3431a4f485dce71db66af6a"
+        }
+      ],
+      "etiquetas_y_orden_verificados": true
+    }
+  ],
+  "no_columna_OOF_global": true,
+  "observaciones_repetidas_entre_contextos": 4
+}

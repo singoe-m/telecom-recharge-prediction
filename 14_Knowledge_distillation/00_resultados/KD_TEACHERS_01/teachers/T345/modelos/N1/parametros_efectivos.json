@@ -1,0 +1,52 @@
+{
+  "configuracion": {
+    "architectures": {
+      "MLP_S": {
+        "hidden": [
+          64,
+          32
+        ],
+        "dropout": 0.2
+      }
+    },
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 512,
+    "max_epochs": 150,
+    "patience": 15,
+    "early_stopping_metric": "inner_validation_BCE_loss_minimum",
+    "min_delta": 0.0,
+    "inner_validation_fraction": 0.2,
+    "inner_seed_base": 4200,
+    "selection_seed_base": 10000,
+    "refit_seed_base": 20000,
+    "seed_rule": "base + fold; mismas semillas por fold entre arquitecturas",
+    "outer_cv": {
+      "type": "StratifiedKFold",
+      "n_splits": 5,
+      "shuffle": true,
+      "random_state": 42
+    },
+    "preprocessing": "median imputation keep_empty_features + StandardScaler, fold-local",
+    "selection_refit": "fresh model; full external training; selected epoch count",
+    "class_weight": null,
+    "oversampling": false,
+    "precision": "float32; no AMP; no TF32",
+    "deterministic_algorithms": true,
+    "inference_batch_size": 8192,
+    "segments": {
+      "Nuevos": "ANTIG <= 3",
+      "Medios": "3 < ANTIG <= 12",
+      "Antiguos": "ANTIG > 12",
+      "EDAD=80": "EDAD == 80",
+      "Otras edades": "EDAD != 80"
+    }
+  },
+  "epocas": 56,
+  "semilla": 20001,
+  "dispositivo": "cuda",
+  "n_ajuste_preprocesador": 70225,
+  "imputacion": "median",
+  "escalado": "StandardScaler"
+}

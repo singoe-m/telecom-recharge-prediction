@@ -1,0 +1,28 @@
+{
+  "fuente": "00_data/split_80_20/train.csv",
+  "sha256_fuente": "4b492fc25630427e2c84ccc46ac4cfbce6bc57c71997282e44587acd2ce7f286",
+  "filas": 117043,
+  "semilla_permutacion": 130042,
+  "huella_ids_ordenados": "24b74e63fba530a29d6d981a70279ed8ec90d1a7bf4e799b6de503a4de632679",
+  "politica_batches": "Prefijos constantes de la misma permutación de todo desarrollo",
+  "columnas_leidas": [
+    "ID",
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW"
+  ],
+  "etiquetas_leidas": false,
+  "holdout_abierto": false,
+  "test_Kaggle_abierto": false
+}

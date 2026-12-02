@@ -1,0 +1,16 @@
+{
+  "estado": "PASS",
+  "teachers": 10,
+  "componentes": 70,
+  "contextos": 5,
+  "filas_contextos": 468172,
+  "cada_observacion_en_contextos": 4,
+  "IDs_indices_etiquetas_alineados": true,
+  "aislamiento_por_conjuntos_IDs": true,
+  "preprocesadores_locales_a_tres_folds": true,
+  "blending_float64": true,
+  "presupuesto_respetado": true,
+  "SUB004_intacto": true,
+  "holdout_y_test_Kaggle_utilizados": false,
+  "teacher_definitivo_utilizado_para_targets": false
+}

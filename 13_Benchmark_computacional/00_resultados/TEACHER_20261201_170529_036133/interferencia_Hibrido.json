@@ -1,0 +1,92 @@
+[
+  {
+    "pid": "0",
+    "nombre": "System Idle Process",
+    "cpu_s": 526.078125,
+    "rss_bytes": 8192
+  },
+  {
+    "pid": "13608",
+    "nombre": "svchost.exe",
+    "cpu_s": 55.4375,
+    "rss_bytes": 435175424
+  },
+  {
+    "pid": "4",
+    "nombre": "System",
+    "cpu_s": 19.234375,
+    "rss_bytes": 26656768
+  },
+  {
+    "pid": "32304",
+    "nombre": "ChatGPT.exe",
+    "cpu_s": 4.109375,
+    "rss_bytes": 86351872
+  },
+  {
+    "pid": "28240",
+    "nombre": "ChatGPT.exe",
+    "cpu_s": 3.203125,
+    "rss_bytes": 385597440
+  },
+  {
+    "pid": "31228",
+    "nombre": "dwm.exe",
+    "cpu_s": 2.5625,
+    "rss_bytes": 112214016
+  },
+  {
+    "pid": "25552",
+    "nombre": "sqlservr.exe",
+    "cpu_s": 2.15625,
+    "rss_bytes": 57663488
+  },
+  {
+    "pid": "5944",
+    "nombre": "MsMpEng.exe",
+    "cpu_s": 0.828125,
+    "rss_bytes": 353300480
+  },
+  {
+    "pid": "2524",
+    "nombre": "LEDKeeper2.exe",
+    "cpu_s": 0.609375,
+    "rss_bytes": 24518656
+  },
+  {
+    "pid": "8484",
+    "nombre": "WmiPrvSE.exe",
+    "cpu_s": 0.421875,
+    "rss_bytes": 29982720
+  },
+  {
+    "pid": "17000",
+    "nombre": "codex.exe",
+    "cpu_s": 0.40625,
+    "rss_bytes": 225058816
+  },
+  {
+    "pid": "1500",
+    "nombre": "services.exe",
+    "cpu_s": 0.28125,
+    "rss_bytes": 14630912
+  },
+  {
+    "pid": "3832",
+    "nombre": "NVDisplay.Container.exe",
+    "cpu_s": 0.28125,
+    "rss_bytes": 24571904
+  },
+  {
+    "pid": "5724",
+    "nombre": "svchost.exe",
+    "cpu_s": 0.265625,
+    "rss_bytes": 21700608
+  },
+  {
+    "pid": "8996",
+    "nombre": "warp-svc.exe",
+    "cpu_s": 0.234375,
+    "rss_bytes": 17707008
+  }
+]

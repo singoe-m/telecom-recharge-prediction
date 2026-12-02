@@ -1,0 +1,14 @@
+{
+  "modelos_y_preprocesadores_bytes": 9402434,
+  "pipeline_con_config_y_codigo_bytes": 9507336,
+  "codigo_contado": [
+    "99_Submissions/SUB_004/configuracion_final.json",
+    "13_Benchmark_computacional/soporte/teacher.py",
+    "13_Benchmark_computacional/soporte/motor.py",
+    "10_Feature_engineering/soporte/feature_engineering.py",
+    "08_Benchmark_MLP/soporte/benchmark_mlp.py"
+  ],
+  "bibliotecas_entorno_excluidas": true,
+  "CSV_entrenamiento_predicciones_excluidos": true,
+  "preprocesadores_duplicados_en_disco": true
+}

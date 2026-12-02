@@ -1,0 +1,21 @@
+{
+  "estado": "PASS",
+  "archivos_SUB004_intactos": 46,
+  "ids_benchmark_reconstruidos": true,
+  "mediciones_individuales": 13260,
+  "grupos_temporales": 546,
+  "procesos_memoria": 16,
+  "filas_memoria": 112,
+  "notebook_codigo_ejecutado": 10,
+  "sin_errores_notebook": true,
+  "huellas_artefactos_fuentes_verificadas": true,
+  "limitaciones_explicitas": [
+    "Actividad de fondo",
+    "X1 transferencia interna no aislada",
+    "NVML global no VRAM privada",
+    "RSS muestreada, picos breves pueden omitirse",
+    "Percentiles extremos con pocas repeticiones"
+  ],
+  "no_entrenamientos": true,
+  "no_acceso_etiquetas_holdout": true
+}

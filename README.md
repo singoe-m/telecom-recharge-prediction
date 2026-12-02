@@ -315,3 +315,21 @@ Se emplearon herramientas de inteligencia artificial como apoyo en la elaboraci�
 Se interpreta cada fila como un cliente independiente y se asumen poblaciones comparables. No hay fechas disponibles para una validación temporal. El primer EDA examinó las etiquetas del train original completo; la separación posterior limita nuevas consultas al test reservado, pero no elimina esa exposición inicial.
 
 Las conclusiones distinguen hallazgos, intuiciones e hipótesis de experimentación, con redacción neutra. Las concentraciones de edad 80 y llamadas anteriores continúan documentadas como patrones de origen abierto.
+
+## Investigación posterior al concurso — Benchmark computacional
+
+La [fase 13](13_Benchmark_computacional/README.md) caracteriza W00300 sin reentrenar, destilar ni abrir etiquetas reservadas. El [notebook ejecutado](13_Benchmark_computacional/notebooks/01_benchmark_teacher.ipynb) conserva 13 260 mediciones temporales y pruebas de memoria en 16 procesos independientes, sobre desarrollo y con CPU/RTX 3070.
+
+El payload de modelos y preprocesadores ocupa **8.967 MiB**. La latencia individual E2E mediana fue **11.75 ms en CPU** y **19.04 ms en híbrido**. Para 117 043 registros, el throughput fue aproximadamente **120 mil/s en CPU** y **179 mil/s en híbrido**. Las [conclusiones](13_Benchmark_computacional/02_conclusiones.md) documentan componentes dominantes, memoria, referencias de entrenamiento y limitaciones de instrumentación y actividad de fondo. Estas cifras no representan un SLA ni una evaluación predictiva independiente. La destilación se estudia posteriormente en la [fase 14](14_Knowledge_distillation/README.md).
+
+## Knowledge Distillation — Prueba de concepto completada
+
+La [fase 14](14_Knowledge_distillation/README.md) completó diez teachers internos de tres folds (70 componentes) y 45 students de arquitectura N1 fija. Se verificaron cinco contextos de targets, nueve OOF individuales, 56 épocas y quince comparaciones pareadas de inicialización, optimizador, batches y RNG. No se usó el teacher definitivo para targets ni se abrieron etiquetas reservadas.
+
+| Configuración | AUC CV medio entre semillas | Δ frente al control |
+|---|---:|---:|
+| Control supervisado, α=0 | 0.917872355 | — |
+| Destilación híbrida, α=0.5 | 0.918893379 | +0.001021024 |
+| Destilación pura, α=1 | **0.919172768** | **+0.001300413** |
+
+Ambas variantes mejoran en 15/15 pares fold-semilla, sin tratarlos como muestras independientes. α=1 conserva una brecha de 0.001177879 respecto a W00300: no alcanza aún la pérdida máxima preliminar de 0.0005. Cada student+preprocesador ocupa **21 418 bytes**, unos **439× menos payload**, sin afirmar un ahorro proporcional de latencia o RAM. El [notebook 02](14_Knowledge_distillation/notebooks/02_prueba_de_concepto.ipynb) y las [conclusiones](14_Knowledge_distillation/03_conclusiones.md) documentan probabilidades, fidelidad, poblaciones, convergencia, costos y límites. La optimización posterior sigue pendiente de autorización.

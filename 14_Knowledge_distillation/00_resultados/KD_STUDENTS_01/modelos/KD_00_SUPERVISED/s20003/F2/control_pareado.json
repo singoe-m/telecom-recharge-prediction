@@ -1,0 +1,683 @@
+{
+  "inicializacion_sha256": "efc6f9697f36e999e7584a92255e55322200bf606a6a8cd7e5a8a361ef5ec676",
+  "optimizer_inicial_sha256": "0c2358648611e949cf1795735fed37b383e9c9a8bfcf868e62bec4ca61e5c502",
+  "rng_inicial": {
+    "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+    "cuda": "e6cbf857896e756a863bc2055228dae7bf08275cc26a0de2c878e6afeb7fb405"
+  },
+  "traza_epocas": [
+    {
+      "epoca": 1,
+      "order_sha256": "4e867462ecdcd5c7cfadb87a3cd91243c55bf4e65ded77100aa9d595d93d555c",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e6cbf857896e756a863bc2055228dae7bf08275cc26a0de2c878e6afeb7fb405"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "651e225cb32bbcaebd2b6eb5ea641d1db0fab7e5f25aab4fc3484e77fe08d5dc"
+      }
+    },
+    {
+      "epoca": 2,
+      "order_sha256": "290a79451a1aabbbe85fef64a7c626d477765a7ae5e512b3c7a1fee74b638e22",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "651e225cb32bbcaebd2b6eb5ea641d1db0fab7e5f25aab4fc3484e77fe08d5dc"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "5e10aa879ab57320a558bef97a1a126a3d2a8acfafa4bac85a910d83974737ed"
+      }
+    },
+    {
+      "epoca": 3,
+      "order_sha256": "4b28fc2ad749608a5ecfb67ff38fabe30b2599fc9aadafbbb05e82e5a530727c",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "5e10aa879ab57320a558bef97a1a126a3d2a8acfafa4bac85a910d83974737ed"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "ab052d84f433fe0f396e37187aad96a68cef49f12bdd2fe5264c3026bbd463a1"
+      }
+    },
+    {
+      "epoca": 4,
+      "order_sha256": "83af8ea5351da4cf752e6c92ec8a5e680b4bf94b3bc043aaad0ac106b773f2b5",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "ab052d84f433fe0f396e37187aad96a68cef49f12bdd2fe5264c3026bbd463a1"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "7805d3bec52cd4d98391b4e606db21cd32e1c5da2670382feb2c0c4e7b6be039"
+      }
+    },
+    {
+      "epoca": 5,
+      "order_sha256": "e798c981698e4a8ad4dfd166cbb603fdfdb7d082dd70797ded4002c3be238338",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "7805d3bec52cd4d98391b4e606db21cd32e1c5da2670382feb2c0c4e7b6be039"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c2237e6c6efcb40b989b49fdaea86ee968dce1d64af501afe2de7198fe2d763d"
+      }
+    },
+    {
+      "epoca": 6,
+      "order_sha256": "00fd74fbe1ee7a725ca0ebb1bafd53f8d3cef39d1d43a5d8357dd841690053fd",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c2237e6c6efcb40b989b49fdaea86ee968dce1d64af501afe2de7198fe2d763d"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c042b1ae90af84035ce2eed08a5a4c581829e10e790a3ea06eb0cdfecf444d1b"
+      }
+    },
+    {
+      "epoca": 7,
+      "order_sha256": "99a19b9c68e471b69f017dbb65865ba7ea27cab415ee52fffc1fddfc7bc513de",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c042b1ae90af84035ce2eed08a5a4c581829e10e790a3ea06eb0cdfecf444d1b"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "721ab6afc0ce8a9a7f44828a61770e9f0281adac53a44a4bfcdb9cb8caf84379"
+      }
+    },
+    {
+      "epoca": 8,
+      "order_sha256": "8de88c4568a0006db0ee2d25c57f77f2baf55189ccd57300851a935747922b6a",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "721ab6afc0ce8a9a7f44828a61770e9f0281adac53a44a4bfcdb9cb8caf84379"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "f2ce34c1123cecbb2ef8bad582f842ee2b67541800000fd3bf22cdfe7da37efc"
+      }
+    },
+    {
+      "epoca": 9,
+      "order_sha256": "0bc7251d7e4b133353a27912c0b750022b2e86dbcf655a0ee52219641975e24e",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "f2ce34c1123cecbb2ef8bad582f842ee2b67541800000fd3bf22cdfe7da37efc"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "be9c6df556265f84c76a90fa7f892f2672a3b18c38c97e0fb04e017aded5fb58"
+      }
+    },
+    {
+      "epoca": 10,
+      "order_sha256": "f61e139ab8ce72eeb44f049f9b031541314c04fcc532fd80a18e291cca0a903c",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "be9c6df556265f84c76a90fa7f892f2672a3b18c38c97e0fb04e017aded5fb58"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "80f08787fc7067a1d25fcedd11cc5eeb0355583b229195d48ba3d9f18c57b818"
+      }
+    },
+    {
+      "epoca": 11,
+      "order_sha256": "7ba94db37065eca356641606a785fea88eb3db899230b872868bdd0b8f5ce6be",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "80f08787fc7067a1d25fcedd11cc5eeb0355583b229195d48ba3d9f18c57b818"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e64afafd598899dc3f12e4737d20eaed0ba2c632d9b92a35d13012a920af9925"
+      }
+    },
+    {
+      "epoca": 12,
+      "order_sha256": "1f8a0450b65cb7f25f5e88d26154e7c0eefdb53179dac1ac8781681d7a4d4cc5",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e64afafd598899dc3f12e4737d20eaed0ba2c632d9b92a35d13012a920af9925"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "eb0e68b33181c2967fd3be9804f7c86ea823c5d4868c8f20c3e86a58a67bb3ee"
+      }
+    },
+    {
+      "epoca": 13,
+      "order_sha256": "542d4b297490823d5cb701c278ea497e0c691cc421f178def0c45f831e4d648f",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "eb0e68b33181c2967fd3be9804f7c86ea823c5d4868c8f20c3e86a58a67bb3ee"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e09df0fcbb7224f762baebb372247504f870d5a421e3a25a337ddc3a64d9f3f6"
+      }
+    },
+    {
+      "epoca": 14,
+      "order_sha256": "ddb6f0cc60f89fd3346fd33d54201afc3422b64f81e64e699af5018cffbdcc4d",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e09df0fcbb7224f762baebb372247504f870d5a421e3a25a337ddc3a64d9f3f6"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "3b0f64c94ebae33e5179ba283b9be099554c99e900e4ed85853039a60152cd16"
+      }
+    },
+    {
+      "epoca": 15,
+      "order_sha256": "949f86b84e44b7ec95736413877d115ad74340ae7f7f80a2ac8fef8c3da8635f",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "3b0f64c94ebae33e5179ba283b9be099554c99e900e4ed85853039a60152cd16"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "80b99d4cee81bf614b18b190dfbbfe26783ebbf4c33d383edfb44e7ab6083f7e"
+      }
+    },
+    {
+      "epoca": 16,
+      "order_sha256": "796757c2c4429ece0a86abfc4b67c6c6e34e423adc768bafe8be71399551252a",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "80b99d4cee81bf614b18b190dfbbfe26783ebbf4c33d383edfb44e7ab6083f7e"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "1b046dc88ed3b4b82f49d1efcf2eeda7984a4c1acd051ffc5331b2fd7fab250f"
+      }
+    },
+    {
+      "epoca": 17,
+      "order_sha256": "7a461ece9bebc8271247b89bdd0aee10a3f3d984c27924b5bba19acf6e713305",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "1b046dc88ed3b4b82f49d1efcf2eeda7984a4c1acd051ffc5331b2fd7fab250f"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "6abb18839f9446d827325ee133c489fe50d4db48e0df5409e86d93a1bf3c1c9a"
+      }
+    },
+    {
+      "epoca": 18,
+      "order_sha256": "42a1923811843fa8b8607f55262c336e0c1eec8a3c27d6fd3f780f97fceaf418",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "6abb18839f9446d827325ee133c489fe50d4db48e0df5409e86d93a1bf3c1c9a"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "6e59db6c33aae954d53f5b11d4894cf6ceb8cb196155423c475c429fc180e758"
+      }
+    },
+    {
+      "epoca": 19,
+      "order_sha256": "c0214d5e02a4a654dc7c1cf187f9b95fc2336f07fb9fc3a666527f6cc8f1f833",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "6e59db6c33aae954d53f5b11d4894cf6ceb8cb196155423c475c429fc180e758"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "06a71875e2b01b36539322c4e0d8bb1e54ba4a320f9253c2f41df292d8bba8e4"
+      }
+    },
+    {
+      "epoca": 20,
+      "order_sha256": "34f1032c4162c85572419715e87b4b20766041587704f16f615d18f67c3a1b9b",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "06a71875e2b01b36539322c4e0d8bb1e54ba4a320f9253c2f41df292d8bba8e4"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "1d3c5fe672e1bc6cccadd30dca70e15a42a1b7e0cec5b12d3989bef5fda24f73"
+      }
+    },
+    {
+      "epoca": 21,
+      "order_sha256": "7262548bf01a4347b1382517586087402574969a0fe94b93caacfcf17498e6b1",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "1d3c5fe672e1bc6cccadd30dca70e15a42a1b7e0cec5b12d3989bef5fda24f73"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "aa4859bf5bf5415efb85405eb02e3d925a215e31117e950e75a3c4bee5778f1a"
+      }
+    },
+    {
+      "epoca": 22,
+      "order_sha256": "f81ccc9102ea032c5224dacddc5eb97759bcba5c8edf5b630b4aca4e6a57fd98",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "aa4859bf5bf5415efb85405eb02e3d925a215e31117e950e75a3c4bee5778f1a"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "f8288219ddba854ae7f4a65c65a9bd5c4aaac541f2e0652af3d4d22eca48effc"
+      }
+    },
+    {
+      "epoca": 23,
+      "order_sha256": "78ff8e1b78bae021bd0bf42e0c5cbca6c71fb777de2b591abd5bc30a2bc074a8",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "f8288219ddba854ae7f4a65c65a9bd5c4aaac541f2e0652af3d4d22eca48effc"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "d2bb29caa9b957c613c467457a30e3617e66ecd5cb54adb34615c1a029de50cb"
+      }
+    },
+    {
+      "epoca": 24,
+      "order_sha256": "6e49685e51513ff023131227577de9669cfc2dde9a0356eec565d53bf9bbdc03",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "d2bb29caa9b957c613c467457a30e3617e66ecd5cb54adb34615c1a029de50cb"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "7bb58eb67df863861830e2017a3ef767eea3f63e16c8bab902d1c3a45bf4448c"
+      }
+    },
+    {
+      "epoca": 25,
+      "order_sha256": "12d4015b7a53ba4c96f2dbc05cace80bd025bd2f2127b2063e386c50fce9161f",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "7bb58eb67df863861830e2017a3ef767eea3f63e16c8bab902d1c3a45bf4448c"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e30d5f1da6b83d7d897d1ebb9b7167a85e7ce36a1d64dde5f0f692403cab0ad9"
+      }
+    },
+    {
+      "epoca": 26,
+      "order_sha256": "c66ea44799547bccdeb58022c5b9580d4d5518d815ccd946ceb434a9ced80760",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e30d5f1da6b83d7d897d1ebb9b7167a85e7ce36a1d64dde5f0f692403cab0ad9"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "eea54093513370e52a1113216b5084e5b4ff572472139ba0fe47ef2d136b3d9a"
+      }
+    },
+    {
+      "epoca": 27,
+      "order_sha256": "d0bf99e0929311e8e003633e026e01afa6214cd72bc920dbf9ab8b470a3ad5e4",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "eea54093513370e52a1113216b5084e5b4ff572472139ba0fe47ef2d136b3d9a"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "5d7f283d1142a783b5cc2a46456ea199dabd91e03bd061d6b929fa9fc543f2b5"
+      }
+    },
+    {
+      "epoca": 28,
+      "order_sha256": "734893905991e81b670fdcc8e7f7fe586f095fb7c96621b724c2ca6777f4d72b",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "5d7f283d1142a783b5cc2a46456ea199dabd91e03bd061d6b929fa9fc543f2b5"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c3d8666985fc5e5bc19f380830cdbeb5dece4f110f7da793ce485dd63f346c37"
+      }
+    },
+    {
+      "epoca": 29,
+      "order_sha256": "59489aef5630a598f04cdacc71a9e5b609658f7fa9d659267b0e352f0f186778",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c3d8666985fc5e5bc19f380830cdbeb5dece4f110f7da793ce485dd63f346c37"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "9bf5b6b849892d5bcd4239ad775206a7baa9c0b7dd376cdca51faae03af05d93"
+      }
+    },
+    {
+      "epoca": 30,
+      "order_sha256": "06de6426f9084ece61326dc5abf2ef38e2348370bf6a37a3061094fbdd683e52",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "9bf5b6b849892d5bcd4239ad775206a7baa9c0b7dd376cdca51faae03af05d93"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e521473ffa0ba5ff5512c8ded1fbc203c098276273fe0f837b8acf702a96413e"
+      }
+    },
+    {
+      "epoca": 31,
+      "order_sha256": "c9f20a4fee346271ffa5bf45c6c235cd4a23d4ac539d2ec98762859a24b3b435",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "e521473ffa0ba5ff5512c8ded1fbc203c098276273fe0f837b8acf702a96413e"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "2743ddfb5c023500d1e31fdf027c652e2c5106de38c56385348d30fa0602aa38"
+      }
+    },
+    {
+      "epoca": 32,
+      "order_sha256": "082189b6be781efd821252720cad6bb7f8ed4083430e7569f9265022907c847f",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "2743ddfb5c023500d1e31fdf027c652e2c5106de38c56385348d30fa0602aa38"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "26d7580e591bfee4d6f16cf18f775caae1bd4cd7025f57515ce036021d1c0e1b"
+      }
+    },
+    {
+      "epoca": 33,
+      "order_sha256": "68acd9c6f645f6fd72fa51cdf0ef5742f170db40799aee4b8a6a13e36ca7b196",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "26d7580e591bfee4d6f16cf18f775caae1bd4cd7025f57515ce036021d1c0e1b"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "a8d6d846d5d390cca4a661f6ee2bed2f05d75e0c40091dc8077e0d19a93b910c"
+      }
+    },
+    {
+      "epoca": 34,
+      "order_sha256": "d9b84121c58b2a9a6e6d713bd39a9933892123c71e71e95ced09e20c88cd206b",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "a8d6d846d5d390cca4a661f6ee2bed2f05d75e0c40091dc8077e0d19a93b910c"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c677c0089c9ff41723a9af94fd1bec3ab07abf44f59eef6fcc78fdcc8ace1921"
+      }
+    },
+    {
+      "epoca": 35,
+      "order_sha256": "d219e103b202e23b361d3416da74462c533280aab3d778f82ccb8354be00e4ec",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c677c0089c9ff41723a9af94fd1bec3ab07abf44f59eef6fcc78fdcc8ace1921"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "982598c7eee86ff01d5ed4797ce08b9f17fc53de96664638b8d774d1df82395d"
+      }
+    },
+    {
+      "epoca": 36,
+      "order_sha256": "54b2ce117dd1ce9bfbc5611f0fd82ef72d62dba1c9b438f0f51932238cd059eb",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "982598c7eee86ff01d5ed4797ce08b9f17fc53de96664638b8d774d1df82395d"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "3a62add11fbf15777af19caed22a0d99a97e0ebdd95d0e89ccbaddc2ce5322c0"
+      }
+    },
+    {
+      "epoca": 37,
+      "order_sha256": "88969f4fc6c4f4967fac1c6bca51632a6513eed3174fe493b39ecacbb47b9730",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "3a62add11fbf15777af19caed22a0d99a97e0ebdd95d0e89ccbaddc2ce5322c0"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "ac9fc5435a97b53a2d95f405f87e45fe441152dda05e0d2a89e0936a36ba29bd"
+      }
+    },
+    {
+      "epoca": 38,
+      "order_sha256": "7d8e610ef0f8bf35321337c9a8eb51607a6b02242e9f35698fb8e2830fc92b3f",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "ac9fc5435a97b53a2d95f405f87e45fe441152dda05e0d2a89e0936a36ba29bd"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "172e16f9b159fb827b2ecc903fd932d8dd9d3f16cfe41d1a5afba22a67c24702"
+      }
+    },
+    {
+      "epoca": 39,
+      "order_sha256": "ded1d7a56c57e2897818393147053ee96f259cc85889f0822bbeecf8c851da59",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "172e16f9b159fb827b2ecc903fd932d8dd9d3f16cfe41d1a5afba22a67c24702"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "39533d1d68312f22cd3d614d8dde6fa52efbe39207ebab7bfc90f8f0b3fb2c9f"
+      }
+    },
+    {
+      "epoca": 40,
+      "order_sha256": "b2dafe5431303abdacaf80809638237c9498d50f488eb1b44fa2657fd9bf7bcc",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "39533d1d68312f22cd3d614d8dde6fa52efbe39207ebab7bfc90f8f0b3fb2c9f"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "181a0add99683c69ef3be9c5bdfedf97c55215eaefb78f1e9020d8041a2b4bd3"
+      }
+    },
+    {
+      "epoca": 41,
+      "order_sha256": "f04a20e370cbe36bc27ca2047ed83ed9e9ac1ec9a31cc30aac566ee06e262198",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "181a0add99683c69ef3be9c5bdfedf97c55215eaefb78f1e9020d8041a2b4bd3"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "d6f4b498f64f5cb8532da2798fdaf2344b0762791501d0574ca03c0a2cb8d811"
+      }
+    },
+    {
+      "epoca": 42,
+      "order_sha256": "7481678c5a7872123f621590f9d633a9df1d6473a792daebb52469220c2eb3f3",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "d6f4b498f64f5cb8532da2798fdaf2344b0762791501d0574ca03c0a2cb8d811"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "a7e55a3c0adb6f5dd4ab020ab812a404860d0c9fe093c82e96222183cdf523f9"
+      }
+    },
+    {
+      "epoca": 43,
+      "order_sha256": "de8cc5066612cea1e46905a547e19499481eae455b9f1855f9abf3a474590308",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "a7e55a3c0adb6f5dd4ab020ab812a404860d0c9fe093c82e96222183cdf523f9"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "b4083cdbde46a158e1fdf0d98510748ef25dde69a00d368a75b78b815445aac5"
+      }
+    },
+    {
+      "epoca": 44,
+      "order_sha256": "ca199cbfea0cade3af59334d80dcb6f9bb4061ada81cbf3f9dc731b83bc85b9d",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "b4083cdbde46a158e1fdf0d98510748ef25dde69a00d368a75b78b815445aac5"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "6ce83f6fdbfa556096575d510f842ea4bff8dd3f5e84331c69978f7cb04c006e"
+      }
+    },
+    {
+      "epoca": 45,
+      "order_sha256": "45561ee5f0565047b811682e262ad861e5bc4ac1ba5bf545283547f2598a8d67",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "6ce83f6fdbfa556096575d510f842ea4bff8dd3f5e84331c69978f7cb04c006e"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "4971490d7e80b73804692d31d5aaa8ee1bf01f53cbadd92dc11bccc428d31fd1"
+      }
+    },
+    {
+      "epoca": 46,
+      "order_sha256": "57ab38ec52e436a48ea428fed34ad35833e79e7e0adf51c938c19d7a3a71501d",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "4971490d7e80b73804692d31d5aaa8ee1bf01f53cbadd92dc11bccc428d31fd1"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "415af865089674ef9cc0e4dd117f964e7cd6801993bf5f3d9c41460cf2a8d6ec"
+      }
+    },
+    {
+      "epoca": 47,
+      "order_sha256": "b36e4e7b8365551c48547c3347a2674fd0d7f2c20bf310a8a8da3f5da78fb8de",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "415af865089674ef9cc0e4dd117f964e7cd6801993bf5f3d9c41460cf2a8d6ec"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c8c1556fc613fa7e15b045be93e1762432a3e304736632c7a696efbad6ae0131"
+      }
+    },
+    {
+      "epoca": 48,
+      "order_sha256": "ca65278178a510edc504226b1b9e1504bc58c67652245ca6e1fba01f265240d7",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "c8c1556fc613fa7e15b045be93e1762432a3e304736632c7a696efbad6ae0131"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "3f2b365c5f232d5b922968410661c1e2a5ae36a6f8be6006e2c41afe94f8275f"
+      }
+    },
+    {
+      "epoca": 49,
+      "order_sha256": "8cd42e237d8206e98aafc2cebe9b3ea25e222b351f629230c2e6aedc7b50370d",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "3f2b365c5f232d5b922968410661c1e2a5ae36a6f8be6006e2c41afe94f8275f"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "7c2e25c0c267091c674840a50db84aa9df1fcfd473876286d6ddf76c1604c8bb"
+      }
+    },
+    {
+      "epoca": 50,
+      "order_sha256": "fecb17596ccaa37c7787c24e88fe35e05558a87f5142428dae6b066b168ce755",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "7c2e25c0c267091c674840a50db84aa9df1fcfd473876286d6ddf76c1604c8bb"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "8634667afe483bf2a6b07b6dadaa4bf49c660160f56cb3f80567cb09d071391c"
+      }
+    },
+    {
+      "epoca": 51,
+      "order_sha256": "6b85a1628b907852c2eadc9e8c0c75e1b3feb9db489afc5fcce4296fbcacbb0a",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "8634667afe483bf2a6b07b6dadaa4bf49c660160f56cb3f80567cb09d071391c"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "b527b625cbff9c737f99c644b89ffe5db19ae950fdd667e466e539442a846cba"
+      }
+    },
+    {
+      "epoca": 52,
+      "order_sha256": "44e8b86c47032357ac1c8518db3d9d0800a5e9b66b4f4bfa395873a534c11dea",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "b527b625cbff9c737f99c644b89ffe5db19ae950fdd667e466e539442a846cba"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "1c050c8608c9635edc445d759d2125441790c6410c56a074065ce5296d2a073a"
+      }
+    },
+    {
+      "epoca": 53,
+      "order_sha256": "2059c1d24df5995950ef31b3a05085d63569bca4b7e6e7128018afa4e6cdd9fd",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "1c050c8608c9635edc445d759d2125441790c6410c56a074065ce5296d2a073a"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "cb248efaf75fce7cb40997c990f06f6a6f6401ba5a085b3548d980c7d1e6b04b"
+      }
+    },
+    {
+      "epoca": 54,
+      "order_sha256": "9e26f6c69bf31af58701a41f8a1ac694aaa0b5e9f5fc609f3f0e947e7cfc6027",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "cb248efaf75fce7cb40997c990f06f6a6f6401ba5a085b3548d980c7d1e6b04b"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "32921e773eea1a631c3364c835f8cc57aa574a6ad5539ca411e57205e7e91458"
+      }
+    },
+    {
+      "epoca": 55,
+      "order_sha256": "666d1c39c56bf4b7ae58a26aa72a36e695ea3ef67c71e79377c26994faf0b894",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "32921e773eea1a631c3364c835f8cc57aa574a6ad5539ca411e57205e7e91458"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "ba5f404b62f299d9e5f9c7e358da98574c6ac2d57e205c475e96196e4a210b22"
+      }
+    },
+    {
+      "epoca": 56,
+      "order_sha256": "6a86e56705c743fce8c6420edbbe99bc0089e90ca8ade6ba17f7bccba848cba9",
+      "rng_start": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "ba5f404b62f299d9e5f9c7e358da98574c6ac2d57e205c475e96196e4a210b22"
+      },
+      "rng_end": {
+        "cpu": "45cb6099b939d806c2c9fdfb41f96c747126f9e0e4ad1c38456c4c82161cbca7",
+        "cuda": "8940ab88feaa05dfbd0b2af3eebfcd69ab42b53e3574567f5f5ac5f7ce7dd18a"
+      }
+    }
+  ],
+  "preprocessor_sha256": "db0e8e444a1edd57270ae3c2ad403a08a9ed028101e11f35f63863a98338a2f8"
+}

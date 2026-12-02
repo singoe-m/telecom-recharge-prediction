@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "context_token": "388a5c983051508dc69864b36fe976e5e8e7bbf213ebcfbd6e80ed666eb5e43d",
+  "teacher": "T123",
+  "componente": "N1",
+  "fit_folds": [
+    1,
+    2,
+    3
+  ],
+  "fit_rows": 70227,
+  "fit_indices_sha256": "e5a0271af3800c449f1a3005b004dc1f1042d93a2159c0d9b84ff2299feb941b",
+  "fit_ids_sha256": "ebb6fdd87ceb4ccfa75f333a0ac7283564b21c27957c7cddc217395d9034b200",
+  "particiones_sha256": "e6e9029dc4b7a6bf7fbc9575019def13bad61311609992811ad6e1574db544a8",
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "LLAMADAS_INACTIVIDAD_PERSISTENTE",
+    "LLAMADAS_ACTIVACION",
+    "LLAMADAS_DESACTIVACION",
+    "LLAMADAS_ACTIVIDAD_PERSISTENTE",
+    "MB_INACTIVIDAD_PERSISTENTE",
+    "MB_ACTIVACION",
+    "MB_DESACTIVACION",
+    "MB_ACTIVIDAD_PERSISTENTE",
+    "LOG1P_SEGUNDOS_TRAFICO_ACTUAL",
+    "LOG1P_SEGUNDOS_TRAFICO_ANTERIOR",
+    "LOG1P_MB_TRAFICO_ACTUAL",
+    "LOG1P_MB_TRAFICO_ANTERIOR",
+    "LOG1P_RECARGA_ANTERIOR",
+    "LOG1P_ANTIG"
+  ],
+  "ajuste_s": 10.616339600004721,
+  "total_componente_s": 10.645708800002467,
+  "epocas": 56,
+  "preprocesamiento_ajustado_en": "e5a0271af3800c449f1a3005b004dc1f1042d93a2159c0d9b84ff2299feb941b",
+  "warnings": [
+    "The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\\actions-runner\\_work\\pytorch\\pytorch\\pytorch\\torch\\csrc\\utils\\tensor_numpy.cpp:219.)"
+  ],
+  "artifact_hashes": {
+    "modelo.pt": "5a7a7e4e070d8b063f4362002c031d8fc7b66bacba4014ec401c8af28af41c19",
+    "preprocesador.joblib": "89801180bb3f7875f88915fd6401a3e4744932c98ffca6da474047d067684da4",
+    "historial.csv": "dc1f111d85273955f4de95f7d4669567b4e638d8d00385b12485876d95d367a2",
+    "parametros_solicitados.json": "70bc07ce2beed92240739d8f95cf0a949b3a7e78b224a19942daa3f382f2a93a",
+    "parametros_efectivos.json": "6d0c5719acc02e2459fe8c9b4d81ae38c5418ffd85f45831c02b0b0d79d85849"
+  }
+}

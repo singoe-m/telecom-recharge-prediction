@@ -1,0 +1,8 @@
+componente,modelo,n_features,arboles,profundidad_min,profundidad_max,profundidad_media,nodos,hojas,parametros_neuronales,modelo_bytes,preprocesador_bytes,peso_exacto
+C1,CAT_07,23,600.0,6.0,6.0,6.0,76200.0,38400.0,,680885,0,1/8
+C2,CAT_07,23,600.0,6.0,6.0,6.0,76200.0,38400.0,,681020,0,1/8
+C3,CAT_07,19,600.0,6.0,6.0,6.0,76200.0,38400.0,,679729,0,1/8
+X1,XGBP_06,18,1500.0,6.0,6.0,6.0,165310.0,83405.0,,6618648,0,1/5
+L1,LGB_06,19,300.0,5.0,13.0,8.533333333333333,11700.0,6000.0,,699700,0,1/5
+N1,MLP_S,28,,,,,,,3969.0,19337,1889,9/80
+N2,MLP_S,28,,,,,,,3969.0,19337,1889,9/80

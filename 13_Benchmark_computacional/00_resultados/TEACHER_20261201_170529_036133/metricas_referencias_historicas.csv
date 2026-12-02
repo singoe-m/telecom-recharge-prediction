@@ -1,0 +1,6 @@
+Metrica,Valor
+AUC CV,0.920350647439
+AUC OOF agrupado,0.920322733
+AUC holdout,0.925073841319
+Log Loss holdout,0.250861756509
+Brier holdout,0.072034772249

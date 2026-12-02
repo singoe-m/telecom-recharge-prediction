@@ -2,3 +2,5 @@
 *.ipynb filter=notebook-source
 # No normalizar finales de línea de evidencia histórica ni CSV con hashes.
 * -text
+# El notebook academico conserva sus salidas revisadas.
+99_Submissions/SUB_004/Solucion_final.ipynb -filter

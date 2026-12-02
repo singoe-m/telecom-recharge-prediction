@@ -1,0 +1,37 @@
+[
+  {
+    "componente": "C1",
+    "escenario": "CPU",
+    "segundos": 0.094492
+  },
+  {
+    "componente": "C2",
+    "escenario": "CPU",
+    "segundos": 0.0007861
+  },
+  {
+    "componente": "C3",
+    "escenario": "CPU",
+    "segundos": 0.000738
+  },
+  {
+    "componente": "X1",
+    "escenario": "CPU",
+    "segundos": 0.1074355
+  },
+  {
+    "componente": "L1",
+    "escenario": "CPU",
+    "segundos": 0.0220853
+  },
+  {
+    "componente": "N1",
+    "escenario": "CPU",
+    "segundos": 0.0055291
+  },
+  {
+    "componente": "N2",
+    "escenario": "CPU",
+    "segundos": 0.0021525
+  }
+]

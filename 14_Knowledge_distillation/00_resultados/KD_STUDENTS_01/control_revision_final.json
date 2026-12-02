@@ -1,0 +1,18 @@
+{
+  "estado": "PASS",
+  "teachers_originales": 70,
+  "students": 45,
+  "ajustes_totales": 115,
+  "nuevos_ajustes_en_revision": 0,
+  "checkpoints_N1_float32_ultima_epoca_verificados": 45,
+  "epocas_por_checkpoint": 56,
+  "parejas_RNG_verificadas": 15,
+  "OOF_individuales": 9,
+  "filas_por_OOF": 117043,
+  "metricas_y_fidelidad_recalculadas": true,
+  "delta_recarga_maximo_registrado": 0.0,
+  "graficos_revisados": 6,
+  "SUB004_y_teacher_run_intactos": true,
+  "codigo_notebook_sin_cambios": true,
+  "objetivo_auc_no_alcanzado": true
+}

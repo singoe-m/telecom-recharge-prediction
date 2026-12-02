@@ -1,0 +1,36 @@
+{
+  "fecha_utc": "2026-12-01T17:05:29.078443+00:00",
+  "cpu": "AMD Ryzen 5 7600 6-Core Processor",
+  "gpu_nvidia_smi": "NVIDIA GeForce RTX 3070, 8192 MiB, 621.40, 0 MiB, 0 %",
+  "ram_bytes": 16217264128,
+  "ram_disponible_bytes": 6648754176,
+  "cpu_logicos": 12,
+  "cpu_fisicos": 6,
+  "so": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "ejecutable": "C:\\Proyectos\\diplomado\\desafio-kaggle\\.venv\\Scripts\\python.exe",
+  "versiones": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.11.0+cu128",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "joblib": "1.6.0",
+    "psutil": "7.2.2",
+    "matplotlib": "3.11.2",
+    "nbclient": "0.11.0"
+  },
+  "precision": {
+    "features": "float64; originales conservan dtype",
+    "MLP": "float32, sin AMP/TF32",
+    "probabilidades_blending": "float64"
+  },
+  "reloj": {
+    "implementation": "QueryPerformanceCounter()",
+    "monotonic": true,
+    "adjustable": false,
+    "resolution": 1e-07
+  }
+}

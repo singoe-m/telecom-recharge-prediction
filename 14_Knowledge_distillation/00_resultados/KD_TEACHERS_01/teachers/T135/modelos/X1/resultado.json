@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "context_token": "4431b73f37bf52fb7e22660aab88aaa3c2f90fb0ed0682f86abacf007f9ea02a",
+  "teacher": "T135",
+  "componente": "X1",
+  "fit_folds": [
+    1,
+    3,
+    5
+  ],
+  "fit_rows": 70226,
+  "fit_indices_sha256": "ed7c2b1ff839a559e6c1fec4b899bf1b6b0b82fe0924caee2bcdb53a545bee69",
+  "fit_ids_sha256": "1816a0f1d346e46ebcf3e241155afa89e5f3557083366f55f2899335eff60dbd",
+  "particiones_sha256": "f5561b4154afbbe1093e8f65d2fd25fb9984d7243f636c3460f993a06d8fec64",
+  "features": [
+    "EDAD",
+    "LINEAS_POST",
+    "LINEAS_PRE",
+    "RECARGA_ANTERIOR",
+    "ANTIG",
+    "SEGUNDOS_TRAFICO_ACTUAL",
+    "SEGUNDOS_TRAFICO_ANTERIOR",
+    "MB_TRAFICO_ACTUAL",
+    "MB_TRAFICO_ANTERIOR",
+    "SEXO_M",
+    "SEXO_ND",
+    "TECNOLOGIA_TRAFICO_3G",
+    "TECNOLOGIA_TRAFICO_4G",
+    "CANAL_VENTA_AG_LOW",
+    "DELTA_SEGUNDOS",
+    "DELTA_LOG_SEGUNDOS",
+    "DELTA_MB",
+    "DELTA_LOG_MB"
+  ],
+  "ajuste_s": 6.81970769999316,
+  "total_componente_s": 6.852827900002012,
+  "epocas": null,
+  "preprocesamiento_ajustado_en": null,
+  "warnings": [],
+  "artifact_hashes": {
+    "modelo.joblib": "7c83428fc4d2f138994002acd9d0d96ed8c7f57264cc570bb43a76bc2acf1a89",
+    "parametros_solicitados.json": "b2a0c9af760c8fc702e5f4cebadf9364ab101dd39d9a934396afd9683d37c81e",
+    "parametros_efectivos.json": "50c40aceb0a6c33baec76e9cb903a1d53555431f0d58176a2952753157f4ce0d"
+  }
+}

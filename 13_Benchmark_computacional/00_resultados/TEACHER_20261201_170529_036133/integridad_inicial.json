@@ -1,0 +1,127 @@
+[
+  {
+    "componente": "C1",
+    "archivo": "99_Submissions/SUB_004/modelos/C1/modelo.joblib",
+    "sha256": "aba9f2ecfddc2696a2aab761815ebe88c58c483fec4b5b586c0ce23a110120e5"
+  },
+  {
+    "componente": "C1",
+    "archivo": "99_Submissions/SUB_004/modelos/C1/parametros_solicitados.json",
+    "sha256": "261720534474f00ba8a51e09a24500a16f16d2b0c7f7c86bc2c85b294c97f07d"
+  },
+  {
+    "componente": "C1",
+    "archivo": "99_Submissions/SUB_004/modelos/C1/parametros_efectivos.json",
+    "sha256": "0bb004822493849d0d47209be01d0c4099130581ae2fa885f41b7d91b6d1f420"
+  },
+  {
+    "componente": "C2",
+    "archivo": "99_Submissions/SUB_004/modelos/C2/modelo.joblib",
+    "sha256": "3eadb727a135bcd4553d1ec1baadfd34cc238dca82e6a4fe2ae52d20474af02c"
+  },
+  {
+    "componente": "C2",
+    "archivo": "99_Submissions/SUB_004/modelos/C2/parametros_solicitados.json",
+    "sha256": "19bd7bd73997cff14e5b6b669c275520bf4d145d8942ad855fc3fb9fee0acc7c"
+  },
+  {
+    "componente": "C2",
+    "archivo": "99_Submissions/SUB_004/modelos/C2/parametros_efectivos.json",
+    "sha256": "ea9b4c94e4a27748891539ea1ab274633eaeb257e049706e61d5a1c1b9ab9e06"
+  },
+  {
+    "componente": "C3",
+    "archivo": "99_Submissions/SUB_004/modelos/C3/modelo.joblib",
+    "sha256": "1a6f5868bc6411e35951d988c2d4fca28a04a753a8a6fd3b05065e6cee96f757"
+  },
+  {
+    "componente": "C3",
+    "archivo": "99_Submissions/SUB_004/modelos/C3/parametros_solicitados.json",
+    "sha256": "261720534474f00ba8a51e09a24500a16f16d2b0c7f7c86bc2c85b294c97f07d"
+  },
+  {
+    "componente": "C3",
+    "archivo": "99_Submissions/SUB_004/modelos/C3/parametros_efectivos.json",
+    "sha256": "0bb004822493849d0d47209be01d0c4099130581ae2fa885f41b7d91b6d1f420"
+  },
+  {
+    "componente": "X1",
+    "archivo": "99_Submissions/SUB_004/modelos/X1/modelo.joblib",
+    "sha256": "bb7c25c166a06b7c5ad282d684c5d4cc6fa38d9297e963b9e5b2025eb9e4ad60"
+  },
+  {
+    "componente": "X1",
+    "archivo": "99_Submissions/SUB_004/modelos/X1/parametros_solicitados.json",
+    "sha256": "b2a0c9af760c8fc702e5f4cebadf9364ab101dd39d9a934396afd9683d37c81e"
+  },
+  {
+    "componente": "X1",
+    "archivo": "99_Submissions/SUB_004/modelos/X1/parametros_efectivos.json",
+    "sha256": "c695238e888008f58e4958c5218abf078e5b4bcb9db04cff897a653eab25db5f"
+  },
+  {
+    "componente": "L1",
+    "archivo": "99_Submissions/SUB_004/modelos/L1/modelo.joblib",
+    "sha256": "5ce003ed3c130a07807bcf1a2be87fbce2f5d8e75a674fd4bea2be2e39cb7003"
+  },
+  {
+    "componente": "L1",
+    "archivo": "99_Submissions/SUB_004/modelos/L1/parametros_solicitados.json",
+    "sha256": "e55ad164a2da53d10818356c7c49d891e13575ed0270a49746e2dc6fdd29e867"
+  },
+  {
+    "componente": "L1",
+    "archivo": "99_Submissions/SUB_004/modelos/L1/parametros_efectivos.json",
+    "sha256": "18fa2d4167f3cf414d007b3cbf992c4dc25fd7128a11cbdb83ea254864bd5d73"
+  },
+  {
+    "componente": "N1",
+    "archivo": "99_Submissions/SUB_004/modelos/N1/modelo.pt",
+    "sha256": "4cd3bdc876b403114636aeb61a553c8d71e6070f71d09f0dd82d04a9f1588f65"
+  },
+  {
+    "componente": "N1",
+    "archivo": "99_Submissions/SUB_004/modelos/N1/preprocesador.joblib",
+    "sha256": "d91836126c08f605ec0c08ca1b8023a948f6a5e84a24ca03be9916b195d935c6"
+  },
+  {
+    "componente": "N1",
+    "archivo": "99_Submissions/SUB_004/modelos/N1/historial.csv",
+    "sha256": "dac2d3614e406be3d8a311eb8ac09fe50d46ac96f09549c2b64fe79a1d22e551"
+  },
+  {
+    "componente": "N1",
+    "archivo": "99_Submissions/SUB_004/modelos/N1/parametros_solicitados.json",
+    "sha256": "70bc07ce2beed92240739d8f95cf0a949b3a7e78b224a19942daa3f382f2a93a"
+  },
+  {
+    "componente": "N1",
+    "archivo": "99_Submissions/SUB_004/modelos/N1/parametros_efectivos.json",
+    "sha256": "089e8940b52096582c33a1757b7c5c1eb40b85f76ebe97a83c8bfd3524c4beb8"
+  },
+  {
+    "componente": "N2",
+    "archivo": "99_Submissions/SUB_004/modelos/N2/modelo.pt",
+    "sha256": "eaf5f25ade056464130da2ba81f2d32b9a490198a33aabf8754d394210a7321c"
+  },
+  {
+    "componente": "N2",
+    "archivo": "99_Submissions/SUB_004/modelos/N2/preprocesador.joblib",
+    "sha256": "d91836126c08f605ec0c08ca1b8023a948f6a5e84a24ca03be9916b195d935c6"
+  },
+  {
+    "componente": "N2",
+    "archivo": "99_Submissions/SUB_004/modelos/N2/historial.csv",
+    "sha256": "4906852a99e301b9fa268a341c75797a395233ccbb8e1af337fe804cff910f65"
+  },
+  {
+    "componente": "N2",
+    "archivo": "99_Submissions/SUB_004/modelos/N2/parametros_solicitados.json",
+    "sha256": "174e92105e6f77e3b23c0ac82554e4ec78ef9f9ae7bf3dc9b0680e8264c044fb"
+  },
+  {
+    "componente": "N2",
+    "archivo": "99_Submissions/SUB_004/modelos/N2/parametros_efectivos.json",
+    "sha256": "51228e35848bd4ea7f5385aa6e91c241572a67c75c218289683fce5ef8fea5dd"
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "fold": 1,
+    "semilla": 20001,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "cf1afef2c16c893ce09107a217fb3b1ae290f4a43fbd6635a2780d46186f349a"
+  },
+  {
+    "fold": 1,
+    "semilla": 20002,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "4baa6706e5d8ede6728b38fcdd7f807c50107d7d036b386aa8992249ffc96dd1"
+  },
+  {
+    "fold": 1,
+    "semilla": 20003,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "efc6f9697f36e999e7584a92255e55322200bf606a6a8cd7e5a8a361ef5ec676"
+  },
+  {
+    "fold": 2,
+    "semilla": 20001,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "cf1afef2c16c893ce09107a217fb3b1ae290f4a43fbd6635a2780d46186f349a"
+  },
+  {
+    "fold": 2,
+    "semilla": 20002,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "4baa6706e5d8ede6728b38fcdd7f807c50107d7d036b386aa8992249ffc96dd1"
+  },
+  {
+    "fold": 2,
+    "semilla": 20003,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "efc6f9697f36e999e7584a92255e55322200bf606a6a8cd7e5a8a361ef5ec676"
+  },
+  {
+    "fold": 3,
+    "semilla": 20001,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "cf1afef2c16c893ce09107a217fb3b1ae290f4a43fbd6635a2780d46186f349a"
+  },
+  {
+    "fold": 3,
+    "semilla": 20002,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "4baa6706e5d8ede6728b38fcdd7f807c50107d7d036b386aa8992249ffc96dd1"
+  },
+  {
+    "fold": 3,
+    "semilla": 20003,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "efc6f9697f36e999e7584a92255e55322200bf606a6a8cd7e5a8a361ef5ec676"
+  },
+  {
+    "fold": 4,
+    "semilla": 20001,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "cf1afef2c16c893ce09107a217fb3b1ae290f4a43fbd6635a2780d46186f349a"
+  },
+  {
+    "fold": 4,
+    "semilla": 20002,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "4baa6706e5d8ede6728b38fcdd7f807c50107d7d036b386aa8992249ffc96dd1"
+  },
+  {
+    "fold": 4,
+    "semilla": 20003,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "efc6f9697f36e999e7584a92255e55322200bf606a6a8cd7e5a8a361ef5ec676"
+  },
+  {
+    "fold": 5,
+    "semilla": 20001,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "cf1afef2c16c893ce09107a217fb3b1ae290f4a43fbd6635a2780d46186f349a"
+  },
+  {
+    "fold": 5,
+    "semilla": 20002,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "4baa6706e5d8ede6728b38fcdd7f807c50107d7d036b386aa8992249ffc96dd1"
+  },
+  {
+    "fold": 5,
+    "semilla": 20003,
+    "tres_inicializaciones_iguales": true,
+    "optimizer_inicial_igual": true,
+    "orden_y_rng_dropout_56_epocas_iguales": true,
+    "preprocesador_compartido": true,
+    "inicializacion_sha256": "efc6f9697f36e999e7584a92255e55322200bf606a6a8cd7e5a8a361ef5ec676"
+  }
+]
